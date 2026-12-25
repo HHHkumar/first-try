@@ -1,3 +1,4 @@
+import * as THREE from 'three';
 import { gloss } from '../../studio/materials';
 import type { Entry } from '../../studio/film';
 import { Cap3D, Coil3D, INK, Supply3D, Wire3D } from '../../studio/parts';
@@ -12,6 +13,9 @@ export const STRIP: Entry[] = [
   { year: '1930', name: 'The var' },
 ];
 export const PHI = Math.acos(0.8);
+
+/** A colour on the way from one to another, in steps so that materials are shared. */
+const mix = (a: string, b: string, u: number) => `#${new THREE.Color(a).lerp(new THREE.Color(b), Math.round(Math.max(0, Math.min(1, u)) * 12) / 12).getHexString()}`;
 
 /** A round instrument, face to the camera. */
 export const Dial = ({ p, color, r = 0.95 }: { p: V3; color: string; r?: number }) => (
@@ -29,8 +33,8 @@ export const Bench = ({ t, watt = 0, split = 0 }: { t: number; watt?: number; sp
   const back = Math.sin(t * 3) * 0.7;
   return (
     <>
-      <Wire3D pts={[[-8.3, 0.4, 0], [-8.3, 1.5, 0], [3.4, 1.5, 0], [3.4, 0.6, 0]]} beads={split > 0.5 ? 9 : 14} flow={t * 1.3} color={split > 0.5 ? INK.p : INK.i} />
-      <Wire3D pts={[[3.4, -1.5, 0], [3.4, -2.3, 0], [-8.3, -2.3, 0], [-8.3, -1.2, 0]]} beads={split > 0.5 ? 9 : 14} flow={t * 1.3} color={split > 0.5 ? INK.p : INK.i} />
+      <Wire3D pts={[[-8.3, 0.4, 0], [-8.3, 1.5, 0], [3.4, 1.5, 0], [3.4, 0.6, 0]]} beads={14} flow={t * 1.3} color={mix(INK.i, INK.p, split)} />
+      <Wire3D pts={[[3.4, -1.5, 0], [3.4, -2.3, 0], [-8.3, -2.3, 0], [-8.3, -1.2, 0]]} beads={14} flow={t * 1.3} color={mix(INK.i, INK.p, split)} />
       {split > 0.02 ? Array.from({ length: 8 }, (_, k) => <Ball key={k} p={[-7.4 + k * 1.32 + back, 1.72, 0.25]} r={0.13} m={gloss({ color: INK.e, glow: 0.5, opacity: split })} />) : null}
       <Supply3D p={[-8.3, -0.4, 0.2]} t={t} />
       <Rod a={[VM[0], 1.5, 0]} b={[VM[0], -2.3, 0]} r={0.05} m={steel()} />
@@ -52,6 +56,9 @@ export const O5: V3 = [-3.4, 2.5, 0];
 export const SplitArrows = ({ v, i, along, across, close }: { v: number; i: number; along: number; across: number; close: number }) => {
   const [x, y] = O5;
   const e: V3 = [x + 8 * A, y - 6 * A, 0];
+  const shut = Math.max(0, 1 - close * 3);
+  const d1 = Math.max(0, along * 2 - 1) * shut;
+  const d2 = Math.max(0, across * 2 - 1) * shut;
   const dash = Array.from({ length: 9 }, (_, k) => k / 9);
   return (
     <>
@@ -59,9 +66,9 @@ export const SplitArrows = ({ v, i, along, across, close }: { v: number; i: numb
       <Arrow3D a={[x, y, 0]} b={[x + 8 * A * i, y - 6 * A * i, 0]} color={INK.i} r={0.2} gain={Math.min(1, i * 3)} />
       {along > 0.02 ? <Arrow3D a={[x, y, 0.1]} b={[x + 8 * A * along, y, 0.1]} color={INK.p} r={0.17} /> : null}
       {across > 0.02 ? <Arrow3D a={[x + 8 * A * close, y, 0.1]} b={[x + 8 * A * close, y - 6 * A * across, 0.1]} color={INK.e} r={0.17} /> : null}
-      {along > 0.5 && close < 0.5 ? dash.map((u) => <Rod key={u} a={[e[0], e[1] + 6 * A * u, 0]} b={[e[0], e[1] + 6 * A * (u + 0.05), 0]} r={0.03} m={gold()} />) : null}
-      {across > 0.5 && close < 0.5 ? dash.map((u) => <Rod key={u} a={[x + 8 * A * u, e[1], 0]} b={[x + 8 * A * (u + 0.05), e[1], 0]} r={0.03} m={gloss({ color: INK.e, metal: 0.6 })} />) : null}
-      <Ball p={[x, y, 0]} r={0.27} m={gloss({ color: '#ffffff', glow: 0.4 })} />
+      {d1 > 0.02 ? dash.map((u) => <Rod key={u} a={[e[0], e[1] + 6 * A * u, 0]} b={[e[0], e[1] + 6 * A * (u + 0.05), 0]} r={0.03 * d1} m={gold()} />) : null}
+      {d2 > 0.02 ? dash.map((u) => <Rod key={u} a={[x + 8 * A * u, e[1], 0]} b={[x + 8 * A * (u + 0.05), e[1], 0]} r={0.03 * d2} m={gloss({ color: INK.e, metal: 0.6 })} />) : null}
+      <Ball p={[x, y, 0]} r={0.27 * Math.min(1, v * 6)} m={gloss({ color: '#ffffff', glow: 0.4 })} />
     </>
   );
 };
@@ -110,22 +117,21 @@ export const HeatBars = ({ g }: { g: number }) => (
 );
 
 /** Motor with a capacitor beside it: the idle current swings between them over a short loop. */
-export const Corrected = ({ t, cap = 1, amps = 10 }: { t: number; cap?: number; amps?: number }) => {
+export const Corrected = ({ t, cap = 1, near = 0 }: { t: number; cap?: number; near?: number }) => {
   const w = t * 2.6;
   const swing = Math.sin(w) * 0.75;
-  const far = amps > 9 ? 16 : 11;
-  const next = cap > 0.6 && amps < 9; // the violet current stays local only once the voice has said so
+  // `near`: the violet current stays local only once the voice has said so
   return (
     <>
-      <Wire3D pts={[[-9.2, 0.7, 0], [-9.2, 1.9, 0], [5.0, 1.9, 0], [5.0, 0.6, 0]]} beads={far} flow={t * 1.2} color={amps > 9 ? INK.i : INK.p} />
-      <Wire3D pts={[[5.0, -1.6, 0], [5.0, -2.4, 0], [-9.2, -2.4, 0], [-9.2, -0.9, 0]]} beads={far} flow={t * 1.2} color={amps > 9 ? INK.i : INK.p} />
+      <Wire3D pts={[[-9.2, 0.7, 0], [-9.2, 1.9, 0], [5.0, 1.9, 0], [5.0, 0.6, 0]]} beads={16} flow={t * 1.2} color={mix(INK.i, INK.p, near)} />
+      <Wire3D pts={[[5.0, -1.6, 0], [5.0, -2.4, 0], [-9.2, -2.4, 0], [-9.2, -0.9, 0]]} beads={16} flow={t * 1.2} color={mix(INK.i, INK.p, near)} />
       <Supply3D p={[-9.2, -0.1, 0.2]} t={t} />
       {cap > 0.02 ? (
         <object3D position={[1.0, -0.25, 0]} scale={cap}>
           <object3D rotation={[0, 0, PI / 2]}><Cap3D q={Math.cos(w)} s={0.95} lead={1.55} /></object3D>
         </object3D>
       ) : null}
-      {next ? Array.from({ length: 5 }, (_, k) => <object3D key={k}><Ball p={[1.6 + k * 0.72 + swing, 2.12, 0.25]} r={0.13} m={gloss({ color: INK.e, glow: 0.5 })} /><Ball p={[1.6 + k * 0.72 - swing, -2.62, 0.25]} r={0.13} m={gloss({ color: INK.e, glow: 0.5 })} /></object3D>) : null}
+      {near > 0.02 ? Array.from({ length: 5 }, (_, k) => <object3D key={k}><Ball p={[1.6 + k * 0.72 + swing, 2.12, 0.25]} r={0.13 * near} m={gloss({ color: INK.e, glow: 0.5 })} /><Ball p={[1.6 + k * 0.72 - swing, -2.62, 0.25]} r={0.13 * near} m={gloss({ color: INK.e, glow: 0.5 })} /></object3D>) : null}
       <Motor p={[6.1, -0.9, 0]} turn={t * 5} s={0.95} />
     </>
   );
@@ -149,7 +155,7 @@ export const Fix = ({ c }: { c: number }) => {
 
 /** Loads in a row, each with a dial that reads its power factor. */
 export const PF: [string, number, string][] = [['heater', 1, '#ff7a5c'], ['motor at full load', 0.8, INK.p], ['the same motor, idle', 0.2, INK.e]];
-export const Loads = ({ t, g }: { t: number; g: number[] }) => (
+export const Loads = ({ t, g, idle = 1 }: { t: number; g: number[]; idle?: number }) => (
   <>
     <object3D position={[-6.6, -1.2, 0]}>
       <Neon f={(u) => [Math.cos(u * 8 * PI) * 0.95, -0.9 + u * 2.4, Math.sin(u * 8 * PI) * 0.95]} color="#ff6a3c" r={0.09} n={200} gain={g[0]} dep={0} />
@@ -161,7 +167,7 @@ export const Loads = ({ t, g }: { t: number; g: number[] }) => (
     {PF.map(([n, v, c], k) => {
       if (g[k] <= 0.02) return null;
       const x = [-6.6, 0, 6.2][k];
-      const a = PI * (1 - v * g[k]);
+      const a = PI * (1 - (k === 2 ? 0.8 - 0.6 * idle : v) * g[k]); // the idle motor starts where the busy one stands, then falls
       return (
         <object3D key={n} position={[x, 2.4, 0]}>
           {[-1.35, 1.35].map((q) => <Ball key={q} p={[q, 0, 0]} r={0.1} m={steel()} />)}

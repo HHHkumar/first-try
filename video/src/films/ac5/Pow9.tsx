@@ -29,7 +29,7 @@ export const Pow9 = () => {
         {mode === 1 ? <SplitArrows v={1} i={1} along={at(frame, 9.0, 1)} across={at(frame, 13.2, 1)} close={0} /> : null}
         {mode === 2 ? <Lassi p={[0, -2.9, 0]} t={t} /> : null}
         {mode === 3 ? <PowerTri o={[-4, -1.9, 0]} p={7.4 * Math.cos(ph)} q={7.4 * Math.sin(ph)} /> : null}
-        {mode === 4 ? <Corrected t={t} amps={8} /> : null}
+        {mode === 4 ? <Corrected t={t} near={1} /> : null}
         {mode === 5 ? <PowerLand th={t * 1.1} phi={0} t={t} /> : null}
         {mode === 6 ? PHASES.map((c, k) => <Wave3D key={c} x0={-9.5} x1={9.5} axis={0.8} z={-k * 1.0} color={c} fill={0.6} n={200} y={(q) => 0.8 + 2.6 * Math.sin(q * 0.75 + t * 1.6 - (k * 2 * Math.PI) / 3)} dep={t} />) : null}
       </Studio>

@@ -20,7 +20,7 @@ export const Pow4 = () => {
   const pose = lassi ? cam([-3 + (t - 39) * 0.12, 2.6, 18.5], [-1.2, -1.0, 0]) : cam([-3.5 + t * 0.13, 1.4, 17.5], [0, 0.3, 0]);
   const o: V3 = [-3.6, -1.2, 0];
   const g = [ramp(frame, T(1.2), T(3)), ramp(frame, T(2.2), T(4)), ramp(frame, T(3.2), T(5))];
-  const hi = (a: number, b: number) => 0.45 + 0.55 * Math.max(span(frame, T(a), T(b)), frame < T(5.7) || frame > T(38) ? 1 : 0);
+  const hi = (a: number, b: number) => 0.45 + 0.55 * Math.max(span(frame, T(a), T(b)), 1 - at(frame, 5.5), at(frame, 38));
   return (
     <Film voice={VOICE(4)} frames={FRAMES} world={
       <Studio pose={pose} tint={2} opacity={op}>
@@ -38,7 +38,7 @@ export const Pow4 = () => {
     }>
       {!lassi ? (
         <>
-          <Mark pose={pose} p={[o[0] + 3.3, o[1], 0]} dy={64} size={42} color={INK.p} opacity={g[0] * op * hi(5.8, 14)}>real power: 1 840 watts</Mark>
+          <Mark pose={pose} p={[o[0] + 3.3, o[1], 0]} dy={64} size={42} color={INK.p} opacity={g[0] * op * hi(5.3, 14)}>real power: 1 840 watts</Mark>
           <Mark pose={pose} p={[o[0] + 6.6, o[1] + 2.5, 0]} dx={40} align="left" size={40} color="#c3a2ff" opacity={g[1] * op * hi(14.1, 28.6)}>reactive: 1 380 var</Mark>
           <Mark pose={pose} p={[o[0] + 3.1, o[1] + 2.6, 0]} dx={-34} dy={-30} align="right" size={40} color="#e9e4ff" opacity={g[2] * op * hi(28.7, 39)}>apparent: 2 300 VA</Mark>
         </>
@@ -46,8 +46,8 @@ export const Pow4 = () => {
         <>
           <Mark pose={pose} p={[1.4, -1.3, 0]} dx={26} align="left" size={42} color={INK.p} opacity={at(frame, 41.6) * op}>the drink: real power</Mark>
           <Mark pose={pose} p={[1.4, 0.95, 0]} dx={26} align="left" size={42} color="#c3a2ff" opacity={at(frame, 45) * op}>the froth: reactive power</Mark>
-          <Mark pose={pose} p={[-1.4, 2.0, 0]} dx={-30} align="right" size={42} color="#e9e4ff" opacity={at(frame, 47.6) * op}>the glass: apparent power</Mark>
-          <Mark pose={pose} p={[-7.4, 0.95, -0.5]} dy={-20} size={44} opacity={at(frame, 51.6) * op}>rated in kVA</Mark>
+          <Mark pose={pose} p={[-1.4, 2.5, 0]} dx={-30} align="right" size={42} color="#e9e4ff" opacity={at(frame, 47.6) * op}>the glass: apparent power</Mark>
+          <Mark pose={pose} p={[-7.4, 0.95, -0.5]} dy={-40} size={44} opacity={at(frame, 51.6) * op}>rated in kVA</Mark>
         </>
       )}
       <Cap opacity={span(frame, T(0.1), T(5.6))} kicker="Multiply every side by the voltage" title="Three kinds of power" />

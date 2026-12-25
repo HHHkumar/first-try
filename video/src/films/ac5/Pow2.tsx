@@ -47,12 +47,12 @@ export const Pow2 = () => {
         <>
           <Mark pose={pose} p={[-9.2, 5.0, 0]} align="left" size={34} color={INK.v} opacity={swap}>voltage</Mark>
           <Mark pose={pose} p={[-6.6, 5.0, 0]} align="left" size={34} color={INK.i} opacity={swap}>current</Mark>
-          <Mark pose={pose} p={[-9.2, 2.05, 0]} align="left" size={34} color={INK.p} opacity={swap * at(frame, 3.6)}>power</Mark>
-          <Mark pose={pose} p={[0, -0.9 + 3 * p, 0.35]} dx={34} dy={p >= 0 ? -34 : 44} align="left" size={36} color={p >= 0 ? INK.p : '#c3a2ff'} opacity={probe * at(frame, 10.2)}>{p >= 0 ? 'to the load' : 'back to the supply'}</Mark>
+          <Mark pose={pose} p={[-9.2, 2.05, 0]} align="left" size={34} color={INK.p} opacity={span(frame, T(3.6), T(33))}>power</Mark>
+          <Mark pose={pose} p={[0, -0.9 + 3 * p, 0.35]} dx={34} dy={p >= 0 ? -34 : 44} align="left" size={36} color="#ffffff" opacity={probe * at(frame, 10.2)}>{p >= 0 ? 'to the load' : 'back to the supply'}</Mark>
         </>
       ) : null}
-      <Glass style={{ top: 'auto', bottom: 150 }} opacity={span(frame, T(24.6), T(47.0))}>
-        <Num label={phi < 0.8 ? 'A heater' : 'A pure coil'} value={`${Math.round((phi * 180) / Math.PI)}°`} unit="apart" />
+      <Glass style={{ top: 'auto', bottom: 150 }} opacity={span(frame, T(26.0), T(45.4))}>
+        <Num label={frame < T(34.4) ? 'A heater' : 'A pure coil'} value={`${Math.round((phi * 180) / Math.PI)}°`} unit="apart" />
         <Num label="Delivered" value={`${Math.round(Math.cos(phi) * 100)}%`} color={INK.p} />
       </Glass>
       <Cap opacity={span(frame, T(0.1), T(10.0))} kicker="Look at the power, moment by moment" title="Voltage at that instant, times current at that instant" />
