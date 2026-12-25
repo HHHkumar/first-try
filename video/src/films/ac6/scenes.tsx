@@ -25,7 +25,7 @@ export const cutter = (frame: number, t: number, cuts: number[]) => ({
 
 export const Bulb = ({ p, on, color = '#ffd646', s = 1 }: { p: V3; on: number; color?: string; s?: number }) => (
   <object3D position={p} scale={s}>
-    <Ball p={[0, 0.25, 0]} r={0.62} m={gloss({ color, glow: 0.15 + 0.75 * on, soft: 0.1 })} />
+    <Ball p={[0, 0.25, 0]} r={0.62} m={gloss({ color, glow: 0.75 * on, soft: 0.1, opacity: 0.35 + 0.65 * on })} />
     {on > 0.03 ? <Ball p={[0, 0.25, 0]} r={1.25} m={halo(color, on, 'none')} /> : null}
     <Cyl p={[0, -0.5, 0]} r={0.33} h={0.5} m={steel()} />
   </object3D>
@@ -37,8 +37,8 @@ const WIRES: Record<number, [number, number][]> = {
   12: [[-1.2, 3.5], [1.2, 3.5], [-2.3, 3.5], [2.3, 3.5], [-1.4, 4.6], [1.4, 4.6], [-2.7, 4.6], [2.7, 4.6], [-1.1, 5.7], [1.1, 5.7], [-2.1, 5.7], [2.1, 5.7]],
 };
 /** A power line of n wires running away from us. `lit` wires glow in their phase colours. */
-export const Line = ({ x, n, lit, earth = 0.5, turn = 0 }: { turn?: number; x: number; n: 3 | 6 | 12; lit: number; earth?: number }) => {
-  const zs = [-2, -13, -24, -35];
+export const Line = ({ x, n, lit, earth = 0.5, turn = 0, far = 3 }: { far?: number; turn?: number; x: number; n: 3 | 6 | 12; lit: number; earth?: number }) => {
+  const zs = [-2, -13, -24, -35].slice(0, far + 1);
   const w = WIRES[n];
   const m = steel();
   return (
@@ -113,6 +113,7 @@ export const Six = ({ w, merge, gone }: { w: number; merge: number; gone: number
   <>
     {LANES.map((y, k) => {
       const ry = y - 0.55 + (-2.45 - (y - 0.55)) * merge;
+      const end = ry + (LANES[2] - 0.55 - ry) * gone;
       const flow = -Math.cos(w - (k * TAU) / 3) * 0.9;
       const s = gloss({ color: '#a79be8', metal: 0.9 });
       const f = gloss({ color: '#a79be8', metal: 0.9, opacity: 1 - gone });
@@ -124,9 +125,9 @@ export const Six = ({ w, merge, gone }: { w: number; merge: number; gone: number
           <Wire3D pts={[[-5.95, y + 0.25, 0], [5.5, y + 0.25, 0]]} beads={11} flow={flow} color={PH[k]} />
           <Bulb p={[6.1, y + 0.1, 0]} on={Math.abs(ph(w, k)) * 0.8 + 0.2} color={PH[k]} s={0.8} />
           <Rod a={[5.9, y - 0.55, 0]} b={[7.3, y - 0.55, 0]} r={0.055} m={s} />
-          <Rod a={[7.3, y - 0.55, 0]} b={[7.3, ry, 0]} r={0.055} m={s} />
+          <Rod a={[7.3, y - 0.55, 0]} b={[7.3, end, 0]} r={0.055} m={s} />
           <Rod a={[-7.8, y - 0.55, 0]} b={[-6.6, y - 0.55, 0]} r={0.055} m={s} />
-          <Rod a={[-7.8, y - 0.55, 0]} b={[-7.8, ry, 0]} r={0.055} m={s} />
+          <Rod a={[-7.8, y - 0.55, 0]} b={[-7.8, end, 0]} r={0.055} m={s} />
           {show && gone < 0.99 ? <Rod a={[-7.8, ry, 0]} b={[7.3, ry, 0]} r={0.055} m={f} /> : null}
           {merge < 0.5 ? Array.from({ length: 11 }, (_, i) => <Ball key={i} p={[-6 + i * 1.2 - flow, ry, 0]} r={0.12} m={gloss({ color: PH[k], glow: 0.5, opacity: 1 - merge * 2 })} />) : null}
         </object3D>
@@ -253,7 +254,7 @@ export const Street = ({ t, four, given, dark, broken }: { t: number; four: numb
         const a: V3 = [poles[i], y, -2];
         const b: V3 = [x, y, -2];
         if (!cut) return <Span key={`${k}${i}`} a={a} b={b} color={col} r={0.035} sag={0.3} gain={gain} />;
-        return <object3D key={`${k}${i}`}><Span a={a} b={[a[0] + 2.2, y - 0.6 - 1.4 * broken, -2]} color={col} r={0.035} sag={0.2} gain={gain} /><Span a={[x - 2.2, y - 0.6 - 1.4 * broken, -2]} b={b} color={col} r={0.035} sag={0.2} gain={gain} /></object3D>;
+        return <object3D key={`${k}${i}`}><Span a={a} b={[a[0] + 2.2, y - 0.9 * broken, -2]} color={col} r={0.035} sag={0.2} gain={gain} /><Span a={[x - 2.2, y - 0.9 * broken, -2]} b={b} color={col} r={0.035} sag={0.2} gain={gain} /></object3D>;
       }))}
       {HX.map((x, i) => {
         const k = i % 3;
@@ -262,8 +263,9 @@ export const Street = ({ t, four, given, dark, broken }: { t: number; four: numb
         const lit = on * (k === 0 ? 1 - dark : 1) * flick;
         return (
           <object3D key={x}>
-            <House p={[x, GROUND, 0.6]} s={1.15} lit={lit > 0.5 ? lit : 0} roof={PH[k]} color="#5a48c0" glow={broken > 0.5 && k === 1 ? '#ffffff' : '#ffd646'} />
+            <House p={[x, GROUND, 0.6]} s={1.15} lit={lit} roof={PH[k]} color="#5a48c0" glow={broken > 0.5 && k === 1 ? '#ffffff' : '#ffd646'} />
             {on > 0.02 ? <Span a={[x, ys[k], -2]} b={[x, -0.5, 0.2]} color={PH[k]} r={0.03} sag={0} gain={on * (k === 0 ? 1 - 0.8 * dark : 1)} /> : null}
+            {on > 0.02 ? <Span a={[x + 0.55, ys[3], -2]} b={[x + 0.55, -0.55, 0.2]} color="#ffffff" r={0.025} sag={0} gain={on * 0.8} /> : null}
             {broken > 0.5 && k === 1 ? <Motes n={120} color="#ffb04c" put={(_, [a, b, c, d]) => { const u = (a + t * 0.8) % 1; return { p: [x + (b - 0.5) * 2.4 * u, -1.8 + u * 2.6, 1.7 + c * 0.6], size: 0.05 + 0.05 * d, a: 1 - u }; }} /> : null}
           </object3D>
         );

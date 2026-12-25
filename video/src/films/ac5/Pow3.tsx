@@ -1,9 +1,9 @@
 import { useCurrentFrame } from 'remotion';
 import voice from '../../../public/voice/ac5/ch3.json';
 import { ramp, span } from '../../anim';
-import { Motes, Studio } from '../../studio/Studio';
+import { Arrow3D, Motes, Studio, Wave3D } from '../../studio/Studio';
 import { INK } from '../../studio/parts';
-import { at, cam, Cap, Film, Glass, Mark, now, Num, Strip } from '../../studio/film';
+import { at, cam, Cap, Film, Glass, Mark, now, Num, shot, Strip } from '../../studio/film';
 import { chapterFrames, T } from '../../ui/Shell';
 import { A, O5, SplitArrows, STRIP, VOICE } from './scenes';
 
@@ -21,7 +21,7 @@ export const Pow3 = () => {
   return (
     <Film voice={VOICE(3)} frames={FRAMES} world={
       <Studio pose={pose} tint={1}>
-        <SplitArrows v={ramp(frame, T(5.9), T(8.2))} i={ramp(frame, T(9.3), T(11.6))} along={along} across={across} close={close} />
+        {t < 6 ? <><Arrow3D a={[-2.5, 0.5, 0]} b={[-2.5 + 2.6 * Math.cos(t * 1.6), 0.5 + 2.6 * Math.sin(t * 1.6), 0]} color={INK.v} r={0.17} gain={shot(frame, -1, 5.9)} /><Wave3D x0={1} x1={9} axis={0.5} color={INK.v} y={(q) => 0.5 + 2.6 * Math.sin(t * 1.6 - (q - 1) * 0.9)} gain={shot(frame, -1, 5.9)} n={120} dep={t} /></> : <SplitArrows v={ramp(frame, T(5.9), T(8.2))} i={ramp(frame, T(9.3), T(11.6))} along={along} across={across} close={close} />}
         <Motes n={500} color={INK.p} put={(_, [a, b, c, d]) => { const u = (a + t * 0.2) % 1; return { p: [x + 8 * A * u, y + 0.1 + (b - 0.5) * 0.7, (c - 0.5) * 0.9], size: 0.03 + 0.04 * d, a: 0.8 * Math.max(0, Math.min(1, t - 24)) * Math.min(1, (36.6 - t)) * (t > 24 && t < 36.6 ? 1 : 0) }; }} />
       </Studio>
     }>

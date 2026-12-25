@@ -36,10 +36,10 @@ export const Pow8 = () => {
           <Mark pose={pose} p={[-3, 0, 0]} dx={-70} align="right" size={38} opacity={at(frame, 13.6) * op * (1 - card)}>aluminium disc</Mark>
         </>
       ) : null}
-      <Glass opacity={span(frame, T(19.8), T(29.5))}>
+      <Glass style={{ top: 'auto', bottom: 150 }} opacity={span(frame, T(19.8), T(29.5))}>
         <Num label={u < 0.5 ? 'In step' : 'A quarter cycle apart'} value={u < 0.5 ? 'it spins' : 'it stands still'} color={u < 0.5 ? INK.p : '#c3a2ff'} />
       </Glass>
-      <Card opacity={card} over="1889" size={96} title={<span>Ottó Bláthy<span style={{ opacity: at(frame, 37.8) }}> · Elihu Thomson</span></span>} under={frame < T(40.4) ? 'Meters that record true energy' : 'A fair bill, on alternating current'} />
+      <Card opacity={card} over="1889" size={96} title={<span>Ottó Bláthy{t > 37.8 ? <span style={{ opacity: at(frame, 37.8) }}> · Elihu Thomson</span> : null}</span>} under={frame < T(40.4) ? 'Meters that record true energy' : 'A fair bill, on alternating current'} />
       <Cap opacity={span(frame, T(0.1), T(12.0))} kicker="How does a meter tell working current from idle?" title={frame < T(4.2) ? 'One works, and the other only visits' : 'An old electricity meter does it beautifully'} />
       <Cap opacity={span(frame, T(12.1), T(19.6))} kicker="Together they push on an aluminium disc" title="The push depends on how well they keep step" />
       <Cap opacity={span(frame, T(19.8), T(29.6))} kicker={frame < T(22.3) ? 'In step' : 'A quarter of a cycle apart'} title={frame < T(22.3) ? 'The disc spins' : 'It stands still, however large the current'} />

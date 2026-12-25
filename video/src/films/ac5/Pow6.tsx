@@ -18,8 +18,8 @@ export const Pow6 = () => {
   const cuts = [-1, 14.6, 28.5, 38.4, 99];
   const mode = cuts.findIndex((_, i) => t < (cuts[i + 1] ?? 999));
   const op = Math.max(...cuts.slice(1).map((c, i) => shot(frame, cuts[i], c)));
-  const pose = [cam([-1 + t * 0.12, 3.4 + t * 0.06, 19], [0, 0.6, 0]), cam([4 - (t - 14) * 0.35, 1.8, 18.5], [0, 0.4, 0]), cam([-4 + (t - 28) * 0.5, 2.2, 17], [0, -0.4, 0]), cam([-3 + (t - 38) * 0.3, 2.8, 18.5], [0, -0.2, 0])][Math.min(mode, 3)];
-  const g = ramp(frame, T(18.2), T(22.6));
+  const pose = [cam([-1 + t * 0.12, 3.4 + t * 0.06, 19], [0, 1.6, 0]), cam([4 - (t - 14) * 0.35, 1.8, 18.5], [0, 0.4, 0]), cam([-4 + (t - 28) * 0.5, 2.2, 17], [0, -0.4, 0]), cam([-3 + (t - 38) * 0.3, 2.8, 18.5], [0, -0.2, 0])][Math.min(mode, 3)];
+  const g = ramp(frame, T(14.9), T(20.6));
   const big = at(frame, 31.4, 1.4);
   return (
     <Film voice={VOICE(6)} frames={FRAMES} world={
@@ -31,8 +31,8 @@ export const Pow6 = () => {
             <Box p={[0, 1.7, 0]} s={[3, 3.2, 2.6]} color="#5b46d8" />
             {[-1.1, -0.55, 0, 0.55, 1.1].map((k) => <Box key={k} p={[k, 1.6, 1.45]} s={[0.2, 2.5, 0.4]} color="#8f7bff" />)}
             {[-0.9, 0, 0.9].map((k) => <Rod key={k} a={[k, 3.2, 0]} b={[k, 4.4, 0]} r={0.16} m={gloss({ color: '#ffc94d', metal: 1 })} />)}
-            <Rod a={[-0.9, 4.5, -4]} b={[-0.9, 4.5, 5]} r={0.12 + (x as number > 0 ? 0.16 * big : 0)} m={gloss({ color: c as string, metal: 0.6 })} />
-            <Rod a={[0.9, 4.5, -4]} b={[0.9, 4.5, 5]} r={0.12 + (x as number > 0 ? 0.16 * big : 0)} m={gloss({ color: c as string, metal: 0.6 })} />
+            <Rod a={[-0.9, 4.5, 0]} b={[-0.9, 4.5, -30]} r={0.12 + (x as number > 0 ? 0.16 * big : 0)} m={gloss({ color: c as string, metal: 0.6 })} />
+            <Rod a={[0.9, 4.5, 0]} b={[0.9, 4.5, -30]} r={0.12 + (x as number > 0 ? 0.16 * big : 0)} m={gloss({ color: c as string, metal: 0.6 })} />
           </object3D>
         )) : null}
         {mode === 3 ? <><House p={[-5, -3, 0]} s={1.5} /><Factory p={[4.6, -3, -0.5]} t={t} s={1.1} /><Pylon p={[-1.3, -3, -5]} s={0.9} /></> : null}
@@ -57,7 +57,7 @@ export const Pow6 = () => {
         </>
       ) : null}
       <Cap opacity={span(frame, T(0.1), T(14.4))} kicker={frame < T(3.8) ? 'If the reactive power comes back' : 'The current that carries it is real'} title={frame < T(3.8) ? 'Why does anyone mind?' : 'Every wire on the way has to carry all of it'} />
-      <Cap opacity={span(frame, T(14.8), T(28.3))} kicker="Heat in a wire goes with the square of the current" title={frame < T(22.7) ? '64, against 100' : 'The same useful work, over half as much waste again'} />
+      <Cap opacity={span(frame, T(14.8), T(28.3))} kicker="Heat in a wire goes with the square of the current" title={frame < T(18.2) ? 'Eight amperes, or ten?' : frame < T(22.7) ? '64, against 100' : 'The same useful work, over half as much waste again'} />
       <Cap opacity={span(frame, T(28.7), T(38.2))} kicker="Everything on the way has to be larger" title="All to carry current that does nothing" />
       <Cap opacity={span(frame, T(38.6), T(99))} kicker={frame < T(43.5) ? 'At home, the meter counts only real energy' : 'Many large factories pay more'} title={frame < T(43.5) ? 'In kilowatt-hours' : frame < T(48) ? 'When their power factor is poor' : 'For the size of the glass, and not only the drink'} />
       <Strip frame={frame} entries={STRIP} already={[1, 2]} />

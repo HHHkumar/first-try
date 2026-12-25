@@ -21,7 +21,6 @@ export const Pow1 = () => {
       <Mark pose={pose} p={VM} dy={2} size={38} opacity={at(frame, 3.6)}>230 V</Mark>
       <Mark pose={pose} p={AM} dy={2} size={38} opacity={at(frame, 7.0)}>10 A</Mark>
       <Mark pose={pose} p={WM} dy={2} size={44} color={INK.p} opacity={w}>{read > 999 ? `${Math.floor(read / 1000)} ${String(read % 1000).padStart(3, '0')}` : read} W</Mark>
-      <Mark pose={pose} p={[-3, 2.8, 0]} size={34} color="#c3a2ff" opacity={at(frame, 34.6)}>flows in, and straight back out</Mark>
       <Glass opacity={span(frame, T(9.0), T(29.2))}>
         <Num label="230 V × 10 A" value={frame > T(12.6) ? '2 300' : '…'} unit="W" />
         <Num label="Wattmeter" value="1 840" unit="W" color={INK.p} show={at(frame, 21.4)} />

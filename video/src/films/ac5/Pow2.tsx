@@ -48,7 +48,7 @@ export const Pow2 = () => {
           <Mark pose={pose} p={[-9.2, 5.0, 0]} align="left" size={34} color={INK.v} opacity={swap}>voltage</Mark>
           <Mark pose={pose} p={[-6.6, 5.0, 0]} align="left" size={34} color={INK.i} opacity={swap}>current</Mark>
           <Mark pose={pose} p={[-9.2, 2.05, 0]} align="left" size={34} color={INK.p} opacity={swap * at(frame, 3.6)}>power</Mark>
-          <Mark pose={pose} p={[0, -0.9 + 3 * p, 0.35]} dx={34} dy={-34} align="left" size={36} color={p >= 0 ? INK.p : '#c3a2ff'} opacity={probe * at(frame, 10.2)}>{p >= 0 ? 'to the load' : 'back to the supply'}</Mark>
+          <Mark pose={pose} p={[0, -0.9 + 3 * p, 0.35]} dx={34} dy={p >= 0 ? -34 : 44} align="left" size={36} color={p >= 0 ? INK.p : '#c3a2ff'} opacity={probe * at(frame, 10.2)}>{p >= 0 ? 'to the load' : 'back to the supply'}</Mark>
         </>
       ) : null}
       <Glass style={{ top: 'auto', bottom: 150 }} opacity={span(frame, T(24.6), T(47.0))}>

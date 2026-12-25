@@ -1,6 +1,6 @@
 import { gloss } from '../../studio/materials';
 import type { Entry } from '../../studio/film';
-import { INK, Supply3D, Wire3D, Cap3D } from '../../studio/parts';
+import { Cap3D, Coil3D, INK, Supply3D, Wire3D } from '../../studio/parts';
 import { Box, Cyl, gold, Hoop, Motor, Pylon, hang, Span, steel } from '../../studio/props';
 import { Arrow3D, Ball, Motes, Neon, Rod, type V3 } from '../../studio/Studio';
 
@@ -114,17 +114,18 @@ export const Corrected = ({ t, cap = 1, amps = 10 }: { t: number; cap?: number; 
   const w = t * 2.6;
   const swing = Math.sin(w) * 0.75;
   const far = amps > 9 ? 16 : 11;
+  const next = cap > 0.6 && amps < 9; // the violet current stays local only once the voice has said so
   return (
     <>
-      <Wire3D pts={[[-9.2, 0.7, 0], [-9.2, 1.9, 0], [5.0, 1.9, 0], [5.0, 0.6, 0]]} beads={far} flow={t * 1.2} color={amps > 9 && cap < 0.5 ? INK.i : INK.p} />
-      <Wire3D pts={[[5.0, -1.6, 0], [5.0, -2.4, 0], [-9.2, -2.4, 0], [-9.2, -0.9, 0]]} beads={far} flow={t * 1.2} color={amps > 9 && cap < 0.5 ? INK.i : INK.p} />
+      <Wire3D pts={[[-9.2, 0.7, 0], [-9.2, 1.9, 0], [5.0, 1.9, 0], [5.0, 0.6, 0]]} beads={far} flow={t * 1.2} color={amps > 9 ? INK.i : INK.p} />
+      <Wire3D pts={[[5.0, -1.6, 0], [5.0, -2.4, 0], [-9.2, -2.4, 0], [-9.2, -0.9, 0]]} beads={far} flow={t * 1.2} color={amps > 9 ? INK.i : INK.p} />
       <Supply3D p={[-9.2, -0.1, 0.2]} t={t} />
       {cap > 0.02 ? (
         <object3D position={[1.0, -0.25, 0]} scale={cap}>
           <object3D rotation={[0, 0, PI / 2]}><Cap3D q={Math.cos(w)} s={0.95} lead={1.55} /></object3D>
         </object3D>
       ) : null}
-      {cap > 0.6 ? Array.from({ length: 5 }, (_, k) => <object3D key={k}><Ball p={[1.6 + k * 0.72 + swing, 2.12, 0.25]} r={0.13} m={gloss({ color: INK.e, glow: 0.5 })} /><Ball p={[1.6 + k * 0.72 - swing, -2.62, 0.25]} r={0.13} m={gloss({ color: INK.e, glow: 0.5 })} /></object3D>) : null}
+      {next ? Array.from({ length: 5 }, (_, k) => <object3D key={k}><Ball p={[1.6 + k * 0.72 + swing, 2.12, 0.25]} r={0.13} m={gloss({ color: INK.e, glow: 0.5 })} /><Ball p={[1.6 + k * 0.72 - swing, -2.62, 0.25]} r={0.13} m={gloss({ color: INK.e, glow: 0.5 })} /></object3D>) : null}
       <Motor p={[6.1, -0.9, 0]} turn={t * 5} s={0.95} />
     </>
   );
@@ -163,6 +164,7 @@ export const Loads = ({ t, g }: { t: number; g: number[] }) => (
       const a = PI * (1 - v * g[k]);
       return (
         <object3D key={n} position={[x, 2.4, 0]}>
+          {[-1.35, 1.35].map((q) => <Ball key={q} p={[q, 0, 0]} r={0.1} m={steel()} />)}
           <Neon f={(u) => [1.35 * Math.cos(PI * (1 - u)), 1.35 * Math.sin(PI * (1 - u)), 0]} color="#6f5fd0" r={0.05} n={40} dep={0} />
           <Neon f={(u) => [1.35 * Math.cos(PI + (a - PI) * u), 1.35 * Math.sin(PI + (a - PI) * u), 0.05]} color={c} r={0.09} n={40} dep={a} />
           <Rod a={[0, 0, 0.1]} b={[1.1 * Math.cos(a), 1.1 * Math.sin(a), 0.1]} r={0.06} m={gloss({ color: '#ffffff', glow: 0.5 })} />
@@ -172,3 +174,16 @@ export const Loads = ({ t, g }: { t: number; g: number[] }) => (
     })}
   </>
 );
+
+/** A pure coil with its dial at zero, shown for a moment between the loads. */
+export const Coils = ({ on, t }: { on: number; t: number }) =>
+  on <= 0.02 ? null : (
+    <object3D scale={on}>
+      <Coil3D p={[0, -1.0, 0]} cur={Math.sin(t * 3)} t={t} s={0.9} rays={6} />
+      <object3D position={[0, 2.4, 0]}>
+        <Neon f={(u) => [1.35 * Math.cos(PI * (1 - u)), 1.35 * Math.sin(PI * (1 - u)), 0]} color="#6f5fd0" r={0.05} n={40} dep={0} />
+        <Rod a={[0, 0, 0.1]} b={[-1.1, 0, 0.1]} r={0.06} m={gloss({ color: '#ffffff', glow: 0.5 })} />
+        <Ball p={[0, 0, 0.1]} r={0.14} m={gold()} />
+      </object3D>
+    </object3D>
+  );

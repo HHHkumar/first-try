@@ -1,10 +1,11 @@
 import { useCurrentFrame } from 'remotion';
+import { gloss } from '../../studio/materials';
 import voice from '../../../public/voice/ac6/ch4.json';
 import { span } from '../../anim';
-import { Motes, Studio } from '../../studio/Studio';
+import { Motes, Rod, Studio } from '../../studio/Studio';
 import { INK } from '../../studio/parts';
-import { Motor } from '../../studio/props';
-import { at, cam, Cap, Film, Mark, now, Strip } from '../../studio/film';
+import { Cyl, Motor } from '../../studio/props';
+import { at, cam, Cap, Film, Glass, Mark, now, Num, Strip } from '../../studio/film';
 import { chapterFrames, T } from '../../ui/Shell';
 import { Crank, cutter, Stack, STRIP, VOICE } from './scenes';
 
@@ -27,14 +28,16 @@ export const Tri4 = () => {
         {mode === 1 ? (
           <>
             <Motor p={[-0.6, -0.4, 0]} turn={t * 6} s={1.35} />
-            <Motes n={900} color="#7fd8ff" put={(_, [a, b, c, d]) => { const u = (a + t * 0.45) % 1; return { p: [3.6 + u * 6.5, -0.4 + (b - 0.5) * (0.6 + u) - u * u * 1.6, (c - 0.5) * (1 + u)], size: 0.05 + 0.07 * d, a: 0.6 * at(frame, 37.6) * (1 - u * u) }; }} />
+            <Cyl p={[3.95, -0.4, 0]} r={1.5} h={0.8} m={gloss({ color: '#2fb6d8', metal: 0.5 })} rot={[0, 0, Math.PI / 2]} />
+            <Rod a={[4.2, -0.4, 0]} b={[5.7, -0.4, 0]} r={0.42} m={gloss({ color: '#2fb6d8', metal: 0.5 })} />
+            <Motes n={900} color="#7fd8ff" put={(_, [a, b, c, d]) => { const u = (a + t * 0.45) % 1; return { p: [5.7 + u * 5.5, -0.4 + (b - 0.5) * (0.7 + u) - u * u * 1.6, (c - 0.5) * (1 + u)], size: 0.05 + 0.07 * d, a: 0.6 * at(frame, 37.6) * (1 - u * u) }; }} />
           </>
         ) : null}
         {mode === 2 ? <Crank n={n} a={t * 2.4} /> : null}
       </Studio>
     }>
       {mode === 0 ? <Mark pose={pose} p={[0, 2.1, 0.2]} dy={-54} size={48} opacity={at(frame, 24.6) * op}>the total: perfectly flat</Mark> : null}
-      {mode === 2 ? <Mark pose={pose} p={[0, 0.6, 0.4]} dx={440} size={90} color={INK.p} opacity={op}>{n}</Mark> : null}
+      {mode === 2 ? <Glass opacity={op}><Num label="Pedals" value={`${n}`} color={INK.p} /></Glass> : null}
       <Cap opacity={span(frame, T(0.1), T(8.7))} kicker="Last time, we left a problem" title="Power that swells and fades, 100 times a second" />
       <Cap opacity={span(frame, T(8.9), T(16.6))} kicker="Three phases: the power in each" title="Three sets of hills, a third of a cycle apart" />
       <Cap opacity={span(frame, T(16.8), T(24.4))} kicker="Add them together" title="The hills of one fill in the valleys of the others" />

@@ -17,11 +17,11 @@ export const Tri2 = () => {
   const w = t * 1.35;
   const g = [ramp(frame, T(1.6), T(2.8)), ramp(frame, T(9.9), T(11.2)), ramp(frame, T(14.8), T(16))];
   const wide = at(frame, 2.8, 1) * (1 - at(frame, 6.0, 1.2)) + at(frame, 20.4, 1.6);
-  const pose = [cam([-7 + 3 * wide + t * 0.03, 2.8, 14 + wide * 7.5], [wide * 4.6, 0.3, 0]), cam([1, 1.6, 17.5], [0, 0, 0]), cam([-5 + (t - 42) * 0.4, 0.8, 13], [0.2, 1.2, -6])][Math.min(mode, 2)];
+  const pose = [cam([-7 + 3 * wide + t * 0.03, 2.8, 14 + wide * 7.5], [wide * 4.6, 0.3, 0]), cam([1, 1.6, 17.5], [0, 0, 0]), cam([-14 + (t - 42) * 0.3, 3.6, 10], [0, 0.3, -5])][Math.min(mode, 2)];
   return (
     <Film voice={VOICE(2)} frames={FRAMES} world={
       <Studio pose={pose} tint={mode + 1} opacity={op}>
-        {mode === 0 ? <><object3D position={[-2.6 * wide, 0, 0]}><Gen w={w} g={g} /></object3D><Waves w={w} g={g.map((v) => v * wide)} x0={2.2} x1={13.2} axis={0.4} amp={1.9} k={0.95} z={0.35} /></> : null}
+        {mode === 0 ? <><object3D position={[-2.6 * wide, 0, 0]}><Gen w={w} g={g} /></object3D><Waves w={w + Math.PI / 2} g={g.map((v) => v * wide)} x0={2.2} x1={13.2} axis={0.4} amp={1.9} k={0.95} z={0.35} /></> : null}
         {mode === 1 ? <Spokes w={w} /> : null}
         {mode === 2 ? <Line x={0} n={3} lit={3} /> : null}
       </Studio>

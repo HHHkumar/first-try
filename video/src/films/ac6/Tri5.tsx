@@ -20,7 +20,7 @@ export const Tri5 = () => {
   const w = t < 19.2 ? (t - 19.2) * 0.9 : t < 22.8 ? (t - 19.2) * 1.9 : 6.84 + (t - 22.8) * 1.35;
   const cage = at(frame, 33.6, 1.8);
   const card = mode === 1 ? op : 0;
-  const pose = mode < 2 ? cam([-4 + Math.min(t, 51) * 0.15, 1.4, 17 - 1.2 * cage], [0, -0.1, 0]) : cam([-4 + (t - 71) * 0.7, 2.2, 15], [0, -0.4, 0]);
+  const pose = mode < 2 ? cam([-4 + Math.min(t, 51) * 0.15 + 8.5 * cage, 1.4 + 4 * cage, 17 - 4 * cage], [0, -0.1, 0]) : cam([-4 + (t - 71) * 0.7, 2.2, 15], [0, -0.4, 0]);
   const peak = t > 18.6 && t < 23.4 ? Math.min(2, Math.max(0, Math.round((((w % TAU) + TAU) % TAU) / (TAU / 3)) % 3)) : -1;
   const who = t < 57.6 ? ['1885', 'Galileo Ferraris', 'Italy: a small machine around a turning field'] : t < 64.8 ? ['1888', 'Nikola Tesla', t < 61.7 ? 'patents his motors' : 'These early machines mostly used two phases'] : ['1889', 'Mikhail Dolivo-Dobrovolsky', 'Berlin, for AEG: a motor with three phases'];
   return (

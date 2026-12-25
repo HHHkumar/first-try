@@ -20,7 +20,7 @@ export const Tri8 = () => {
   const card = mode === 1 ? op : f;
   const reach = ramp(frame, T(41.2), T(44.8));
   const arrive = ramp(frame, T(47.3), T(53));
-  const pose = mode < 2 ? cam([-4 + t * 0.2, 2.2, 15.5], [0.4, -0.5, 0]) : cam([track(t, [[36, -7], [46, 0], [62, 2]]), 1.8, track(t, [[36, 12], [46, 20.5], [66, 19.5]])], [track(t, [[36, -6.5], [46, 0.2], [66, 0.6]]), 0, 0]);
+  const pose = mode < 2 ? cam([-4 + t * 0.2, 2.2, 15.5], [0.4, -0.5, 0]) : cam([track(t, [[36, -4], [46, 0], [62, 2]]), 1.8, track(t, [[36, 15], [46, 20.5], [66, 19.5]])], [track(t, [[36, -4.5], [46, 0.2], [66, 0.6]]), track(t, [[36, -1], [46, -0.4]]), 0]);
   return (
     <Film voice={VOICE(8)} frames={FRAMES} dim={card} world={
       <Studio pose={pose} tint={mode + 1} opacity={op}>

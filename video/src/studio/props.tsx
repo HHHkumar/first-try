@@ -70,7 +70,7 @@ export const House = ({ p, lit = 1, color = '#7d5bff', roof = '#ff7a5c', s = 1, 
   <object3D position={p} scale={s}>
     <Box p={[0, 0.8, 0]} s={[1.9, 1.6, 1.7]} color={color} soft={0.2} />
     <mesh geometry={ROOF} material={gloss({ color: roof, soft: 0.2 })} position={[0, 2.05, 0]} scale={[1.65, 0.95, 1.55]} rotation={[0, PI / 4, 0]} />
-    {[-0.45, 0.45].map((x) => <Box key={x} p={[x, 0.95, 0.87]} s={[0.42, 0.5, 0.05]} color={lit > 0.5 ? glow : '#1a1040'} glow={lit * 0.85} />)}
+    {[-0.45, 0.45].map((x) => <Box key={x} p={[x, 0.95, 0.87]} s={[0.42, 0.5, 0.05]} color={lit > 0.08 ? glow : '#1a1040'} glow={lit * 0.85} opacity={lit > 0.08 ? 0.35 + 0.65 * Math.min(1, lit) : 1} />)}
     <Box p={[0, 0.3, 0.87]} s={[0.36, 0.6, 0.05]} color="#2a1a70" />
   </object3D>
 );

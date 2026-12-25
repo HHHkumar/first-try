@@ -32,7 +32,7 @@ export const Tri6 = () => {
         {mode === 0 && t > 24.4 ? (
           <>
             <Arrow3D a={[4.4, 0.35, 0.3]} b={[4.4, vert(1)[1] + 0.1, 0.3]} color={INK.b} r={0.08} gain={span(frame, T(24.6), T(31.9))} />
-            <Neon f={(u) => [-3.9 - 0.5 * Math.sin(u * Math.PI), vert(2)[1] + u * (vert(0)[1] - vert(2)[1]), 0.3]} color={INK.v} r={0.05} n={30} gain={0} dep={0} />
+<Arrow3D a={[2.5, vert(1)[1] + 0.1, 0.3]} b={[2.5, vert(0)[1], 0.3]} color={INK.p} r={0.08} gain={span(frame, T(29.2), T(31.9))} />
           </>
         ) : null}
         {mode === 1 ? (
@@ -60,6 +60,7 @@ export const Tri6 = () => {
         <>
           <Mark pose={pose} p={[5.4, 0.2, 0]} dy={-30} size={38} opacity={at(frame, 18.6) * op}>neutral</Mark>
           <Mark pose={pose} p={[4.4, -0.55, 0.3]} dx={34} align="left" size={46} color={INK.b} opacity={span(frame, T(25.4), T(31.9))}>230 V</Mark>
+          <Mark pose={pose} p={[2.5, 2.2, 0.3]} dx={34} align="left" size={46} color={INK.p} opacity={span(frame, T(29.6), T(31.9))}>more</Mark>
         </>
       ) : null}
       {mode === 1 ? (
@@ -72,7 +73,7 @@ export const Tri6 = () => {
         </>
       ) : null}
       {mode === 2 ? <><Mark pose={pose} p={[-4.4, -0.4, 0]} dx={140} align="left" size={48} color={INK.p} opacity={at(frame, 53.6) * op}>230 V</Mark><Mark pose={pose} p={[5.2, 0.9, 0]} dx={20} align="left" size={48} color={INK.b} opacity={at(frame, 55.4) * op}>400 V</Mark></> : null}
-      <Glass opacity={span(frame, T(44.2), T(51.0))}><Num label="√3" value="1.73" /><Num label="230 × 1.73" value="398" unit="V" color={INK.b} show={at(frame, 49)} /></Glass>
+      <Glass opacity={span(frame, T(44.2), T(51.0))}><Num label="√3" value="1.73" /><Num label="230 × 1.73" value="≈ 400" unit="V" color={INK.b} show={at(frame, 49)} /></Glass>
       <Cap opacity={span(frame, T(0.1), T(7.6))} kicker="Two ways to join three phases" title={frame < T(3.4) ? 'Both use the same three windings' : 'One end of each at a common point: a star'} />
       <Cap opacity={span(frame, T(7.8), T(15.3))} kicker="End to end, in a loop" title={frame < T(11.8) ? 'A triangle' : 'Engineers call it a delta'} />
       <Cap opacity={span(frame, T(15.5), T(28.9))} kicker="The star has a useful trick" title={frame < T(21.7) ? 'Its centre can carry a fourth wire, the neutral' : 'Any one phase to the neutral: 230 volts'} />

@@ -17,12 +17,12 @@ export const Tri7 = () => {
   const given = ramp(frame, T(13.8), T(19.6));
   const dark = at(frame, 30.6, 0.3) * (1 - at(frame, 40.2, 0.5));
   const broken = at(frame, 43.2, 0.7);
-  const pose = cam([track(t, [[0, -8], [10, -6], [20, 3], [60, 1]]), 2.6, track(t, [[0, 13.5], [8, 16], [16, 21], [60, 20]])], [track(t, [[0, -7], [8, -4], [16, 1.2], [60, 1.4]]), 0, 0]);
+  const pose = cam([track(t, [[0, -8], [10, -6], [20, 3], [60, 1]]), 2.6, track(t, [[0, 13.5], [8, 16], [16, 21], [60, 20]])], [track(t, [[0, -7], [8, -4], [16, 1.2], [60, 1.4]]), -0.8, 0]);
   return (
     <Film voice={VOICE(7)} frames={FRAMES} world={<Studio pose={pose} tint={3} aurora={1 - 0.4 * broken}><Street t={t} four={four} given={given} dark={dark} broken={broken} /></Studio>}>
       <Mark pose={pose} p={[-8.7, 0.1, -1.4]} dy={34} size={34} opacity={span(frame, T(2.8), T(10.5))}>transformer</Mark>
-      {HX.map((x, i) => <Mark key={x} pose={pose} p={[x, 0.3, 1]} dy={-34} size={34} color={['#ff8a95', PH[1], '#8db8ff'][i % 3]} opacity={Math.min(1, Math.max(0, given * 6 - i)) * (1 - at(frame, 40.4))}>{NAMES[i % 3]}</Mark>)}
-      {HX.map((x, i) => <Mark key={x} pose={pose} p={[x, 0.3, 1]} dy={-34} size={36} color={i % 3 === 1 ? '#ffb04c' : i % 3 === 0 ? '#9fb0ff' : '#ffffff'} opacity={at(frame, 49.4) * (i % 3 === 2 ? 0 : 1)}>{i % 3 === 1 ? 'far too much' : 'too little'}</Mark>)}
+      {HX.map((x, i) => <Mark key={x} pose={pose} p={[x, -2.55, 1.7]} dy={0} size={36} color={['#ff8a95', PH[1], '#8db8ff'][i % 3]} opacity={Math.min(1, Math.max(0, given * 6 - i)) * (1 - at(frame, 40.4))}>{NAMES[i % 3]}</Mark>)}
+      {HX.map((x, i) => <Mark key={x} pose={pose} p={[x, -2.55, 1.7]} dy={0} size={34} color={i % 3 === 1 ? '#ffb04c' : i % 3 === 0 ? '#c3ccff' : '#ffffff'} opacity={at(frame, 49.4) * (i % 3 === 2 ? 0 : 1)}>{i % 3 === 1 ? 'far too much' : 'too little'}</Mark>)}
       <Glass opacity={span(frame, T(20.3), T(27.6))}><Num label="In the neutral" value="very little" color={INK.b} /></Glass>
       <Cap opacity={span(frame, T(0.1), T(10.9))} kicker="Follow those wires to your street" title={frame < T(8.7) ? 'In: three phases, at high voltage' : 'Out: three phases, and a neutral'} />
       <Cap opacity={span(frame, T(11.1), T(27.6))} kicker="Most houses need only one phase" title={frame < T(20.3) ? 'Red, yellow, blue, and so on down the road' : 'Share them out evenly, and they nearly balance'} />
