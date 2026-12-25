@@ -600,7 +600,7 @@ CHAPTERS
 
 ## 12. Power in AC (real, reactive and apparent power; power factor)
 
-**Files:** `release/ac5/thumbnail.png` · `release/ac5/power-in-ac.srt` · length 9:10
+**Files:** `release/ac5/thumbnail.png` · `release/ac5/power-in-ac.srt` · length 9:16
 
 **Title:** Power Factor Explained in 3D: kW, kVA, kVAR | KPTCL, KPCL AE/JE
 
