@@ -1,6 +1,6 @@
 # Power in AC: The Current That Does No Work
 
-Narration script, draft 1. English, about 9.3 minutes at the pace of video 3 (1427 spoken words). Series 2 (Alternating Current), video 5 of 6. **Not yet approved.**
+Narration script, approved. English, about 9.3 minutes at the pace of video 3 (1427 spoken words). Series 2 (Alternating Current), video 5 of 6. **Approved 25 December 2026.**
 
 Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken. **Hero scene** marks a showpiece shot. Voltage in pink, current in cyan, real power in gold, reactive power in violet.
 
@@ -136,7 +136,7 @@ An old electricity meter does it beautifully. It has two coils, one for the volt
 
 In step, the disc spins. A quarter of a cycle apart, the pushes cancel, and the disc stands still, however large the current may be.
 
-In eighteen eighty-nine, Elihu Thomson brought out a meter that recorded true energy, and not just current. For the first time, a customer could be billed fairly on alternating current.
+Meters that recorded true energy, and not just current, appeared in eighteen eighty-nine. Ottó Bláthy's came from Hungary, and Elihu Thomson's from America. Now a customer could be billed fairly on alternating current.
 
 A modern electronic meter does the same sum with numbers. It measures the voltage and the current thousands of times a second, multiplies each pair, and adds them all up. Hills, less valleys. The very same landscape we started with.
 

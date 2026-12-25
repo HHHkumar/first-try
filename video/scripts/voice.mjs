@@ -23,6 +23,9 @@ const FILMS = {
   ac1: { script: 'ac-1-shape-of-ac.md', out: ['ac1'] },
   ac2: { script: 'ac-2-out-of-step.md', out: ['ac2'] },
   ac3: { script: 'ac-3-turning-arrow.md', out: ['ac3'] },
+  ac4: { script: 'ac-4-resonance.md', out: ['ac4'] },
+  ac5: { script: 'ac-5-power.md', out: ['ac5'] },
+  ac6: { script: 'ac-6-three-phase.md', out: ['ac6'] },
   shorts: { script: 'shorts.md', out: ['shorts'] },
 };
 const film = FILMS[process.argv[2]];

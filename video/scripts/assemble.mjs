@@ -22,6 +22,9 @@ const FILMS = {
   ac1: { dir: ['ac1'], voice: ['ac1'], chapters: 9, lead: () => 20, name: 'back-and-forth' },
   ac2: { dir: ['ac2'], voice: ['ac2'], chapters: 9, lead: () => 20, name: 'out-of-step' },
   ac3: { dir: ['ac3'], voice: ['ac3'], chapters: 9, lead: () => 20, name: 'the-turning-arrow' },
+  ac4: { dir: ['ac4'], voice: ['ac4'], chapters: 9, lead: () => 20, name: 'resonance' },
+  ac5: { dir: ['ac5'], voice: ['ac5'], chapters: 9, lead: () => 20, name: 'power-in-ac' },
+  ac6: { dir: ['ac6'], voice: ['ac6'], chapters: 9, lead: () => 20, name: 'three-phase' },
 };
 const film = FILMS[process.argv[2] ?? 'resistance'];
 if (!film) throw new Error(`Unknown film "${process.argv[2]}"`);

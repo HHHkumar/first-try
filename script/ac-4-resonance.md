@@ -1,6 +1,6 @@
 # Resonance: When the Coil and the Capacitor Cancel
 
-Narration script, draft 1. English, about 9.0 minutes at the pace of video 3 (1374 spoken words). Series 2 (Alternating Current), video 4 of 6. **Not yet approved.**
+Narration script, approved. English, about 9.0 minutes at the pace of video 3 (1374 spoken words). Series 2 (Alternating Current), video 4 of 6. **Approved 25 December 2026.**
 
 Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken. **Hero scene** marks a showpiece shot. Voltage across the coil in copper, across the capacitor in violet, across the resistor in pink, the supply in gold, current in cyan.
 
@@ -66,9 +66,9 @@ In an earlier video we drew two lines on one graph. The reactance of a coil clim
 
 Here it is. Last time, we saw that a coil's voltage arrow points up, and a capacitor's points down. At the crossing, the two reactances are equal. So the two arrows are the same length, in opposite directions. They cancel completely.
 
-The frequency where that happens is one, divided by two pi, times the square root of the inductance times the capacitance.
+To find the frequency where that happens, multiply the inductance by the capacitance, and take the square root. Multiply that by two pi. Then divide one by the answer.
 
-Take a coil of a tenth of a henry, and a capacitor of a hundred microfarads. Multiply them, take the square root, multiply by two pi, and turn it upside down. The answer is about fifty hertz.
+Try it with a coil of a tenth of a henry, and a capacitor of a hundred microfarads. It comes to about fifty hertz: the frequency of the mains.
 
 A bigger coil, or a bigger capacitor, and the rhythm is slower. Smaller ones, and it is faster. It is like a pendulum: the longer the string, the slower the swing.
 

@@ -1,6 +1,6 @@
 # Three Phase: Why Power Lines Come in Threes
 
-Narration script, draft 1. English, about 9.2 minutes at the pace of video 3 (1410 spoken words). Series 2 (Alternating Current), video 6 of 6. **Not yet approved.**
+Narration script, approved. English, about 9.2 minutes at the pace of video 3 (1410 spoken words). Series 2 (Alternating Current), video 6 of 6. **Approved 25 December 2026.**
 
 Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken. **Hero scene** marks a showpiece shot. The three phases are red, yellow and blue throughout.
 
@@ -88,7 +88,7 @@ But they do not peak together. Red peaks first, then yellow, then blue, then red
 
 Put a cage of metal bars in the middle. The turning field sweeps across it and induces currents in it, and those currents drag the cage round after the field. That is an induction motor. No brushes. No magnets. No connection to the turning part at all.
 
-In Italy, Galileo Ferraris built a small machine around a turning field in eighteen eighty-five. Nikola Tesla patented his motors in eighteen eighty-eight. Both used two phases. And in eighteen eighty-nine, in Berlin, Mikhail Dolivo-Dobrovolsky of the firm AEG built one with three, very much like the motors we use today.
+In Italy, Galileo Ferraris built a small machine around a turning field in eighteen eighty-five. Nikola Tesla patented his motors in eighteen eighty-eight. Their early machines mostly used two phases. And in eighteen eighty-nine, in Berlin, Mikhail Dolivo-Dobrovolsky of the firm AEG built one with three, very much like the motors we use today.
 
 A great deal of the world's electricity still goes into motors like these.
 
@@ -132,7 +132,7 @@ The neutral matters more than it seems. If it breaks while the houses are drawin
 
 ## 8. How much power, and the line that proved it
 
-**On screen:** *P = √3 × V × I × cos φ*. A worked motor: 400 V, 10 A, power factor 0.8, about 5 500 W. Timeline: 1891. **Hero scene:** a map of Germany at night, a waterfall at Lauffen on the river Neckar, and a line of light running 175 kilometres to Frankfurt, where a thousand lamps come on and an artificial waterfall begins to flow.
+**On screen:** *P = √3 × V × I × cos φ*. A worked motor: 400 V, 10 A, power factor 0.8, about 5 500 W. Timeline: 1891. **Hero scene:** a map of Germany at night, a waterfall at Lauffen on the river Neckar, and a line of light running 175 kilometres to Frankfurt, where rows of lamps come on and an artificial waterfall begins to flow.
 
 How much power does a three-phase motor take?
 
@@ -142,7 +142,7 @@ A motor on four hundred volts, drawing ten amperes, with a power factor of zero 
 
 The world was convinced in a single summer. In eighteen ninety-one, Frankfurt in Germany held an electrical exhibition. The engineers set out to light it from a waterfall at Lauffen, a hundred and seventy-five kilometres away, along three thin wires. Many people doubted it could be done.
 
-It worked. About three quarters of the power that left the river arrived. A thousand lamps were lit, and a motor pumped water for an artificial waterfall. A waterfall in Frankfurt, driven by a waterfall in Lauffen.
+It worked. About three quarters of the power that left the river arrived. Rows of lamps lit up, and a motor pumped water for an artificial waterfall. A waterfall in Frankfurt, driven by a waterfall in Lauffen.
 
 Almost every power grid built since has followed that pattern.
 

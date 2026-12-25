@@ -1,0 +1,668 @@
+{
+ "chapter": 1,
+ "title": "More out than in",
+ "characters": 612,
+ "duration": 43.467755,
+ "words": [
+  {
+   "text": "Here",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 0.32,
+   "end": 0.4,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 0.48,
+   "end": 0.56,
+   "paragraph": 0
+  },
+  {
+   "text": "small",
+   "start": 0.72,
+   "end": 0.88,
+   "paragraph": 0
+  },
+  {
+   "text": "supply.",
+   "start": 0.96,
+   "end": 1.64,
+   "paragraph": 0
+  },
+  {
+   "text": "Ten",
+   "start": 1.84,
+   "end": 2,
+   "paragraph": 0
+  },
+  {
+   "text": "volts.",
+   "start": 2.08,
+   "end": 2.96,
+   "paragraph": 0
+  },
+  {
+   "text": "It",
+   "start": 3.04,
+   "end": 3.12,
+   "paragraph": 0
+  },
+  {
+   "text": "feeds",
+   "start": 3.2,
+   "end": 3.44,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 3.52,
+   "end": 3.6,
+   "paragraph": 0
+  },
+  {
+   "text": "resistor,",
+   "start": 3.72,
+   "end": 4.48,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 4.56,
+   "end": 4.64,
+   "paragraph": 0
+  },
+  {
+   "text": "coil",
+   "start": 4.84,
+   "end": 5.04,
+   "paragraph": 0
+  },
+  {
+   "text": "and",
+   "start": 5.28,
+   "end": 5.44,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 5.48,
+   "end": 5.52,
+   "paragraph": 0
+  },
+  {
+   "text": "capacitor,",
+   "start": 5.6,
+   "end": 6.48,
+   "paragraph": 0
+  },
+  {
+   "text": "one",
+   "start": 6.6,
+   "end": 6.72,
+   "paragraph": 0
+  },
+  {
+   "text": "after",
+   "start": 6.8,
+   "end": 7.04,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 7.12,
+   "end": 7.2,
+   "paragraph": 0
+  },
+  {
+   "text": "other.",
+   "start": 7.28,
+   "end": 8.16,
+   "paragraph": 0
+  },
+  {
+   "text": "Put",
+   "start": 8.24,
+   "end": 8.32,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 8.36,
+   "end": 8.4,
+   "paragraph": 1
+  },
+  {
+   "text": "voltmeter",
+   "start": 8.48,
+   "end": 9.12,
+   "paragraph": 1
+  },
+  {
+   "text": "across",
+   "start": 9.2,
+   "end": 9.52,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 9.6,
+   "end": 9.68,
+   "paragraph": 1
+  },
+  {
+   "text": "coil.",
+   "start": 9.84,
+   "end": 10.48,
+   "paragraph": 1
+  },
+  {
+   "text": "It",
+   "start": 10.56,
+   "end": 10.64,
+   "paragraph": 1
+  },
+  {
+   "text": "reads",
+   "start": 10.72,
+   "end": 11.04,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 11.12,
+   "end": 11.2,
+   "paragraph": 1
+  },
+  {
+   "text": "hundred",
+   "start": 11.28,
+   "end": 11.52,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 11.6,
+   "end": 11.76,
+   "paragraph": 1
+  },
+  {
+   "text": "fifty-eight",
+   "start": 11.867,
+   "end": 12.32,
+   "paragraph": 1
+  },
+  {
+   "text": "volts.",
+   "start": 12.44,
+   "end": 13.28,
+   "paragraph": 1
+  },
+  {
+   "text": "Across",
+   "start": 13.36,
+   "end": 13.68,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 13.72,
+   "end": 13.76,
+   "paragraph": 2
+  },
+  {
+   "text": "capacitor,",
+   "start": 13.84,
+   "end": 14.72,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 14.8,
+   "end": 14.88,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 14.92,
+   "end": 15.2,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 15.28,
+   "end": 15.36,
+   "paragraph": 2
+  },
+  {
+   "text": "fifty-eight",
+   "start": 15.467,
+   "end": 15.84,
+   "paragraph": 2
+  },
+  {
+   "text": "volts",
+   "start": 15.92,
+   "end": 16.16,
+   "paragraph": 2
+  },
+  {
+   "text": "again.",
+   "start": 16.24,
+   "end": 17.04,
+   "paragraph": 2
+  },
+  {
+   "text": "From",
+   "start": 17.12,
+   "end": 17.2,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 17.24,
+   "end": 17.28,
+   "paragraph": 2
+  },
+  {
+   "text": "supply",
+   "start": 17.52,
+   "end": 17.76,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 17.88,
+   "end": 18,
+   "paragraph": 2
+  },
+  {
+   "text": "ten.",
+   "start": 18.08,
+   "end": 19.04,
+   "paragraph": 2
+  },
+  {
+   "text": "Now",
+   "start": 19.12,
+   "end": 19.28,
+   "paragraph": 3
+  },
+  {
+   "text": "put",
+   "start": 19.36,
+   "end": 19.44,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 19.52,
+   "end": 19.6,
+   "paragraph": 3
+  },
+  {
+   "text": "meter",
+   "start": 19.76,
+   "end": 19.92,
+   "paragraph": 3
+  },
+  {
+   "text": "across",
+   "start": 20,
+   "end": 20.32,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 20.4,
+   "end": 20.48,
+   "paragraph": 3
+  },
+  {
+   "text": "coil",
+   "start": 20.68,
+   "end": 20.88,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 20.96,
+   "end": 21.12,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 21.16,
+   "end": 21.2,
+   "paragraph": 3
+  },
+  {
+   "text": "capacitor",
+   "start": 21.28,
+   "end": 21.84,
+   "paragraph": 3
+  },
+  {
+   "text": "together.",
+   "start": 21.92,
+   "end": 22.88,
+   "paragraph": 3
+  },
+  {
+   "text": "It",
+   "start": 22.96,
+   "end": 23.04,
+   "paragraph": 3
+  },
+  {
+   "text": "reads",
+   "start": 23.12,
+   "end": 23.44,
+   "paragraph": 3
+  },
+  {
+   "text": "almost",
+   "start": 23.52,
+   "end": 23.92,
+   "paragraph": 3
+  },
+  {
+   "text": "nothing.",
+   "start": 24.08,
+   "end": 25.12,
+   "paragraph": 3
+  },
+  {
+   "text": "No",
+   "start": 25.2,
+   "end": 25.28,
+   "paragraph": 4
+  },
+  {
+   "text": "energy",
+   "start": 25.36,
+   "end": 25.76,
+   "paragraph": 4
+  },
+  {
+   "text": "has",
+   "start": 25.84,
+   "end": 25.92,
+   "paragraph": 4
+  },
+  {
+   "text": "been",
+   "start": 26,
+   "end": 26.16,
+   "paragraph": 4
+  },
+  {
+   "text": "created",
+   "start": 26.4,
+   "end": 26.64,
+   "paragraph": 4
+  },
+  {
+   "text": "here,",
+   "start": 26.76,
+   "end": 27.2,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 27.32,
+   "end": 27.44,
+   "paragraph": 4
+  },
+  {
+   "text": "no",
+   "start": 27.52,
+   "end": 27.68,
+   "paragraph": 4
+  },
+  {
+   "text": "law",
+   "start": 27.76,
+   "end": 28,
+   "paragraph": 4
+  },
+  {
+   "text": "has",
+   "start": 28.08,
+   "end": 28.24,
+   "paragraph": 4
+  },
+  {
+   "text": "been",
+   "start": 28.32,
+   "end": 28.4,
+   "paragraph": 4
+  },
+  {
+   "text": "broken.",
+   "start": 28.48,
+   "end": 29.44,
+   "paragraph": 4
+  },
+  {
+   "text": "But",
+   "start": 29.52,
+   "end": 29.6,
+   "paragraph": 4
+  },
+  {
+   "text": "something",
+   "start": 29.8,
+   "end": 30,
+   "paragraph": 4
+  },
+  {
+   "text": "special",
+   "start": 30.16,
+   "end": 30.56,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 30.64,
+   "end": 30.72,
+   "paragraph": 4
+  },
+  {
+   "text": "happening,",
+   "start": 30.8,
+   "end": 31.6,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 31.68,
+   "end": 31.76,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 31.84,
+   "end": 31.92,
+   "paragraph": 4
+  },
+  {
+   "text": "happens",
+   "start": 31.96,
+   "end": 32.4,
+   "paragraph": 4
+  },
+  {
+   "text": "at",
+   "start": 32.48,
+   "end": 32.64,
+   "paragraph": 4
+  },
+  {
+   "text": "only",
+   "start": 32.72,
+   "end": 33.04,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 33.12,
+   "end": 33.28,
+   "paragraph": 4
+  },
+  {
+   "text": "frequency.",
+   "start": 33.36,
+   "end": 34.48,
+   "paragraph": 4
+  },
+  {
+   "text": "It",
+   "start": 34.56,
+   "end": 34.64,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 34.72,
+   "end": 34.8,
+   "paragraph": 4
+  },
+  {
+   "text": "called",
+   "start": 34.88,
+   "end": 35.12,
+   "paragraph": 4
+  },
+  {
+   "text": "resonance.",
+   "start": 35.44,
+   "end": 36.64,
+   "paragraph": 4
+  },
+  {
+   "text": "It",
+   "start": 36.68,
+   "end": 36.72,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 36.8,
+   "end": 36.88,
+   "paragraph": 4
+  },
+  {
+   "text": "how",
+   "start": 36.96,
+   "end": 37.12,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 37.2,
+   "end": 37.28,
+   "paragraph": 4
+  },
+  {
+   "text": "radio",
+   "start": 37.36,
+   "end": 37.76,
+   "paragraph": 4
+  },
+  {
+   "text": "finds",
+   "start": 37.84,
+   "end": 38.24,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 38.32,
+   "end": 38.48,
+   "paragraph": 4
+  },
+  {
+   "text": "station",
+   "start": 38.56,
+   "end": 38.96,
+   "paragraph": 4
+  },
+  {
+   "text": "among",
+   "start": 39.04,
+   "end": 39.28,
+   "paragraph": 4
+  },
+  {
+   "text": "many,",
+   "start": 39.36,
+   "end": 40.08,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 40.12,
+   "end": 40.16,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 40.24,
+   "end": 40.32,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 40.4,
+   "end": 40.48,
+   "paragraph": 4
+  },
+  {
+   "text": "something",
+   "start": 40.68,
+   "end": 40.88,
+   "paragraph": 4
+  },
+  {
+   "text": "power",
+   "start": 41.04,
+   "end": 41.36,
+   "paragraph": 4
+  },
+  {
+   "text": "engineers",
+   "start": 41.52,
+   "end": 41.92,
+   "paragraph": 4
+  },
+  {
+   "text": "work",
+   "start": 42,
+   "end": 42.24,
+   "paragraph": 4
+  },
+  {
+   "text": "hard",
+   "start": 42.32,
+   "end": 42.64,
+   "paragraph": 4
+  },
+  {
+   "text": "to",
+   "start": 42.72,
+   "end": 42.8,
+   "paragraph": 4
+  },
+  {
+   "text": "avoid.",
+   "start": 43.04,
+   "end": 43.52,
+   "paragraph": 4
+  }
+ ]
+}
