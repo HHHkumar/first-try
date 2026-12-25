@@ -1,4 +1,4 @@
-# YouTube metadata for all ten videos
+# YouTube metadata for all thirteen videos
 
 Channel: `youtube.com/@electricalmcqs`
 
