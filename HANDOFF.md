@@ -20,11 +20,11 @@ Last updated: 25 December 2026.
 
 **Waiting on the owner:**
 
-1. **Short 10** for The Turning Arrow: draft script at `script/short-10-draft.md`. Not approved, not voiced.
-2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. It needs the owner's yes and a Netlify token (section 9).
+1. The next long series (see the options in the chat of 25 December; nothing scripted yet).
+2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. The owner said yes on 25 December, but Netlify rejects the saved token (401), so it needs a new one (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
-4. **Shorts 11 to 13** for AC videos 4–6: draft scripts at `script/shorts-ac-4-5-6-draft.md`. Not approved, not voiced.
+**Shorts 10 to 13** (AC videos 3–6): approved and voiced on 25 December 2026 (**never regenerate the voice**), built as `S10`–`S13` in the studio look. `src/films/shorts/tall.tsx` holds the portrait camera, scene cuts and pinned labels; pass `small` to `ShortShell` for a one-line headline. Upload text and covers are in `video/release/shorts/`. In a cloud session, `scripts/voice.mjs` needs `NODE_USE_ENV_PROXY=1`, or ElevenLabs answers 401.
 
 **Next:** Lab experiments for AC videos 4–6, and the owner's choice of the next series.
 
@@ -230,9 +230,9 @@ Conventions in a Short:
 
 ## 11. Next actions
 
-1. Get the owner's decision on `script/short-10-draft.md`, then voice, build and deliver Short 10.
+1. Get the owner's choice of the next series, then draft its first script.
 2. Deploy Lab experiment 10 once the owner agrees (draft deploy first, section 9).
-3. Get the owner's decision on Shorts 11 to 13, and ask the owner which series comes next.
+3. Lab experiments for AC videos 4–6, if the owner wants them.
 4. If the owner asks, make stacked 9:16 versions of the long films for Instagram or Facebook.
 5. Carry out whichever other growth actions the owner picks from section 12. The titles are done.
 

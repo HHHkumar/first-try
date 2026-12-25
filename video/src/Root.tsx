@@ -141,6 +141,10 @@ import { S6, S6_FRAMES } from './films/shorts/S6';
 import { S7, S7_FRAMES } from './films/shorts/S7';
 import { S8, S8_FRAMES } from './films/shorts/S8';
 import { S9, S9_FRAMES } from './films/shorts/S9';
+import { S10, S10_FRAMES } from './films/shorts/S10';
+import { S11, S11_FRAMES } from './films/shorts/S11';
+import { S12, S12_FRAMES } from './films/shorts/S12';
+import { S13, S13_FRAMES } from './films/shorts/S13';
 // SHORTS-IMPORTS
 import { StyleAC } from './films/ac/StyleAC';
 import { IndThumb } from './films/inductance/IndThumb';
@@ -321,6 +325,10 @@ export const Root = () => (
     <Composition id="S7" component={S7} durationInFrames={S7_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="S8" component={S8} durationInFrames={S8_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="S9" component={S9} durationInFrames={S9_FRAMES} fps={FPS} width={1080} height={1920} />
+    <Composition id="S10" component={S10} durationInFrames={S10_FRAMES} fps={FPS} width={1080} height={1920} />
+    <Composition id="S11" component={S11} durationInFrames={S11_FRAMES} fps={FPS} width={1080} height={1920} />
+    <Composition id="S12" component={S12} durationInFrames={S12_FRAMES} fps={FPS} width={1080} height={1920} />
+    <Composition id="S13" component={S13} durationInFrames={S13_FRAMES} fps={FPS} width={1080} height={1920} />
     {/* SHORTS */}
     <Composition id="LookA" component={LookA} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="LookB" component={LookB} durationInFrames={150} fps={FPS} width={W} height={H} />

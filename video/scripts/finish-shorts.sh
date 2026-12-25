@@ -1,7 +1,7 @@
 #!/bin/bash
 # Normalise each rendered Short to -14 LUFS and give it its upload name.
 #   scripts/finish-shorts.sh 1 2 3 ...
-names=(x snail-in-your-wire invisible-push two-plates compass-needle why-switches-spark light power-station socket runs-late)
+names=(x snail-in-your-wire invisible-push two-plates compass-needle why-switches-spark light power-station socket runs-late sixty-plus-eighty 158-volts missing-watts three-wires)
 out=out/final/shorts/upload; mkdir -p $out
 for n in "$@"; do
   ffmpeg -v error -y -i out/final/shorts/ch$n.mp4 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p \

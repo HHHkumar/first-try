@@ -1,6 +1,6 @@
 # Short 10, draft: "60 + 80 = 100?"
 
-For AC video 3, The Turning Arrow. **Not approved, not voiced.** Once approved, it moves into `shorts.md` as section 10. About 190 spoken words, 70 to 75 seconds.
+For AC video 3, The Turning Arrow. **Approved and voiced on 25 December 2026; the live text is in `shorts.md`.** Once approved, it moves into `shorts.md` as section 10. About 190 spoken words, 70 to 75 seconds.
 
 ---
 

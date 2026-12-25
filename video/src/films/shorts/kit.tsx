@@ -94,13 +94,17 @@ export const SHORTS: Omit<ShortInfo, 'headline'>[] = [
   { n: 7, id: 'generator', film: 'The Field That Moves the World', lab: 'generator' },
   { n: 8, id: 'ac', film: 'Back and Forth', lab: 'ac' },
   { n: 9, id: 'rlc', film: 'Out of Step', lab: 'rlc' },
+  { n: 10, id: 'phasor', film: 'The Turning Arrow', lab: 'phasor' },
+  { n: 11, id: 'resonance', film: 'Resonance', lab: 'phasor' },
+  { n: 12, id: 'power', film: 'Power in AC', lab: 'phasor' },
+  { n: 13, id: 'three-phase', film: 'Three Phase', lab: 'ac' },
 ];
 
 const HAZE =
   'radial-gradient(ellipse 80% 40% at 15% 18%, rgba(0,220,200,0.24), rgba(0,220,200,0) 70%), radial-gradient(ellipse 80% 45% at 90% 35%, rgba(214,60,255,0.22), rgba(214,60,255,0) 70%), radial-gradient(ellipse 100% 30% at 50% 100%, rgba(60,90,255,0.28), rgba(60,90,255,0) 75%)';
 
 /** The frame every Short shares. `endAt` is when the closing line begins. */
-export const ShortShell = ({ n, voice, headline, endAt, world, children }: { n: number; voice: { duration: number; words: Word[] }; headline: ReactNode; endAt: number; world: ReactNode; children?: ReactNode }) => {
+export const ShortShell = ({ n, voice, headline, endAt, world, haze = 1, small, children }: { haze?: number; small?: ReactNode; n: number; voice: { duration: number; words: Word[] }; headline: ReactNode; endAt: number; world: ReactNode; children?: ReactNode }) => {
   const frame = useCurrentFrame();
   const info = SHORTS[n - 1];
   const total = shortFrames(voice.duration);
@@ -111,14 +115,16 @@ export const ShortShell = ({ n, voice, headline, endAt, world, children }: { n: 
   return (
     <AbsoluteFill style={{ backgroundColor: BG, fontFamily: sora, color: '#fff' }}>
       <AbsoluteFill style={{ opacity: 1 - 0.78 * end }}>{world}</AbsoluteFill>
-      <AbsoluteFill style={{ mixBlendMode: 'screen', background: HAZE }} />
+      <AbsoluteFill style={{ mixBlendMode: 'screen', background: HAZE, opacity: haze }} />
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(11,7,34,0.85) 0%, rgba(11,7,34,0) 22%, rgba(11,7,34,0) 58%, rgba(11,7,34,0.55) 80%, rgba(11,7,34,0.85) 100%)' }} />
       {/* progress bar */}
       <div style={{ position: 'absolute', left: 0, top: 0, height: 10, width: `${(frame / total) * 100}%`, background: `linear-gradient(90deg, ${PINK}, ${CYAN})` }} />
       {/* headline: big for the hook, then held smaller at the top */}
-      <div style={{ position: 'absolute', left: 70, right: 70, top: interpolate(hookBig, [0, 1], [150, 300]), textAlign: 'center', opacity: 1 - end }}>
+      <div style={{ position: 'absolute', left: 70, right: 70, top: interpolate(hookBig, [0, 1], [small ? 100 : 150, small ? 130 : 300]), textAlign: 'center', opacity: 1 - end }}>
         <div style={{ fontSize: 30, fontWeight: 600, letterSpacing: 7, color: TEAL, textTransform: 'uppercase', marginBottom: 14 }}>Electrical MCQs · in 90 seconds</div>
-        <div style={{ fontSize: interpolate(hookBig, [0, 1], [62, 104]), fontWeight: 700, lineHeight: 1.04, letterSpacing: -2, textShadow: '0 0 40px rgba(11,7,34,0.9), 0 4px 0 rgba(0,0,0,0.45)' }}>{headline}</div>
+        <div style={{ fontSize: interpolate(hookBig, [0, 1], [62, 104]), fontWeight: 700, lineHeight: 1.04, letterSpacing: -2, opacity: small ? Math.max(0, hookBig * 2 - 1) : 1, textShadow: '0 0 40px rgba(11,7,34,0.9), 0 4px 0 rgba(0,0,0,0.45)' }}>{headline}</div>
+        {/* the studio Shorts swap to a one-line headline, which leaves room for the scene */}
+        {small ? <div style={{ position: 'absolute', left: 0, right: 0, top: 50, fontSize: 46, fontWeight: 700, letterSpacing: -1, whiteSpace: 'nowrap', opacity: Math.max(0, 1 - hookBig * 2), textShadow: '0 0 40px rgba(11,7,34,0.9)' }}>{small}</div> : null}
       </div>
       {cover ? (
         <div style={{ position: 'absolute', left: 0, right: 0, top: 1420, textAlign: 'center' }}>

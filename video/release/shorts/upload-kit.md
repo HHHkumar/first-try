@@ -1,6 +1,6 @@
 # Shorts upload kit — Electrical MCQs
 
-Nine vertical Shorts (1080 × 1920, about 70–77 seconds each), one for each long-form explainer.
+Thirteen vertical Shorts (1080 × 1920, about 68–79 seconds each), one for each long-form explainer.
 Each file below has: the video, a cover image, a title, a description, hashtags, tags, a pinned comment, and an Instagram / Facebook caption.
 
 | # | Video file | Cover | Full video it points to | Lab link |
@@ -14,6 +14,10 @@ Each file below has: the video, a cover image, a title, a description, hashtags,
 | 7 | `short-7-power-station.mp4` | `cover-7.png` | The Field That Moves the World | electricalmcqs.in/lab/#generator |
 | 8 | `short-8-socket.mp4` | `cover-8.png` | Back and Forth | electricalmcqs.in/lab/#ac |
 | 9 | `short-9-runs-late.mp4` | `cover-9.png` | Out of Step | electricalmcqs.in/lab/#rlc |
+| 10 | `short-10-sixty-plus-eighty.mp4` | `cover-10.png` | The Turning Arrow | electricalmcqs.in/lab/#phasor (not live yet; use /lab) |
+| 11 | `short-11-158-volts.mp4` | `cover-11.png` | Resonance | electricalmcqs.in/lab |
+| 12 | `short-12-missing-watts.mp4` | `cover-12.png` | Power in AC | electricalmcqs.in/lab |
+| 13 | `short-13-three-wires.mp4` | `cover-13.png` | Three Phase | electricalmcqs.in/lab |
 
 ---
 
@@ -285,6 +289,112 @@ Remember it with one word: CIVIL. In a capacitor (C), current (I) comes before v
 **Instagram / Facebook caption:**
 In a coil, the current runs late. In a capacitor, it runs early. Remember it with one word: CIVIL. 🧠⚡ Full video on YouTube, interactive lab at electricalmcqs.in/lab (link in bio).
 #electricalengineering #engineeringstudent #physics #examtips #stem #electronics
+
+---
+
+## 10. 60 + 80 = 100?
+
+**Title (YouTube):** 60 V + 80 V = 100 V? Phasors explained | KPTCL AE/JE #shorts
+
+**Description:**
+```
+Put a resistor and a coil in series. The meters read 60 V and 80 V. Across both, they read 100 V, not 140.
+
+The two voltages peak at different moments, so they add like arrows at right angles: 60² + 80² = 100². Those arrows are called phasors, and the same triangle gives you impedance.
+
+▶ Full explainer: The Turning Arrow (linked above)
+⚡ Try the interactive lab: https://electricalmcqs.in/lab
+
+#phasors #impedance #accircuits #electricalengineering #shorts
+```
+
+**Tags:** `phasor diagram, impedance triangle, rl series circuit, voltage triangle, ac circuits, resistance reactance impedance, kptcl ae, kptcl je, electrical engineering exam, physics shorts`
+
+**Pinned comment:** Quick one: 30 V across a resistor and 40 V across a coil in series. What is the supply voltage? Answer below 👇
+
+**Instagram / Facebook caption:**
+60 volts plus 80 volts is 100 volts, and the meter is not broken. ⚡ In AC, voltages add like arrows. Full video on YouTube.
+#electricalengineering #phasor #engineeringstudent #physics #examtips #stem
+
+---
+
+## 11. Ten volts in, 158 volts out
+
+**Title (YouTube):** 10 V in, 158 V out! Resonance explained | KPTCL AE/JE #shorts
+
+**Description:**
+```
+A 10 V supply, and 158 V across the coil. No law is broken: the capacitor has 158 V too, pushing the opposite way, so the supply never feels either.
+
+It works like a child on a swing. Small pushes at the right rhythm build into something huge. That is resonance, and it is how a radio picks one station.
+
+Values used: 2 Ω, 0.1 H and 100 µF at about 50 Hz.
+
+▶ Full explainer: Resonance (linked above)
+⚡ Try the interactive lab: https://electricalmcqs.in/lab
+
+#resonance #accircuits #electricalengineering #radio #shorts
+```
+
+**Tags:** `series resonance, resonance in ac circuits, resonant frequency, q factor, lc circuit, voltage magnification, radio tuning, kptcl ae, kptcl je, electrical engineering exam`
+
+**Pinned comment:** At series resonance, is the current at its largest or its smallest? Answer below 👇
+
+**Instagram / Facebook caption:**
+10 volts in, 158 volts out. ⚡ It is the same trick as pushing a swing at the right moment. Full video on YouTube.
+#electricalengineering #resonance #engineeringstudent #physics #radio #stem
+
+---
+
+## 12. Where did 460 watts go?
+
+**Title (YouTube):** Where did 460 W go? Power factor explained | KPTCL AE/JE #shorts
+
+**Description:**
+```
+230 V × 10 A should be 2300 W. The wattmeter says 1840 W. The other 460 were never used.
+
+Part of the current only builds the motor's magnetic field and hands the energy back. Think of a glass of lassi: the drink is real power, the froth is reactive power, and the glass must hold both. A capacitor beside the motor supplies the froth on the spot, and the supply current drops from 10 A to 8 A.
+
+▶ Full explainer: Power in AC (linked above)
+⚡ Try the interactive lab: https://electricalmcqs.in/lab
+
+#powerfactor #accircuits #electricalengineering #capacitor #shorts
+```
+
+**Tags:** `power factor, real power reactive power, apparent power, power triangle, power factor correction, capacitor bank, kva kw kvar, kptcl ae, kptcl je, electrical engineering exam`
+
+**Pinned comment:** A load takes 5 kVA at a power factor of 0.6. How many kilowatts is that? Answer below 👇
+
+**Instagram / Facebook caption:**
+Power factor, explained with a glass of lassi. 🥛⚡ The drink is real power. The froth is reactive power. Full video on YouTube.
+#electricalengineering #powerfactor #engineeringstudent #physics #examtips #stem
+
+---
+
+## 13. Why do power lines have three wires?
+
+**Title (YouTube):** Why do power lines have 3 wires? Three phase explained | KPTCL #shorts
+
+**Description:**
+```
+Count the thick wires on a power line. Three, six, or twelve: almost always a multiple of three.
+
+Three circuits need six wires. Run each one a third of a cycle behind the last, and with equal loads the return currents cancel at every instant. The return wire can go. Same power, half the metal. And three coils in a ring make a magnetic field that turns by itself: the induction motor.
+
+▶ Full explainer: Three Phase (linked above)
+⚡ Try the interactive lab: https://electricalmcqs.in/lab
+
+#threephase #powerlines #electricalengineering #inductionmotor #shorts
+```
+
+**Tags:** `three phase power, why three phase, three phase system, balanced load, neutral current, rotating magnetic field, induction motor, transmission line, kptcl ae, kptcl je`
+
+**Pinned comment:** Count the thick wires on the power line nearest you. How many did you find? 👇
+
+**Instagram / Facebook caption:**
+Next time you pass a power line, count the thick wires. ⚡ There is a reason it is almost always a multiple of three. Full video on YouTube.
+#electricalengineering #threephase #engineeringstudent #physics #powerlines #stem
 
 ---
 

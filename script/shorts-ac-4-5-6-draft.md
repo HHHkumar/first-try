@@ -1,6 +1,6 @@
 # Shorts 11 to 13, drafts: for AC videos 4, 5 and 6
 
-**Not approved, not voiced.** Once approved, they move into `shorts.md` as sections 11 to 13. Lines in plain text are spoken. Lines marked **On screen** are not. Each runs about 60 to 70 seconds of speech.
+**Approved and voiced on 25 December 2026; the live text is in `shorts.md`.** Once approved, they move into `shorts.md` as sections 11 to 13. Lines in plain text are spoken. Lines marked **On screen** are not. Each runs about 60 to 70 seconds of speech.
 
 ---
 
