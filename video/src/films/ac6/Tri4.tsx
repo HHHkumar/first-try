@@ -18,8 +18,8 @@ export const Tri4 = () => {
   const cuts = [-1, 34.0, 45.5, 99];
   const { mode, op } = cutter(frame, t, cuts);
   const w = t * 0.9;
-  const stack = at(frame, 16.8, 4.5);
-  const n = t < 50.6 ? 1 : t < 51.7 ? 2 : 3;
+  const stack = at(frame, 16.8, 8.6);
+  const n = 1 + at(frame, 50.6, 0.6) + at(frame, 51.7, 0.6);
   const pose = [cam([5 - t * 0.14, 2.4 + t * 0.02, 20], [0, -0.1, 0]), cam([-4 + (t - 34) * 0.4, 2.2, 16.5], [0.6, -0.5, 0]), cam([-2 + (t - 45) * 0.25, 1.4, 15], [0, 0.3, 0])][Math.min(mode, 2)];
   return (
     <Film voice={VOICE(4)} frames={FRAMES} world={
@@ -36,14 +36,14 @@ export const Tri4 = () => {
         {mode === 2 ? <Crank n={n} a={t * 2.4} /> : null}
       </Studio>
     }>
-      {mode === 0 ? <Mark pose={pose} p={[0, 2.1, 0.2]} dy={-54} size={48} opacity={at(frame, 24.6) * op}>the total: perfectly flat</Mark> : null}
-      {mode === 2 ? <Glass opacity={op}><Num label="Pedals" value={`${n}`} color={INK.p} /></Glass> : null}
+      {mode === 0 ? <Mark pose={pose} p={[0, 2.1, 0.2]} dy={-54} size={48} opacity={at(frame, 28.3) * op}>the total: perfectly flat</Mark> : null}
+      {mode === 2 ? <Glass opacity={op}><Num label="Pedals" value={`${Math.round(n)}`} color={INK.p} /></Glass> : null}
       <Cap opacity={span(frame, T(0.1), T(8.7))} kicker="Last time, we left a problem" title="Power that swells and fades, 100 times a second" />
-      <Cap opacity={span(frame, T(8.9), T(16.6))} kicker="Three phases: the power in each" title="Three sets of hills, a third of a cycle apart" />
-      <Cap opacity={span(frame, T(16.8), T(24.4))} kicker="Add them together" title="The hills of one fill in the valleys of the others" />
-      <Cap opacity={span(frame, T(24.6), T(33.8))} kicker="The total does not ripple at all" title={frame < T(30.2) ? 'It is perfectly flat' : 'Three pulsing supplies, one steady flow'} />
-      <Cap opacity={span(frame, T(34.2), T(45.3))} kicker="For a large motor, driving a pump or a mill" title={frame < T(41.3) ? 'It matters very much' : 'The push never fades. It simply turns.'} />
-      <Cap opacity={span(frame, T(45.8), T(99))} kicker="You know it from a bicycle" title={frame < T(50.5) ? 'One pedal: a push, then a gap' : frame < T(51.7) ? 'Two are better' : 'Three, evenly spaced: never a gap'} />
+      <Cap opacity={span(frame, T(8.9), T(16.6))} kicker="Now take three phases" title={frame < T(12.6) ? 'Draw the power in each' : 'Three sets of hills, a third of a cycle apart'} />
+      <Cap opacity={span(frame, T(16.8), T(25.7))} kicker="Add them together" title={frame < T(21.1) ? 'Where one falls, another is rising' : 'The hills of one fill in the valleys of the others'} />
+      <Cap opacity={span(frame, T(25.9), T(33.8))} kicker="When you work it out" title={frame < T(28.2) ? 'The total does not ripple at all' : frame < T(30.2) ? 'It is perfectly flat' : 'Three pulsing supplies, one steady flow'} />
+      <Cap opacity={span(frame, T(34.2), T(45.3))} kicker={frame < T(36.1) ? 'For a lamp' : 'But for a large motor'} title={frame < T(36.1) ? 'It hardly matters' : frame < T(39.5) ? 'Driving a pump or a mill' : frame < T(41.3) ? 'It matters very much' : 'The push never fades. It simply turns.'} />
+      <Cap opacity={span(frame, T(45.8), T(99))} kicker="You know it from a bicycle" title={frame < T(50.5) ? 'One pedal: a push, then a gap' : frame < T(51.7) ? 'Two are better' : frame < T(53.9) ? 'And three, evenly spaced' : 'Three, evenly spaced: never a gap'} />
       <Strip frame={frame} entries={STRIP} />
     </Film>
   );

@@ -15,7 +15,7 @@ const FRAMES = TRI6_FRAMES;
 export const Tri6 = () => {
   const frame = useCurrentFrame();
   const t = now(frame);
-  const cuts = [-1, 32.0, 51.1, 99];
+  const cuts = [-1, 32.0, 52.0, 99];
   const { mode, op } = cutter(frame, t, cuts);
   const d = at(frame, 7.8, 1.4) - at(frame, 15.4, 1.4);
   const o: V3 = [-1.4, 0.1, 0];
@@ -51,35 +51,35 @@ export const Tri6 = () => {
             <Rod a={[-4.2, 1.64, -0.6]} b={[-4.2, 0.4, 0]} r={0.05} m={gloss({ color: '#ffffff' })} />
             <Bulb p={[-4.4, -0.6, 0]} on={at(frame, 53.4)} s={1.5} />
             {PH.map((c, k) => <Rod key={c} a={[3.0 + k * 0.45, 2.9 - k * 0.42, -0.6]} b={[3.0 + k * 0.45, -0.4, -0.2]} r={0.05} m={gloss({ color: c })} />)}
-            <Motor p={[3.5, -1.3, 0]} turn={Math.max(0, t - 54.6) * 6} s={1.0} />
+            <Motor p={[3.5, -1.3, 0]} turn={Math.max(0, t - 55.5) * 6} s={1.0} />
           </>
         ) : null}
       </Studio>
     }>
       {mode === 0 ? (
         <>
-          <Mark pose={pose} p={[5.4, 0.2, 0]} dy={-30} size={38} opacity={at(frame, 18.6) * op}>neutral</Mark>
-          <Mark pose={pose} p={[4.4, -0.55, 0.3]} dx={34} align="left" size={46} color={INK.b} opacity={span(frame, T(25.4), T(31.9))}>230 V</Mark>
-          <Mark pose={pose} p={[2.5, 2.2, 0.3]} dx={34} align="left" size={46} color={INK.p} opacity={span(frame, T(29.6), T(31.9))}>more</Mark>
+          <Mark pose={pose} p={[5.4, 0.2, 0]} dy={-30} size={38} opacity={at(frame, 20.4) * op}>neutral</Mark>
+          <Mark pose={pose} p={[4.4, -0.55, 0.3]} dx={34} align="left" size={46} color={INK.b} opacity={span(frame, T(27.0), T(31.9))}>230 V</Mark>
+          <Mark pose={pose} p={[2.5, 2.2, 0.3]} dx={34} align="left" size={46} color={INK.p} opacity={span(frame, T(29.6), T(31.9))}>?</Mark>
         </>
       ) : null}
       {mode === 1 ? (
         <>
           <Mark pose={pose} p={[o[0], o[1] + 2.2, 0]} dx={-76} align="right" size={44} color="#ff8a95" opacity={op}>230 V</Mark>
           <Mark pose={pose} p={[(o[0] + p2[0]) / 2, (o[1] + p2[1]) / 2, 0]} dx={-30} dy={48} align="right" size={44} color={PH[1]} opacity={op}>230 V</Mark>
-          <Mark pose={pose} p={[o[0] + 1.35, o[1] + 0.8, 0]} dx={10} align="left" size={36} opacity={at(frame, 36.6) * (1 - at(frame, 38.8)) * op}>120°</Mark>
-          <Mark pose={pose} p={[(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2, 0]} dx={44} dy={-30} align="left" size={56} color={INK.b} opacity={at(frame, 49.4) * op}>about 400 V</Mark>
-          <Mark pose={pose} p={[(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2, 0]} dx={44} dy={-30} align="left" size={46} color={INK.b} opacity={at(frame, 41.7) * (1 - at(frame, 49.0)) * op}>√3 times as long</Mark>
+          <Mark pose={pose} p={[o[0] + 1.35, o[1] + 0.8, 0]} dx={10} align="left" size={36} opacity={at(frame, 36.6) * (1 - at(frame, 39.2, 0.4)) * op}>120°</Mark>
+          <Mark pose={pose} p={[(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2, 0]} dx={66} dy={-30} align="left" size={56} color={INK.b} opacity={at(frame, 49.4) * op}>about 400 V</Mark>
+          <Mark pose={pose} p={[(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2, 0]} dx={66} dy={-30} align="left" size={46} color={INK.b} opacity={at(frame, 42.5) * (1 - at(frame, 49.0)) * op}>√3 times as long</Mark>
         </>
       ) : null}
-      {mode === 2 ? <><Mark pose={pose} p={[-4.4, -0.4, 0]} dx={140} align="left" size={48} color={INK.p} opacity={at(frame, 53.6) * op}>230 V</Mark><Mark pose={pose} p={[5.2, 0.9, 0]} dx={20} align="left" size={48} color={INK.b} opacity={at(frame, 55.4) * op}>400 V</Mark></> : null}
-      <Glass opacity={span(frame, T(44.2), T(51.0))}><Num label="√3" value="1.73" /><Num label="230 × 1.73" value="≈ 400" unit="V" color={INK.b} show={at(frame, 49)} /></Glass>
-      <Cap opacity={span(frame, T(0.1), T(7.6))} kicker="Two ways to join three phases" title={frame < T(3.4) ? 'Both use the same three windings' : 'One end of each at a common point: a star'} />
-      <Cap opacity={span(frame, T(7.8), T(15.3))} kicker="End to end, in a loop" title={frame < T(11.8) ? 'A triangle' : 'Engineers call it a delta'} />
-      <Cap opacity={span(frame, T(15.5), T(28.9))} kicker="The star has a useful trick" title={frame < T(21.7) ? 'Its centre can carry a fourth wire, the neutral' : 'Any one phase to the neutral: 230 volts'} />
+      {mode === 2 ? <><Mark pose={pose} p={[-4.4, -0.4, 0]} dx={140} align="left" size={48} color={INK.p} opacity={at(frame, 53.6) * op}>230 V</Mark><Mark pose={pose} p={[5.2, 0.9, 0]} dx={20} align="left" size={48} color={INK.b} opacity={at(frame, 56.3) * op}>400 V</Mark></> : null}
+      <Glass opacity={span(frame, T(44.2), T(51.9))}><Num label="√3" value="1.73" />{frame >= T(46) ? <Num label="230 × 1.73" value={frame < T(49.1) ? '…' : '≈ 400'} unit="V" color={INK.b} show={at(frame, 46)} /> : null}</Glass>
+      <Cap opacity={span(frame, T(0.1), T(7.6))} kicker="Two ways to join three phases" title={frame < T(3.4) ? 'Both use the same three windings' : frame < T(6.1) ? 'One end of each at a common point' : 'One end of each at a common point: a star'} />
+      <Cap opacity={span(frame, T(7.8), T(15.3))} kicker="End to end, in a loop" title={frame < T(10.0) ? 'The second way' : frame < T(11.8) ? 'A triangle' : 'Engineers call it a delta'} />
+      <Cap opacity={span(frame, T(15.5), T(28.9))} kicker="The star has a useful trick" title={frame < T(17.6) ? 'Three windings, one centre' : frame < T(21.7) ? 'Its centre can carry a fourth wire, the neutral' : frame < T(24.4) ? 'Now you have a choice of two voltages' : frame < T(27.0) ? 'From any one phase to the neutral' : 'Any one phase to the neutral: 230 volts'} />
       <Cap opacity={span(frame, T(29.0), T(35.6))} kicker="But from one phase to another, you get more" title={frame < T(32) ? 'How much more?' : 'Not double: they are not exactly opposite'} />
-      <Cap opacity={span(frame, T(35.8), T(51.0))} kicker={frame < T(41.4) ? 'Two arrows, a hundred and twenty degrees apart' : 'Longer by the square root of three'} title={frame < T(41.4) ? 'Measure the gap between their tips' : '230 × 1.73 is about 400 volts'} />
-      <Cap opacity={span(frame, T(51.3), T(99))} kicker="One set of four wires" title="Your lamp on 230, a workshop motor on 400" />
+      <Cap opacity={span(frame, T(35.8), T(51.9))} kicker={frame < T(41.4) ? 'Two arrows, a hundred and twenty degrees apart' : 'The gap between their tips'} title={frame < T(41.4) ? 'Measure the gap between their tips' : frame < T(44.1) ? 'Longer by the square root of three' : frame < T(46.0) ? 'Longer by about 1.73' : frame < T(49.1) ? '230 × 1.73' : '230 × 1.73 is about 400 volts'} />
+      <Cap opacity={span(frame, T(52.2), T(99))} kicker="One set of four wires" title={frame < T(55.3) ? 'Your lamp on 230' : 'Your lamp on 230, a workshop motor on 400'} />
       <Strip frame={frame} entries={STRIP} already={[0, 1, 2]} />
     </Film>
   );

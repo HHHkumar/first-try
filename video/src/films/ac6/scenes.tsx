@@ -1,3 +1,4 @@
+import * as THREE from 'three';
 import { gloss, halo } from '../../studio/materials';
 import { shot, type Entry } from '../../studio/film';
 import { INK, Wire3D } from '../../studio/parts';
@@ -37,6 +38,8 @@ const WIRES: Record<number, [number, number][]> = {
   12: [[-1.2, 3.5], [1.2, 3.5], [-2.3, 3.5], [2.3, 3.5], [-1.4, 4.6], [1.4, 4.6], [-2.7, 4.6], [2.7, 4.6], [-1.1, 5.7], [1.1, 5.7], [-2.1, 5.7], [2.1, 5.7]],
 };
 /** A power line of n wires running away from us. `lit` wires glow in their phase colours. */
+/** A colour on the way from one to another, in steps so that materials are shared. */
+const mix = (a: string, b: string, u: number) => `#${new THREE.Color(a).lerp(new THREE.Color(b), Math.round(Math.max(0, Math.min(1, u)) * 12) / 12).getHexString()}`;
 export const Line = ({ x, n, lit, earth = 0.5, turn = 0, far = 3 }: { far?: number; turn?: number; x: number; n: 3 | 6 | 12; lit: number; earth?: number }) => {
   const zs = [-2, -13, -24, -35].slice(0, far + 1);
   const w = WIRES[n];
@@ -51,7 +54,7 @@ export const Line = ({ x, n, lit, earth = 0.5, turn = 0, far = 3 }: { far?: numb
           {w.map(([a, y]) => <Rod key={`${a}${y}`} a={[a, y + 0.55, 0]} b={[a, y, 0]} r={0.085} m={gloss({ color: '#5ff5e0' })} />)}
         </object3D>
       ))}
-      {w.map(([a, y], i) => zs.slice(1).map((z, k) => <Span key={`${i}${z}`} a={[a, y, zs[k]]} b={[a, y, z]} color={lit > i ? PH[i % 3] : '#8f86c8'} r={0.05} gain={lit > i ? 1 : 0.5} sag={0.8} />))}
+      {w.map(([a, y], i) => zs.slice(1).map((z, k) => <Span key={`${i}${z}`} a={[a, y, zs[k]]} b={[a, y, z]} color={mix('#8f86c8', PH[i % 3], lit - i)} r={0.05} gain={0.5 + 0.5 * Math.min(1, Math.max(0, lit - i))} sag={0.8} />))}
       {zs.slice(1).map((z, k) => <Span key={z} a={[0, 7, zs[k]]} b={[0, 7, z]} color="#ffffff" r={0.02} gain={earth} sag={0.5} />)}
     </object3D>
   );
@@ -145,8 +148,8 @@ export const Stack = ({ w, g, stack, t }: { w: number; g: number[]; stack: numbe
     <>
       <Rod a={[-9.5, ax, 0]} b={[9.5, ax, 0]} r={0.035} m={steel()} />
       {PH.map((c, k) => (g[k] > 0.02 ? <Wave3D key={k} x0={-9.5} x1={9.5} axis={ax} z={-k * (1.1 - 0.9 * stack)} color={c} gain={g[k]} fill={0.9} r={0.07} n={220} y={(x) => y(x, k)} dep={`${w.toFixed(4)}${stack.toFixed(3)}`} /> : null))}
-      {stack > 0.02 ? <Neon f={(u) => [-9.5 + 19 * u, ax + 4.05 + 0.12, 0.2]} color="#ffffff" r={0.07} n={40} gain={stack} dep={0} /> : null}
-      {stack > 0.5 ? <Motes n={700} color="#ffffff" put={(_, [a, b, c, d]) => { const u = (a + t * 0.12) % 1; return { p: [-9.5 + ((b * 19 + t * 1.6) % 19), ax + 4.2 + u * 1.2, (c - 0.5) * 1.5], size: 0.03 + 0.035 * d, a: 0.6 * (stack - 0.5) * 2 * (1 - u) }; }} /> : null}
+      {stack > 0.8 ? <Neon f={(u) => [-9.5 + 19 * u, ax + 4.05 + 0.12, 0.2]} color="#ffffff" r={0.07} n={40} gain={stack * 5 - 4} dep={0} /> : null}
+      {stack > 0.8 ? <Motes n={700} color="#ffffff" put={(_, [a, b, c, d]) => { const u = (a + t * 0.12) % 1; return { p: [-9.5 + ((b * 19 + t * 1.6) % 19), ax + 4.2 + u * 1.2, (c - 0.5) * 1.5], size: 0.03 + 0.035 * d, a: 0.6 * (stack - 0.8) * 5 * (1 - u) }; }} /> : null}
     </>
   );
 };
@@ -157,15 +160,15 @@ export const Crank = ({ n, a }: { n: number; a: number }) => (
     <Hoop p={[0, 0, 0]} r={1.5} m={gold()} fat={1.6} />
     {Array.from({ length: 30 }, (_, k) => <Box key={k} p={[1.66 * Math.cos((k * TAU) / 30 - a), 1.66 * Math.sin((k * TAU) / 30 - a), 0]} s={[0.16, 0.16, 0.18]} color="#ffc94d" metal={0.9} />)}
     {[0, 1, 2, 3, 4].map((k) => <Rod key={k} a={[0, 0, 0]} b={[1.45 * Math.cos((k * TAU) / 5 - a), 1.45 * Math.sin((k * TAU) / 5 - a), 0]} r={0.08} m={gold()} />)}
-    {Array.from({ length: n }, (_, k) => {
+    {Array.from({ length: Math.ceil(n - 0.001) }, (_, k) => {
       const q = -a + (k * TAU) / n;
       const push = Math.max(0, Math.cos(q));
       const e: V3 = [2.9 * Math.cos(q), 2.9 * Math.sin(q), 0.35];
       return (
-        <object3D key={k}>
+        <object3D key={k} scale={Math.min(1, n - k)}>
           <Rod a={[0, 0, 0.35]} b={e} r={0.15} m={steel()} />
           <Box p={[e[0], e[1], 0.8]} s={[1.1, 0.24, 0.8]} color={PH[k]} glow={0.1 + 0.6 * push} />
-          {push > 0.15 ? <Arrow3D a={[e[0], e[1] + 1.7, 0.8]} b={[e[0], e[1] + 0.4, 0.8]} color={INK.b} r={0.12} gain={push} /> : null}
+          {push > 0.02 ? <Arrow3D a={[e[0], e[1] + 1.7, 0.8]} b={[e[0], e[1] + 0.4, 0.8]} color={INK.b} r={0.12} gain={Math.min(1, push * 2)} /> : null}
         </object3D>
       );
     })}
@@ -231,14 +234,14 @@ export const StarDelta = ({ d, neutral = 0, x = 0 }: { d: number; neutral?: numb
         </object3D>
       );
     })}
-    {d < 0.5 ? <Ball p={HUB} r={0.26} m={gloss({ color: '#ffffff', glow: 0.4 })} /> : null}
+    {d < 0.98 ? <Ball p={HUB} r={0.26 * (1 - d)} m={gloss({ color: '#ffffff', glow: 0.4 })} /> : null}
     {neutral > 0.02 ? <Rod a={[0, 0.2, 0.05]} b={[5.3 * neutral, 0.2, 0.05]} r={0.07} m={gloss({ color: '#ffffff', glow: 0.35 })} /> : null}
   </object3D>
 );
 
 /** A street: a transformer on a pole, four wires, and houses given red, yellow, blue in turn. */
 export const HX = [-4.6, -1.7, 1.2, 4.1, 7.0, 9.9];
-export const Street = ({ t, four, given, dark, broken }: { t: number; four: number; given: number; dark: number; broken: number }) => {
+export const Street = ({ t, four, given, dark, broken, upset, spark }: { upset: number; spark: number; t: number; four: number; given: number; dark: number; broken: number }) => {
   const poles = [-7.6, -0.25, 5.55, 11.4];
   const ys = [2.5, 2.1, 1.7, 1.2];
   return (
@@ -259,14 +262,14 @@ export const Street = ({ t, four, given, dark, broken }: { t: number; four: numb
       {HX.map((x, i) => {
         const k = i % 3;
         const on = Math.min(1, Math.max(0, given * 6 - i));
-        const flick = broken > 0.5 ? [0.25, 1, 0.75][k] * (k === 1 ? 0.8 + 0.2 * Math.sin(t * 23) : 1) : 1;
+        const flick = 1 + ([0.25, 1, 0.75][k] * (k === 1 ? 0.8 + 0.2 * Math.sin(t * 23) : 1) - 1) * upset;
         const lit = on * (k === 0 ? 1 - dark : 1) * flick;
         return (
           <object3D key={x}>
-            <House p={[x, GROUND, 0.6]} s={1.15} lit={lit} roof={PH[k]} color="#5a48c0" glow={broken > 0.5 && k === 1 ? '#ffffff' : '#ffd646'} />
+            <House p={[x, GROUND, 0.6]} s={1.15} lit={lit} roof={PH[k]} color="#5a48c0" glow={k === 1 ? mix('#ffd646', '#ffffff', upset) : '#ffd646'} />
             {on > 0.02 ? <Span a={[x, ys[k], -2]} b={[x, -0.5, 0.2]} color={PH[k]} r={0.03} sag={0} gain={on * (k === 0 ? 1 - 0.8 * dark : 1)} /> : null}
             {on > 0.02 ? <Span a={[x + 0.55, ys[3], -2]} b={[x + 0.55, -0.55, 0.2]} color="#ffffff" r={0.025} sag={0} gain={on * 0.8} /> : null}
-            {broken > 0.5 && k === 1 ? <Motes n={120} color="#ffb04c" put={(_, [a, b, c, d]) => { const u = (a + t * 0.8) % 1; return { p: [x + (b - 0.5) * 2.4 * u, -1.8 + u * 2.6, 1.7 + c * 0.6], size: 0.05 + 0.05 * d, a: 1 - u }; }} /> : null}
+            {spark > 0.02 && k === 1 ? <Motes n={120} color="#ffb04c" put={(_, [a, b, c, d]) => { const u = (a + t * 0.8) % 1; return { p: [x + (b - 0.5) * 2.4 * u, -1.8 + u * 2.6, 1.7 + c * 0.6], size: 0.05 + 0.05 * d, a: (1 - u) * spark }; }} /> : null}
           </object3D>
         );
       })}
@@ -283,7 +286,7 @@ export const Falls = ({ x, h, t, w = 2, gain = 1, color = '#7fd8ff' }: { x: numb
   </object3D>
 );
 /** Lauffen on the left, Frankfurt on the right, three thin wires between. */
-export const Lauffen = ({ t, reach, arrive }: { t: number; reach: number; arrive: number }) => {
+export const Lauffen = ({ t, reach, arrive, fall }: { fall: number; t: number; reach: number; arrive: number }) => {
   const poles = [-5.2, -2.7, -0.2, 2.3, 4.4];
   return (
     <>
@@ -293,7 +296,7 @@ export const Lauffen = ({ t, reach, arrive }: { t: number; reach: number; arrive
       {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => <Bulb key={i} p={[5.4 + (i % 6) * 0.72, 1.5 - Math.floor(i / 6) * 1.0, 0]} on={Math.min(1, Math.max(0, arrive * 12 - i))} color={['#ffd646', '#ff9a5c', '#ff7ab8'][i % 3]} s={0.4} />)}
       <Rod a={[4.4, 1.15, -0.1]} b={[9.4, 1.15, -0.1]} r={0.04} m={steel()} />
       <Rod a={[4.4, 0.15, -0.1]} b={[9.4, 0.15, -0.1]} r={0.04} m={steel()} />
-      <Falls x={7.4} h={2.0} t={t} w={2.4} gain={arrive} color="#c9a8ff" />
+      <Falls x={7.4} h={2.0} t={t} w={2.4} gain={fall} color="#c9a8ff" />
     </>
   );
 };

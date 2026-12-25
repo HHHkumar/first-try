@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from 'remotion';
-import { ramp } from '../anim';
+import { ramp, span } from '../anim';
 import { sora } from '../fonts';
 import { at } from '../films/charge/kit';
 import { Mark } from '../films/ac3/kit';
@@ -43,14 +43,14 @@ export const Strip = ({ frame, entries, already = [], events = [], opacity = 1 }
     {entries.map((e, i) => {
       const ev = events.find((x) => x[0] === i);
       const lit = already.includes(i) ? 1 : ev ? at(frame, ev[1], 0.8) : 0;
-      const hot = ev && frame >= T(ev[1]) && frame < T(ev[1] + 7);
-      const color = hot ? '#5ff5e0' : '#ffffff';
+      const hot = ev ? span(frame, T(ev[1]), T(ev[1] + 7), 12) : 0;
+      const color = `rgb(${Math.round(255 - 160 * hot)},${Math.round(255 - 10 * hot)},${Math.round(255 - 31 * hot)})`;
       return (
         <div key={e.year} style={{ position: 'absolute', left: `${(i / (entries.length - 1)) * 100}%`, top: 0, width: 0 }}>
-          <div style={{ position: 'absolute', left: -8, top: 2, width: 16, height: 16, borderRadius: 8, background: lit > 0.05 ? color : BG, boxShadow: hot ? '0 0 20px 5px #5ff5e0' : 'inset 0 0 0 2px rgba(190,170,255,0.6)' }} />
+          <div style={{ position: 'absolute', left: -8, top: 2, width: 16, height: 16, borderRadius: 8, background: BG, boxShadow: 'inset 0 0 0 2px rgba(190,170,255,0.6)' }}><div style={{ width: 16, height: 16, borderRadius: 8, background: color, opacity: lit, boxShadow: `0 0 20px 5px rgba(95,245,224,${hot})` }} /></div>
           <div style={{ position: 'absolute', left: -130, width: 260, top: 26, textAlign: 'center', opacity: 0.45 + 0.55 * lit, color, whiteSpace: 'nowrap' }}>
             <span style={{ fontSize: 25, fontWeight: 600 }}>{e.year}</span>
-            <span style={{ fontSize: 22, marginLeft: 10, color: hot ? color : C.dim }}>{e.name}</span>
+            <span style={{ fontSize: 22, marginLeft: 10, color: hot > 0.5 ? color : C.dim }}>{e.name}</span>
           </div>
         </div>
       );

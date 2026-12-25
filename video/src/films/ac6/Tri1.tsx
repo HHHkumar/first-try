@@ -13,7 +13,7 @@ const FRAMES = TRI1_FRAMES;
 export const Tri1 = () => {
   const frame = useCurrentFrame();
   const t = now(frame);
-  const cuts = [-1, 11.6, 21.5, 30.4, 34.9, 40.0, 99];
+  const cuts = [-1, 11.95, 21.5, 30.4, 34.9, 40.0, 99];
   const { mode, op } = cutter(frame, t, cuts);
   const card = shot(frame, 30.4, 34.9);
   const w = t * 1.8;
@@ -30,8 +30,8 @@ export const Tri1 = () => {
   const strike = t > 6.3 && t < 8.3 ? Math.max(0, Math.sin(t * 9)) * (1 - (t - 6.3) / 2.4) : 0;
   return (
     <Film voice={VOICE(1)} frames={FRAMES} dim={card} world={
-      <Studio pose={pose} tint={mode} opacity={op} aurora={1.1 + strike}>
-        {mode === 0 ? <><Line x={0} n={3} lit={t < 8.6 ? 0 : (t - 8.6) * 1.4} earth={t > 3.4 && t < 8.5 ? 1 : 0.4} /><Bolt x={0} seed={Math.floor(t * 5)} gain={strike} /></> : null}
+      <Studio pose={pose} tint={mode} opacity={op * (1 - 0.85 * Math.max(span(frame, T(13.1) - 5, T(13.1) + 5, 5), span(frame, T(14.0) - 5, T(14.0) + 5, 5)))} aurora={1.1 + strike}>
+        {mode === 0 ? <><Line x={0} n={3} lit={t < 8.6 ? 0 : (t - 8.6) * 1.4} earth={0.4 + 0.6 * span(frame, T(3.4), T(8.5))} /><Bolt x={0} seed={Math.floor(t * 5)} gain={strike} /></> : null}
         {mode === 1 ? <Line x={0} n={n} lit={n} /> : null}
         {mode === 2 ? (
           <>
@@ -46,14 +46,14 @@ export const Tri1 = () => {
       </Studio>
     }>
       {mode === 1 ? <Glass opacity={op}><Num label="Wires" value={`${n}`} color={INK.p} /></Glass> : null}
-      {mode === 0 ? <Mark pose={pose} p={[0, 4, -2]} dx={60} dy={-26} align="left" size={34} opacity={span(frame, T(3.6), T(8.4))}>only for lightning</Mark> : null}
-      {mode === 2 ? <><Mark pose={pose} p={[-6, -0.6, 0]} dy={84} size={36} color={INK.i} opacity={at(frame, 23.4) * op}>one in</Mark><Mark pose={pose} p={[6, -0.6, 0]} dy={84} size={36} color="#b9a8ff" opacity={at(frame, 24.4) * op}>one out</Mark></> : null}
+      {mode === 0 ? <Mark pose={pose} p={[0, 4, -2]} dx={60} dy={-26} align="left" size={34} opacity={span(frame, T(6.3), T(8.6))}>only for lightning</Mark> : null}
+      {mode === 2 ? <><Mark pose={pose} p={[-6, -0.6, 0]} dy={84} size={36} color={INK.i} opacity={at(frame, 23.9) * op}>one in</Mark><Mark pose={pose} p={[6, -0.6, 0]} dy={84} size={36} color="#b9a8ff" opacity={at(frame, 24.9) * op}>one out</Mark></> : null}
       <Cap opacity={span(frame, T(0.1), T(8.4))} kicker="Next time you pass a power line" title={frame < T(3.4) ? 'Count the wires' : 'Leave out the thin one along the very top'} />
-      <Cap opacity={span(frame, T(8.6), T(15.2))} kicker="Count the thick ones" title={frame < T(11.7) ? 'Hanging from their insulators' : 'Three. Or six. Or twelve.'} />
+      <Cap opacity={span(frame, T(8.6), T(15.2))} kicker="Count the thick ones" title={frame < T(12.3) ? 'Hanging from their insulators' : frame < T(13.4) ? 'Three.' : frame < T(14.3) ? 'Three. Or six.' : 'Three. Or six. Or twelve.'} />
       <Cap opacity={span(frame, T(15.4), T(21.3))} kicker="Almost always a multiple of three" title="In nearly every country on Earth" />
-      <Cap opacity={span(frame, T(21.7), T(30.2))} kicker="A lamp needs only two wires" title={frame < T(26.1) ? 'One in, and one out' : 'So why send electricity along three?'} />
+      <Cap opacity={span(frame, T(21.7), T(30.2))} kicker="A lamp" title={frame < T(23.9) ? 'needs only two wires' : frame < T(26.1) ? 'One in, and one out' : 'So why send electricity along three?'} />
       <Card opacity={card} title="Three phase" color={INK.p} size={160} under="One of the most elegant ideas in engineering" />
-      <Cap opacity={span(frame, T(35.1), T(39.9))} kicker="Half the metal in the wires" title={frame < T(37.3) ? 'For exactly the same power' : 'Power without a flicker'} />
+      <Cap opacity={span(frame, T(35.1), T(39.9))} kicker={frame < T(37.3) ? 'Half the metal in the wires' : 'Power'} title={frame < T(37.3) ? 'For exactly the same power' : 'without a flicker'} />
       <Cap opacity={span(frame, T(40.2), T(99))} kicker="And a magnetic field" title="that turns by itself, with nothing moving at all" />
       <Strip frame={frame} entries={STRIP} opacity={1 - card} />
     </Film>
