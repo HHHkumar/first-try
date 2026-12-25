@@ -20,13 +20,19 @@ Last updated: 25 December 2026.
 
 **Waiting on the owner:**
 
-1. The next long series Recommended: Electrical Machines. First script, The Transformer, is drafted at `script/machines-1-transformer.md`. Not approved, not voiced.
+1. **Script approval:** Electrical Machines 2, DC generator and motor (`script/machines-2-dc.md`). Not voiced.
 2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. The owner said yes on 25 December, but Netlify rejects the saved token (401), so it needs a new one (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
 **Shorts 10 to 13** (AC videos 3–6): approved and voiced on 25 December 2026 (**never regenerate the voice**), built as `S10`–`S13` in the studio look. `src/films/shorts/tall.tsx` holds the portrait camera, scene cuts and pinned labels; pass `small` to `ShortShell` for a one-line headline. Upload text and covers are in `video/release/shorts/`. In a cloud session, `scripts/voice.mjs` needs `NODE_USE_ENV_PROXY=1`, or ElevenLabs answers 401.
 
-**Next:** Lab experiments for AC videos 4–6, and the owner's choice of the next series.
+**Electrical Machines (current series, approved 25 December 2026):** 1 Transformer · 2 DC generator and motor · 3 Induction motor · 4 Synchronous generator · 5 Synchronous motor · 6 Small motors around the house. Each script needs the owner's approval before it is voiced.
+
+**Film 1, The Transformer** (`em1`, compositions `Trf1`–`Trf9`, scenes in `src/films/em1/`): script approved, narration recorded (**never regenerate it**), built, and audited; the audit's four must-fix items are done. Rebuild with `scripts/render-film.sh Trf em1 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em1`. Upload text is entry 14 in `video/release/youtube-metadata.md`.
+
+**Beads and flow:** `Wire3D`'s `flow` is a position, not a speed. When the speed changes, pass the accumulated distance, never `t * speed(t)`, or the beads jump. Beads on a battery leave its + terminal (conventional current).
+
+**Next:** Electrical Machines 2 once its script is approved; Lab experiments for AC videos 4–6.
 
 **Separate project:** the Tipu Sultan film for "Hemanth Explains" has its own handoff, `HANDOFF-tipu-sultan.md`.
 
@@ -230,7 +236,7 @@ Conventions in a Short:
 
 ## 11. Next actions
 
-1. Get the owner's choice of the next series, then draft its first script.
+1. Get approval for `script/machines-2-dc.md`, then voice, build, audit, render and deliver it.
 2. Deploy Lab experiment 10 once the owner agrees (draft deploy first, section 9).
 3. Lab experiments for AC videos 4–6, if the owner wants them.
 4. If the owner asks, make stacked 9:16 versions of the long films for Instagram or Facebook.
