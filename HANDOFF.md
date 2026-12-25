@@ -24,7 +24,9 @@ Last updated: 25 December 2026.
 2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. It needs the owner's yes and a Netlify token (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
-**Next:** Shorts and Lab experiments for AC videos 4–6 (scripts need the owner's approval first), and the owner's choice of the next series.
+4. **Shorts 11 to 13** for AC videos 4–6: draft scripts at `script/shorts-ac-4-5-6-draft.md`. Not approved, not voiced.
+
+**Next:** Lab experiments for AC videos 4–6, and the owner's choice of the next series.
 
 **Separate project:** the Tipu Sultan film for "Hemanth Explains" has its own handoff, `HANDOFF-tipu-sultan.md`.
 
@@ -230,7 +232,7 @@ Conventions in a Short:
 
 1. Get the owner's decision on `script/short-10-draft.md`, then voice, build and deliver Short 10.
 2. Deploy Lab experiment 10 once the owner agrees (draft deploy first, section 9).
-3. Draft Shorts for AC videos 4–6, and ask the owner which series comes next.
+3. Get the owner's decision on Shorts 11 to 13, and ask the owner which series comes next.
 4. If the owner asks, make stacked 9:16 versions of the long films for Instagram or Facebook.
 5. Carry out whichever other growth actions the owner picks from section 12. The titles are done.
 
