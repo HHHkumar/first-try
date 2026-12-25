@@ -28,7 +28,7 @@ const BAND = new THREE.CylinderGeometry(1, 1, 1, 48, 1, true);
 export const Resistor3D = ({ p = [0, 0, 0], heat = 0, s = 1, lead = 1.6 }: { p?: V3; heat?: number; s?: number; lead?: number }) => (
   <object3D position={p} scale={s}>
     <object3D rotation={[0, 0, PI / 2]}>
-      <mesh geometry={BODY} material={gloss({ color: '#ff5aa8', glow: Math.round(heat * 60) / 84 })} />
+      <mesh geometry={BODY} material={gloss({ color: '#e8327f', glow: Math.round(heat * 60) / 84 })} />
       {([[-1.18, '#ffd646', 0.755], [-0.5, '#5b3bd6', 0.632], [0.02, '#35c9ff', 0.63], [0.5, '#ffffff', 0.632], [1.18, '#ffd646', 0.755]] as const).map(([y, c, r]) => (
         <mesh key={y} geometry={BAND} material={gloss({ color: c })} position={[0, y, 0]} scale={[r, 0.2, r]} />
       ))}
@@ -56,7 +56,7 @@ export const Coil3D = ({ p = [0, 0, 0], cur = 0, t = 0, turns = 8, len = 3.6, r 
             const w = (q / rays) * 2 * PI + 0.5;
             const loop = (u: number): V3 => {
               const phi = u * 2 * PI;
-              const off = r * 0.35 + r * 1.05 * (1 - Math.sin(phi));
+              const off = r * 0.35 + r * 0.82 * (1 - Math.sin(phi));
               return [(len * 0.62 + 0.5) * Math.cos(phi), off * Math.cos(w), off * Math.sin(w)];
             };
             return (
