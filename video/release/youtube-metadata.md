@@ -697,7 +697,7 @@ CHAPTERS
 
 ## 14. The Transformer (Electrical Machines 1)
 
-**Files:** `release/em1/thumbnail.png` · `release/em1/the-transformer.srt` · length LENGTH
+**Files:** `release/em1/thumbnail.png` · `release/em1/the-transformer.srt` · length 10:13
 
 **Title:** Transformer Explained in 3D: Working, Losses, EMF | KPTCL, KPCL AE/JE
 
@@ -727,7 +727,15 @@ You will learn:
 Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
-CHAPTERTIMES
+0:00 Two coils that never touch
+0:50 How the power gets across
+1:54 Counting turns
+2:58 Nothing for free
+4:08 Why the whole grid depends on it
+5:08 The men who made it work
+6:22 Where the losses hide
+7:50 One formula, and one warning
+9:04 Recap
 
 #transformer #electricalmachines #electricalengineering
 ```

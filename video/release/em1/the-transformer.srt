@@ -1,0 +1,911 @@
+1
+00:00:00,667 --> 00:00:02,977
+Here are two coils of copper wire.
+
+2
+00:00:03,307 --> 00:00:05,617
+The first is connected to the mains.
+
+3
+00:00:05,707 --> 00:00:08,097
+The second is connected to a lamp.
+
+4
+00:00:08,267 --> 00:00:11,017
+Follow the wire as carefully as you like.
+
+5
+00:00:11,227 --> 00:00:13,937
+Nowhere does the first coil touch the second.
+
+6
+00:00:14,267 --> 00:00:16,897
+There is no path for a current to cross.
+
+7
+00:00:16,987 --> 00:00:19,217
+And yet the lamp is lit.
+
+8
+00:00:19,467 --> 00:00:22,177
+Now add more turns to the second coil.
+
+9
+00:00:22,267 --> 00:00:23,977
+The lamp grows brighter.
+
+10
+00:00:24,107 --> 00:00:26,617
+Take turns away, and it fades.
+
+11
+00:00:26,747 --> 00:00:28,697
+Nothing else has changed.
+
+12
+00:00:28,907 --> 00:00:30,817
+This is a transformer.
+
+13
+00:00:30,907 --> 00:00:34,407
+It has no moving parts, and it can work for forty years
+
+14
+00:00:34,427 --> 00:00:35,817
+without being touched.
+
+15
+00:00:35,947 --> 00:00:39,367
+There is one near your street, one at every substation,
+
+16
+00:00:39,387 --> 00:00:42,697
+and very probably one in the charger of your phone.
+
+17
+00:00:42,827 --> 00:00:46,007
+Without it, electricity could not travel further than
+
+18
+00:00:46,027 --> 00:00:47,257
+the next town.
+
+19
+00:00:47,387 --> 00:00:49,457
+So let us open one up.
+
+20
+00:00:50,800 --> 00:00:53,740
+You already have every idea you need.
+
+21
+00:00:53,760 --> 00:00:56,300
+A current makes a magnetic field.
+
+22
+00:00:56,320 --> 00:01:00,060
+And a changing magnetic field makes a voltage in any coil
+
+23
+00:01:00,080 --> 00:01:01,460
+it passes through.
+
+24
+00:01:01,480 --> 00:01:05,180
+That second idea is induction, and Michael Faraday found
+
+25
+00:01:05,200 --> 00:01:08,860
+it in eighteen thirty-one, with two coils wound on one
+
+26
+00:01:08,880 --> 00:01:10,020
+iron ring.
+
+27
+00:01:10,040 --> 00:01:13,900
+In a sense, he had already built the first transformer.
+
+28
+00:01:13,920 --> 00:01:16,860
+So put alternating current in the first coil.
+
+29
+00:01:16,880 --> 00:01:19,140
+Engineers call it the primary.
+
+30
+00:01:19,160 --> 00:01:22,140
+Its field grows, shrinks, turns over,
+
+31
+00:01:22,160 --> 00:01:25,020
+and grows again, fifty times a second.
+
+32
+00:01:25,040 --> 00:01:27,820
+The iron ring is there to carry that field.
+
+33
+00:01:27,840 --> 00:01:31,020
+Magnetism passes through iron thousands of times more
+
+34
+00:01:31,040 --> 00:01:32,700
+easily than through air.
+
+35
+00:01:32,720 --> 00:01:35,180
+So almost all of it goes round the ring,
+
+36
+00:01:35,200 --> 00:01:37,710
+and through the second coil, the secondary.
+
+37
+00:01:37,760 --> 00:01:41,380
+The secondary feels a field that never stops changing.
+
+38
+00:01:41,400 --> 00:01:43,900
+So it has a voltage, all the time.
+
+39
+00:01:43,920 --> 00:01:46,540
+The energy crosses as magnetism.
+
+40
+00:01:46,560 --> 00:01:50,060
+It goes in as electricity, travels through the iron as
+
+41
+00:01:50,080 --> 00:01:53,430
+a field, and comes out as electricity again.
+
+42
+00:01:54,767 --> 00:01:56,677
+Now for the clever part.
+
+43
+00:01:56,847 --> 00:01:59,317
+How large is the second voltage?
+
+44
+00:01:59,487 --> 00:02:02,717
+Think about a single turn of wire round the iron.
+
+45
+00:02:02,847 --> 00:02:05,757
+The changing field gives it a small voltage.
+
+46
+00:02:05,807 --> 00:02:07,557
+Say, a tenth of a volt.
+
+47
+00:02:08,047 --> 00:02:10,627
+Every other turn surrounds the same iron,
+
+48
+00:02:10,647 --> 00:02:11,877
+and the same field.
+
+49
+00:02:12,207 --> 00:02:15,157
+So every turn gets the same tenth of a volt.
+
+50
+00:02:15,487 --> 00:02:18,237
+It does not matter which coil it belongs to.
+
+51
+00:02:18,367 --> 00:02:21,547
+The turns are in a line, one after another,
+
+52
+00:02:21,567 --> 00:02:23,157
+so their voltages add.
+
+53
+00:02:23,487 --> 00:02:25,277
+It is like stacking coins.
+
+54
+00:02:25,327 --> 00:02:28,427
+The height of the pile depends only on how many coins
+
+55
+00:02:28,447 --> 00:02:29,477
+you use.
+
+56
+00:02:29,647 --> 00:02:33,067
+Our primary has two thousand three hundred turns.
+
+57
+00:02:33,087 --> 00:02:36,347
+At a tenth of a volt each, that is two hundred and thirty
+
+58
+00:02:36,367 --> 00:02:38,677
+volts: exactly the supply.
+
+59
+00:02:39,167 --> 00:02:41,627
+Give the secondary a hundred and twenty turns,
+
+60
+00:02:41,647 --> 00:02:43,077
+and you get twelve volts.
+
+61
+00:02:43,327 --> 00:02:46,347
+Give it four thousand, and you get four hundred.
+
+62
+00:02:46,367 --> 00:02:47,957
+That is the whole rule.
+
+63
+00:02:48,207 --> 00:02:51,317
+The voltages are in the same ratio as the turns.
+
+64
+00:02:51,647 --> 00:02:53,467
+Fewer turns on the second side,
+
+65
+00:02:53,487 --> 00:02:55,317
+and it is a step-down transformer.
+
+66
+00:02:55,647 --> 00:02:57,877
+More turns, and it is a step-up.
+
+67
+00:02:59,233 --> 00:03:02,733
+If you can raise the voltage just by adding turns,
+
+68
+00:03:02,753 --> 00:03:04,903
+have you made energy from nothing?
+
+69
+00:03:05,073 --> 00:03:05,823
+No.
+
+70
+00:03:05,953 --> 00:03:07,183
+Look at the current.
+
+71
+00:03:07,313 --> 00:03:11,213
+An ideal transformer gives out exactly the power it takes
+
+72
+00:03:11,233 --> 00:03:11,703
+in.
+
+73
+00:03:12,113 --> 00:03:14,863
+Power is voltage times current.
+
+74
+00:03:14,993 --> 00:03:17,573
+So if the voltage goes up ten times,
+
+75
+00:03:17,593 --> 00:03:20,303
+the current must come down ten times.
+
+76
+00:03:20,433 --> 00:03:22,623
+It is like the gears of a bicycle.
+
+77
+00:03:22,753 --> 00:03:26,173
+In a low gear, your feet turn quickly and the climb is
+
+78
+00:03:26,193 --> 00:03:27,023
+easy.
+
+79
+00:03:27,153 --> 00:03:29,693
+In a high gear, they turn slowly,
+
+80
+00:03:29,713 --> 00:03:31,223
+and you must push hard.
+
+81
+00:03:31,713 --> 00:03:33,623
+The gears do not give you energy.
+
+82
+00:03:33,953 --> 00:03:36,423
+They let you choose the form it comes in.
+
+83
+00:03:36,593 --> 00:03:38,223
+You can see it in the copper.
+
+84
+00:03:38,353 --> 00:03:41,623
+The high-voltage coil has many turns of thin wire.
+
+85
+00:03:41,953 --> 00:03:45,423
+The low-voltage coil has a few turns of thick wire.
+
+86
+00:03:45,553 --> 00:03:48,733
+And how does the primary know that a lamp has been switched
+
+87
+00:03:48,753 --> 00:03:49,463
+on?
+
+88
+00:03:49,633 --> 00:03:51,693
+When current flows in the secondary,
+
+89
+00:03:51,713 --> 00:03:55,453
+it makes a field of its own, and that field pushes against
+
+90
+00:03:55,473 --> 00:03:56,573
+the first.
+
+91
+00:03:56,593 --> 00:03:59,613
+The primary draws more current to push back,
+
+92
+00:03:59,633 --> 00:04:01,623
+until the balance returns.
+
+93
+00:04:01,673 --> 00:04:05,613
+So the load on one side is felt at once on the other,
+
+94
+00:04:05,633 --> 00:04:07,703
+through nothing but magnetism.
+
+95
+00:04:09,067 --> 00:04:10,737
+Why go to all this trouble?
+
+96
+00:04:11,147 --> 00:04:13,217
+Because of the heat in a wire.
+
+97
+00:04:13,387 --> 00:04:16,087
+Suppose a town needs one million watts,
+
+98
+00:04:16,107 --> 00:04:19,647
+and the line to it has a resistance of ten ohms.
+
+99
+00:04:19,667 --> 00:04:22,727
+Send it at ten thousand volts, and you need a hundred
+
+100
+00:04:22,747 --> 00:04:23,927
+amperes.
+
+101
+00:04:23,947 --> 00:04:26,247
+The heat lost is the current squared,
+
+102
+00:04:26,267 --> 00:04:27,767
+times the resistance.
+
+103
+00:04:27,787 --> 00:04:30,087
+A hundred squared, times ten.
+
+104
+00:04:30,107 --> 00:04:32,887
+That is a hundred thousand watts.
+
+105
+00:04:32,907 --> 00:04:36,327
+A tenth of the power is gone before it arrives.
+
+106
+00:04:36,347 --> 00:04:39,127
+Now step it up to a hundred thousand volts.
+
+107
+00:04:39,147 --> 00:04:41,607
+The current falls to ten amperes.
+
+108
+00:04:41,627 --> 00:04:45,327
+Ten squared, times ten, is one thousand watts.
+
+109
+00:04:45,347 --> 00:04:47,607
+A tenth of one percent.
+
+110
+00:04:47,627 --> 00:04:51,017
+Ten times the voltage, and one hundredth of the loss.
+
+111
+00:04:51,067 --> 00:04:52,857
+In the very same wire.
+
+112
+00:04:52,987 --> 00:04:56,487
+But nobody wants a hundred thousand volts in the kitchen.
+
+113
+00:04:56,507 --> 00:04:59,527
+So the voltage is stepped up at the power station,
+
+114
+00:04:59,547 --> 00:05:01,777
+and stepped down again near your home.
+
+115
+00:05:02,107 --> 00:05:04,567
+High to travel, low to use.
+
+116
+00:05:04,587 --> 00:05:07,937
+And only a transformer makes both of those easy.
+
+117
+00:05:09,300 --> 00:05:12,400
+Faraday had his ring in eighteen thirty-one.
+
+118
+00:05:12,420 --> 00:05:15,760
+But for fifty years it stayed in the laboratory,
+
+119
+00:05:15,780 --> 00:05:18,480
+because most supplies were direct current.
+
+120
+00:05:18,500 --> 00:05:20,400
+In the early eighteen eighties,
+
+121
+00:05:20,420 --> 00:05:23,800
+Lucien Gaulard, from France, and John Gibbs,
+
+122
+00:05:23,820 --> 00:05:27,360
+from England, used the idea to send alternating current
+
+123
+00:05:27,380 --> 00:05:28,880
+over a distance.
+
+124
+00:05:28,900 --> 00:05:32,320
+In eighteen eighty-four they lit lamps along a line more
+
+125
+00:05:32,340 --> 00:05:35,520
+than thirty kilometres long, near Turin.
+
+126
+00:05:35,540 --> 00:05:38,200
+But their iron core was open at the ends,
+
+127
+00:05:38,220 --> 00:05:41,040
+and much of the field was lost in the air.
+
+128
+00:05:41,060 --> 00:05:45,040
+A year later, three engineers at the Ganz works in Budapest
+
+129
+00:05:45,060 --> 00:05:46,293
+closed the ring.
+
+130
+00:05:46,313 --> 00:05:49,040
+Károly Zipernowsky, Ottó Bláthy,
+
+131
+00:05:49,060 --> 00:05:50,640
+and Miksa Déri.
+
+132
+00:05:50,660 --> 00:05:53,840
+The field now had iron all the way round.
+
+133
+00:05:53,860 --> 00:05:56,640
+They connected their transformers side by side,
+
+134
+00:05:56,660 --> 00:05:59,440
+so that each lamp could be switched without disturbing
+
+135
+00:05:59,460 --> 00:06:00,400
+the rest.
+
+136
+00:06:00,420 --> 00:06:03,200
+It is the arrangement we still use today.
+
+137
+00:06:03,220 --> 00:06:05,800
+You have met Bláthy before in these videos.
+
+138
+00:06:05,820 --> 00:06:08,480
+He also gave us the electricity meter.
+
+139
+00:06:08,500 --> 00:06:12,240
+In eighteen eighty-six, William Stanley used transformers
+
+140
+00:06:12,260 --> 00:06:14,560
+to light the shops of Great Barrington,
+
+141
+00:06:14,580 --> 00:06:16,400
+a small town in America.
+
+142
+00:06:16,420 --> 00:06:20,080
+Within ten years, the argument between direct and alternating
+
+143
+00:06:20,100 --> 00:06:22,170
+current was all but settled.
+
+144
+00:06:23,533 --> 00:06:26,233
+A real transformer is very good,
+
+145
+00:06:26,253 --> 00:06:28,153
+but it is not perfect.
+
+146
+00:06:28,173 --> 00:06:30,993
+Put your hand on one, and it is warm.
+
+147
+00:06:31,013 --> 00:06:33,433
+That heat comes from three places.
+
+148
+00:06:33,453 --> 00:06:35,233
+The first is the copper.
+
+149
+00:06:35,253 --> 00:06:38,873
+The windings have resistance, so current heats them.
+
+150
+00:06:38,893 --> 00:06:40,873
+The harder the transformer works,
+
+151
+00:06:40,893 --> 00:06:42,553
+the greater this loss.
+
+152
+00:06:42,573 --> 00:06:44,713
+The other two are in the iron.
+
+153
+00:06:44,733 --> 00:06:47,953
+Every cycle, the iron is magnetised one way,
+
+154
+00:06:47,973 --> 00:06:49,313
+and then the other.
+
+155
+00:06:49,333 --> 00:06:51,633
+That takes a little energy each time,
+
+156
+00:06:51,653 --> 00:06:55,233
+like bending a wire back and forth until it grows warm.
+
+157
+00:06:55,253 --> 00:06:58,793
+It is called hysteresis, and special steel with silicon
+
+158
+00:06:58,813 --> 00:07:00,513
+in it keeps it small.
+
+159
+00:07:00,533 --> 00:07:03,113
+And the iron is itself a conductor.
+
+160
+00:07:03,133 --> 00:07:06,393
+The changing field drives currents round inside it,
+
+161
+00:07:06,413 --> 00:07:07,643
+in whirlpools.
+
+162
+00:07:07,693 --> 00:07:09,603
+These are eddy currents.
+
+163
+00:07:09,693 --> 00:07:11,883
+The cure is beautifully simple.
+
+164
+00:07:11,933 --> 00:07:13,843
+Do not use a solid block.
+
+165
+00:07:14,013 --> 00:07:16,113
+Build the core from thin sheets,
+
+166
+00:07:16,133 --> 00:07:18,233
+each one insulated from the next,
+
+167
+00:07:18,253 --> 00:07:20,793
+so the whirlpools have no room to grow.
+
+168
+00:07:20,813 --> 00:07:23,113
+The iron losses are there all day,
+
+169
+00:07:23,133 --> 00:07:25,593
+whether anyone is using power or not.
+
+170
+00:07:25,613 --> 00:07:28,033
+The copper loss changes with the load.
+
+171
+00:07:28,053 --> 00:07:31,033
+And here is a favourite examination question.
+
+172
+00:07:31,053 --> 00:07:34,353
+The efficiency is greatest when the two are equal.
+
+173
+00:07:34,373 --> 00:07:38,233
+In a large transformer, it can pass ninety-nine percent.
+
+174
+00:07:38,253 --> 00:07:41,073
+Very few machines of any kind do better.
+
+175
+00:07:41,093 --> 00:07:42,913
+That hum you hear beside one?
+
+176
+00:07:42,933 --> 00:07:47,123
+It is the iron itself, stretching and shrinking by a tiny
+
+177
+00:07:47,213 --> 00:07:49,683
+amount, a hundred times a second.
+
+178
+00:07:51,067 --> 00:07:53,777
+There is one formula worth knowing by heart.
+
+179
+00:07:54,027 --> 00:07:57,527
+The voltage in a winding is four point four four,
+
+180
+00:07:57,547 --> 00:08:00,647
+times the frequency, times the number of turns,
+
+181
+00:08:00,667 --> 00:08:02,817
+times the greatest flux in the core.
+
+182
+00:08:03,067 --> 00:08:03,977
+Try it.
+
+183
+00:08:04,107 --> 00:08:05,817
+Fifty cycles a second.
+
+184
+00:08:05,867 --> 00:08:07,057
+A hundred turns.
+
+185
+00:08:07,227 --> 00:08:09,777
+A flux of one hundredth of a weber.
+
+186
+00:08:10,187 --> 00:08:12,897
+That gives two hundred and twenty-two volts.
+
+187
+00:08:13,227 --> 00:08:14,417
+Look at what it says.
+
+188
+00:08:14,747 --> 00:08:18,487
+For the same iron, a higher frequency means more voltage
+
+189
+00:08:18,507 --> 00:08:19,777
+from every turn.
+
+190
+00:08:20,187 --> 00:08:23,527
+That is why the transformer in a phone charger is no bigger
+
+191
+00:08:23,547 --> 00:08:24,857
+than a sugar cube.
+
+192
+00:08:24,987 --> 00:08:27,487
+The charger first chops the current up,
+
+193
+00:08:27,507 --> 00:08:29,927
+tens of thousands of times a second,
+
+194
+00:08:29,947 --> 00:08:33,017
+and then a very small core is enough.
+
+195
+00:08:33,227 --> 00:08:34,897
+And now the warning.
+
+196
+00:08:35,067 --> 00:08:38,657
+What happens if you connect a transformer to a battery?
+
+197
+00:08:38,827 --> 00:08:41,377
+The field grows once, and stops.
+
+198
+00:08:41,707 --> 00:08:44,257
+A steady field makes no voltage.
+
+199
+00:08:44,347 --> 00:08:46,417
+So the secondary gives nothing.
+
+200
+00:08:46,827 --> 00:08:50,087
+Worse, the primary has nothing to push back against the
+
+201
+00:08:50,107 --> 00:08:50,817
+supply.
+
+202
+00:08:51,147 --> 00:08:54,177
+Only the small resistance of its wire is left.
+
+203
+00:08:54,427 --> 00:08:58,177
+The current becomes enormous, and the winding burns.
+
+204
+00:08:58,587 --> 00:09:01,057
+A transformer lives on change.
+
+205
+00:09:01,307 --> 00:09:03,617
+Direct current has none to give.
+
+206
+00:09:04,967 --> 00:09:06,557
+So let's put it together.
+
+207
+00:09:06,647 --> 00:09:10,637
+A transformer is two coils round one piece of iron.
+
+208
+00:09:10,727 --> 00:09:14,077
+Alternating current in the first makes a changing field.
+
+209
+00:09:14,327 --> 00:09:16,427
+The iron carries it to the second,
+
+210
+00:09:16,447 --> 00:09:18,637
+and there it becomes a voltage again.
+
+211
+00:09:18,887 --> 00:09:21,037
+Every turn gets the same share.
+
+212
+00:09:21,207 --> 00:09:23,637
+So the voltages follow the turns.
+
+213
+00:09:23,687 --> 00:09:26,227
+And because power cannot come from nothing,
+
+214
+00:09:26,247 --> 00:09:29,397
+when the voltage goes up, the current comes down.
+
+215
+00:09:29,447 --> 00:09:31,787
+High voltage carries power far,
+
+216
+00:09:31,807 --> 00:09:33,077
+with little loss.
+
+217
+00:09:33,127 --> 00:09:36,067
+Low voltage brings it safely into your home.
+
+218
+00:09:36,087 --> 00:09:38,947
+The losses are in the copper and in the iron,
+
+219
+00:09:38,967 --> 00:09:42,307
+and the efficiency is best when the two are equal.
+
+220
+00:09:42,327 --> 00:09:44,997
+And never connect one to direct current.
+
+221
+00:09:45,047 --> 00:09:49,157
+But a transformer only changes electricity into electricity.
+
+222
+00:09:49,207 --> 00:09:50,237
+Nothing turns.
+
+223
+00:09:50,407 --> 00:09:52,837
+Next time, we make something move.
+
+224
+00:09:52,887 --> 00:09:55,347
+We take a loop of wire, a magnet,
+
+225
+00:09:55,367 --> 00:09:59,067
+and a battery, and build the machine that starts trains:
+
+226
+00:09:59,087 --> 00:10:00,717
+the direct current motor.
+
+227
+00:10:01,047 --> 00:10:04,307
+If this helped you see it, and not just calculate it,
+
+228
+00:10:04,327 --> 00:10:07,437
+please like, share, and subscribe to this channel.
