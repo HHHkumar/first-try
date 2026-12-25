@@ -26,8 +26,8 @@ export const Res4 = () => {
   const pend = frame >= T(55.0);
   const formula = span(frame, T(34.3), T(54.8));
   const pose = pend ? cam([2 + drift(frame, 2), 1.4, 19], [0, 0.2, 0]) : cam([3.2 - t * 0.09, 2.2, 19.5], [0, -0.2, 0]);
-  const up = Math.min(XL(f), 60) * 0.085;
-  const dn = Math.min(XC(f), 60) * 0.085;
+  const up = Math.min(XL(f), 60) * 0.064;
+  const dn = Math.min(XC(f), 60) * 0.064;
   const part = (s: number) => ({ opacity: at(frame, s) });
   return (
     <Film voice={VOICE(4)} frames={FRAMES} dim={formula * 0.93} world={
@@ -67,8 +67,14 @@ export const Res4 = () => {
         <span style={part(43.2)}><Sym color={INK.p}>f</Sym><sub style={{ fontSize: 70 }}>0</sub> =</span>
         <span style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center' }}>
           <span style={{ ...part(43.4), lineHeight: 1 }}>1</span>
-          <span style={{ ...part(43.4), height: 6, width: '100%', background: '#fff', borderRadius: 3, margin: '16px 0 34px' }} />
-          <span style={{ lineHeight: 1, whiteSpace: 'nowrap' }}><span style={part(41.0)}>2π </span><span style={part(38.6)}>√</span><span style={{ boxShadow: at(frame, 38.6) > 0.5 ? 'inset 0 6px 0 #fff' : undefined, paddingTop: 12 }}><Sym color={INK.cu}>L</Sym><Sym color="#c3a2ff">C</Sym></span></span>
+          <span style={{ ...part(43.4), height: 6, width: '100%', background: '#fff', borderRadius: 3, margin: '16px 0 26px' }} />
+          <span style={{ lineHeight: 1, whiteSpace: 'nowrap' }}><span style={part(41.0)}>2π </span><span style={{ position: 'relative', display: 'inline-block', padding: '0 12px 0 92px' }}>
+            <svg width="100%" height={150} style={{ position: 'absolute', left: 0, top: 8, overflow: 'visible', ...part(38.6) }}>
+              <path d="M6 82 L26 70 L52 134 L84 4" fill="none" stroke="#fff" strokeWidth={7} strokeLinejoin="round" strokeLinecap="round" />
+              <line x1={84} y1={4} x2="100%" y2={4} stroke="#fff" strokeWidth={7} strokeLinecap="round" />
+            </svg>
+            <Sym color={INK.cu}>L</Sym><Sym color="#c3a2ff">C</Sym>
+          </span></span>
         </span>
       </span>} under={<span style={part(45.8)}>L = 0.1 H, C = 100 µF<span style={{ ...part(51.0), color: INK.p }}>{'  →  about 50 Hz'}</span></span>} />
       <Cap opacity={span(frame, T(0.1), T(5.9))} kicker="Finding the rhythm" title="Two lines on one graph" />
