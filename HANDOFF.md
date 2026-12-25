@@ -10,7 +10,9 @@ Last updated: 25 December 2026.
 
 **Delivered:** nine long films, nine Shorts, the upload kits, the YouTube metadata, and the live Lab (nine experiments) at electricalmcqs.in/lab.
 
-**In progress:** AC video 3, "The Turning Arrow" (film key `ac3`, compositions `P1`–`P9`), is approved, voiced and built, and its stills are checked. The full render started on 25 December 2026; assembly and delivery follow. If the render was lost, run `scripts/render-film.sh P ac3 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs ac3`.
+**AC video 3:** the owner published their own version (youtube.com/watch?v=hOTFDk_eivA). The version built here (`ac3`, `P1`–`P9`) was delivered as a spare. Do not suggest uploading it as a second copy.
+
+**The new "studio" look:** on 25 December 2026 the owner approved a brighter, solid 3D look (enamel, copper, glass, aurora sky, mirrored floor) and the scripts of AC videos 4, 5 and 6. All three are voiced and built. Narration is recorded: **never regenerate it.** To rebuild a video file: `npx remotion bundle src/index.ts --out-dir=out/bundle`, then `scripts/render-film.sh Res ac4 1 2 3 4 5 6 7 8 9` (or `Pow ac5`, `Tri ac6`), then `node scripts/assemble.mjs ac4`. Allow about 50 minutes a film on four cores.
 
 **Titles:** all 18 published videos have new search- and exam-first titles in `video/release/youtube-metadata.md` and `video/release/shorts/upload-kit.md`, each with its previous title kept beside it. The owner applies them in YouTube Studio, a few at a time.
 
@@ -20,7 +22,7 @@ Last updated: 25 December 2026.
 2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. It needs the owner's yes and a Netlify token (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
-**Next to write:** the script for AC video 4, Resonance. AC videos 5 (power and power factor) and 6 (three phase) follow.
+**Next:** Shorts and Lab experiments for AC videos 4–6 (scripts need the owner's approval first), and the owner's choice of the next series.
 
 **Separate project:** the Tipu Sultan film for "Hemanth Explains" has its own handoff, `HANDOFF-tipu-sultan.md`.
 
@@ -54,14 +56,14 @@ Animated explainer videos for absolute beginners in electrical engineering, for 
 
 Check composition IDs in `video/src/Root.tsx` before rendering.
 
-### AC series, still to make (Aurora look)
+### AC series, videos 3 to 6
 
 | # | Title | State |
 |---|---|---|
-| 3 | The Turning Arrow: Phasors and Impedance | **Built, rendering** (`ac3`, `P1`–`P9`, 11:11). Short 10 is drafted; Lab experiment 10 is built but not deployed. |
-| 4 | Resonance | Not started |
-| 5 | Power in AC, power factor | Not started |
-| 6 | Three phase | Not started |
+| 3 | The Turning Arrow: Phasors and Impedance | Owner published their own. Spare here: `ac3`, `P1`–`P9`, 11:11. Short 10 drafted; Lab experiment 10 built, not deployed. |
+| 4 | Resonance | Built (`ac4`, `Res1`–`Res9`, 8:58), studio look |
+| 5 | Power in AC, power factor | Built (`ac5`, `Pow1`–`Pow9`, 9:10), studio look |
+| 6 | Three phase | Built (`ac6`, `Tri1`–`Tri9`, 9:08), studio look |
 
 ### Shorts (9:16, all delivered)
 
@@ -121,6 +123,10 @@ video/
   src/world/magnet.ts       magnets, needles, wires, coils
   src/films/ac/kit.tsx      Aurora kit: AShell, AStage, ribbon, level, poles, gapField, loop, colours
   src/films/ac1/, ac2/      AC films (ac2/kit.tsx: resistor, coil, capacitor, station, pair, power)
+  src/studio/               the studio look: materials.ts (shaders), Studio.tsx (set, rods, arrows, neon, waves, motes),
+                            parts.tsx (resistor, coil, capacitor, supply), props.tsx (motor, pylon, factory, house, meter),
+                            film.tsx (Film shell, Cap, Card, Glass read-outs, Strip timeline, Mark labels)
+  src/films/ac4/, ac5/, ac6/  studio films; scenes.tsx holds each film's own objects
   src/films/shorts/         Shorts: kit.tsx (ShortShell, Pop, Tag, keys, upright, moved, SHORTS) and S1–S9
   src/films/<older films>/  charge, capacitance, magnetism, inductance, fields, induction
   public/voice/<film>/      chN.mp3 + chN.json (word timings)
@@ -208,6 +214,8 @@ Conventions in a Short:
 
 ## 10. Lessons that cost time
 
+- Studio scenes draw their children twice (for the reflection), so use `<object3D>`, never `<group>`.
+- On a wave drawn left to right as time, a lagging current must peak to the right of its voltage.
 - Always view contact sheets before a full render. Typical faults: labels overlapping captions or the headline, objects off-frame, field lines too faint, components too small, empty seconds between scenes.
 - Labels over 3D objects must be placed by eye from a sheet.
 - Remove leftover dummy expressions and unused imports before `tsc`.
@@ -220,7 +228,7 @@ Conventions in a Short:
 
 1. Get the owner's decision on `script/short-10-draft.md`, then voice, build and deliver Short 10.
 2. Deploy Lab experiment 10 once the owner agrees (draft deploy first, section 9).
-3. Draft the script for AC video 4, Resonance, and get it approved before generating narration. Then videos 5 and 6, one at a time.
+3. Draft Shorts for AC videos 4–6, and ask the owner which series comes next.
 4. If the owner asks, make stacked 9:16 versions of the long films for Instagram or Facebook.
 5. Carry out whichever other growth actions the owner picks from section 12. The titles are done.
 

@@ -503,6 +503,8 @@ CHAPTERS
 
 ## 10. The Turning Arrow (phasors and impedance)
 
+> The owner published their own version of this film (youtube.com/watch?v=hOTFDk_eivA). The text below describes the version in this repository, so its length and chapter times do not fit the published one.
+
 **Files:** `release/ac3/thumbnail.png` · `release/ac3/the-turning-arrow.srt` · length 11:11
 
 **Title:** Phasors and Impedance Explained in 3D | KPTCL, KPCL AE/JE
@@ -548,6 +550,151 @@ CHAPTERS
 
 ---
 
+## 11. Resonance (series and parallel resonance)
+
+**Files:** `release/ac4/thumbnail.png` · `release/ac4/resonance.srt` · length 8:58
+
+**Title:** Resonance Explained in 3D: Series & Parallel | KPTCL, KPCL AE/JE
+
+**Title to test against it:** 10 V In, 158 V Out? Electrical Resonance Explained in 3D
+
+**Description:**
+```
+Electrical resonance, explained in 3D: how a 10 volt supply can put 158 volts across a coil.
+
+A coil and a capacitor each show 158 volts, yet the two together show nothing. No energy is created and no law is broken. This video shows what is going on, and how the same effect lets a radio pick one station out of hundreds.
+
+You will learn:
+• Why a push at the right moment builds up a big swing
+• How a coil and a capacitor pass energy back and forth
+• Why X_L and X_C cancel at one frequency
+• The resonant frequency: f = 1 / (2π√LC)
+• A worked example: 2 Ω, 0.1 H, 100 µF on 10 V
+• Quality factor Q, and what makes a peak sharp
+• Series resonance against parallel resonance
+• Why engineers check for resonance before adding capacitors to a network
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/ac-fundamentals/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+0:00 More out than in
+0:45 Push at the right moment
+1:37 Two places to keep energy
+2:39 The frequency where they meet
+3:46 The puzzle, solved
+4:45 Sharp and blunt
+5:46 Finding one voice in a crowd
+6:52 The other way round, and the danger
+7:54 Recap
+
+#resonance #RLCcircuit #electricalengineering
+```
+
+**Tags:**
+`resonance, electrical resonance, series resonance, parallel resonance, resonant frequency, rlc circuit, lc circuit, quality factor, q factor, resonance in ac circuits, f = 1 / 2 pi root lc, voltage magnification, how radio tuning works, inductive reactance, capacitive reactance, ac circuits, electrical engineering basics, KPTCL AE, KPCL AE, resonance mcq`
+
+---
+
+## 12. Power in AC (real, reactive and apparent power; power factor)
+
+**Files:** `release/ac5/thumbnail.png` · `release/ac5/power-in-ac.srt` · length 9:10
+
+**Title:** Power Factor Explained in 3D: kW, kVA, kVAR | KPTCL, KPCL AE/JE
+
+**Title to test against it:** 230 V × 10 A = 1840 W? Power Factor Explained in 3D
+
+**Description:**
+```
+Power factor, explained in 3D: where 460 watts go when a motor runs on AC.
+
+230 volts times 10 amperes should be 2300 watts. The wattmeter says 1840, and it is right. This video follows the missing watts through real, reactive and apparent power, and shows how a box of capacitors brings the current down.
+
+You will learn:
+• Why power in AC rises, falls and can even flow backwards
+• How to split a current into a working part and an idle part
+• Real power (W), reactive power (var) and apparent power (VA)
+• Why transformers are rated in kVA and not kW
+• Power factor and cos φ: P = V I cos φ
+• Why a poor power factor wastes energy in the wires
+• Power factor correction with a capacitor, with numbers
+• How an energy meter knows the difference
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/ac-fundamentals/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+0:00 The missing watts
+0:47 Power, moment by moment
+1:54 Split the arrow in two
+2:50 Three kinds of power
+3:55 Power factor
+4:55 Why anyone should care
+5:48 The box of capacitors
+6:59 Measuring what matters
+8:01 Recap
+
+#powerfactor #reactivepower #electricalengineering
+```
+
+**Tags:**
+`power factor, power factor explained, power factor correction, real power reactive power apparent power, power triangle, kw kva kvar, reactive power, apparent power, cos phi, why transformer rated in kva, capacitor bank, wattmeter, energy meter working, induction motor power factor, ac power, electrical engineering basics, KPTCL AE, KPCL AE, power factor mcq`
+
+---
+
+## 13. Three Phase (three-phase supply, star and delta, rotating field)
+
+**Files:** `release/ac6/thumbnail.png` · `release/ac6/three-phase.srt` · length 9:08
+
+**Title:** Three Phase Explained in 3D: Star, Delta, 400 V | KPTCL, KPCL AE/JE
+
+**Title to test against it:** Why Do Power Lines Always Have 3 Wires? Three Phase in 3D
+
+**Description:**
+```
+Three-phase power, explained in 3D: why almost every power line has three wires.
+
+Count the thick wires on a power line and you will find three, six or twelve. This video shows why: three phases halve the metal, deliver power without a flicker, and make a magnetic field that turns by itself.
+
+You will learn:
+• How one generator makes three waves, 120° apart
+• Why the return wire carries nothing when the load is balanced
+• Why three-phase power is perfectly steady
+• The rotating magnetic field, and the induction motor
+• Star and delta connections
+• Why 230 V becomes 400 V: the square root of three
+• How your street shares out the phases, and why a broken neutral is dangerous
+• Three-phase power: P = √3 V I cos φ
+• The 1891 Lauffen to Frankfurt line
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/ac-fundamentals/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+0:00 Count the wires
+0:47 Three loops on one shaft
+1:40 The wire that disappears
+2:36 Power without a flicker
+3:33 The field that turns by itself
+4:54 Star and delta
+5:54 From the pole to your plug
+6:54 How much power, and the line that proved it
+8:01 Recap, and the whole series
+
+#threephase #inductionmotor #electricalengineering
+```
+
+**Tags:**
+`three phase, three phase power explained, 3 phase supply, star and delta connection, star delta, line voltage and phase voltage, 400v 230v, root 3, rotating magnetic field, induction motor working principle, neutral wire, broken neutral, three phase generator, three phase power formula, balanced load, lauffen frankfurt, electrical engineering basics, KPTCL AE, KPCL AE, three phase mcq`
+
+---
+
 ## Notes on search optimisation
 
 - **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
@@ -557,5 +704,5 @@ CHAPTERS
 - **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
 - **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
 - **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
-- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–10 into playlist 2, so "Up next" follows the series.
+- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, so "Up next" follows the series.
 - Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
