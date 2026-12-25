@@ -20,7 +20,7 @@ Last updated: 25 December 2026.
 
 **Waiting on the owner:**
 
-1. The next long series (see the options in the chat of 25 December; nothing scripted yet).
+1. The next long series Recommended: Electrical Machines. First script, The Transformer, is drafted at `script/machines-1-transformer.md`. Not approved, not voiced.
 2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. The owner said yes on 25 December, but Netlify rejects the saved token (401), so it needs a new one (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
