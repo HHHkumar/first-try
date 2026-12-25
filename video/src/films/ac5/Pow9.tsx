@@ -37,14 +37,14 @@ export const Pow9 = () => {
       {mode === 1 ? (
         <>
           <Mark pose={pose} p={[x + 6.4 * A, y, 0.1]} dy={66} size={40} color={INK.p} opacity={at(frame, 9.6) * op}>works</Mark>
-          <Mark pose={pose} p={[x, y - 4 * A, 0.1]} dx={-36} align="right" size={40} color="#c3a2ff" opacity={at(frame, 14) * op}>borrows and returns</Mark>
+          <Mark pose={pose} p={[x, y - 4 * A, 0.1]} dx={-64} align="right" size={40} color="#c3a2ff" opacity={at(frame, 14) * op}>borrows and returns</Mark>
         </>
       ) : null}
       {mode === 2 ? <><Mark pose={pose} p={[1.4, -1.3, 0]} dx={26} align="left" size={40} color={INK.p} opacity={op}>watts</Mark><Mark pose={pose} p={[1.4, 0.95, 0]} dx={26} align="left" size={40} color="#c3a2ff" opacity={op}>vars</Mark><Mark pose={pose} p={[-1.4, 0.2, 0]} dx={-30} align="right" size={40} color="#e9e4ff" opacity={op}>volt-amperes</Mark></> : null}
       <Glass opacity={mode === 3 ? op : 0}><Num label="Power factor" value={Math.cos(ph).toFixed(2)} color={INK.b} /></Glass>
       <Cap opacity={span(frame, T(0.4), T(6.9))} kicker="Power is delivered only" title="when voltage and current keep step" />
       <Cap opacity={span(frame, T(7.2), T(19.2))} kicker="Split the current in two" title={frame < T(13.2) ? 'In step: real power, in watts' : 'A quarter cycle out: reactive power, in vars'} />
-      <Cap opacity={span(frame, T(19.5), T(26.7))} kicker="Together, at right angles" title="Apparent power: what the wires must carry" />
+      <Cap opacity={span(frame, T(19.5), T(26.7))} kicker="Together, in volt-amperes" title="Apparent power: what the wires must carry" />
       <Cap opacity={span(frame, T(27.0), T(31.8))} kicker="Real ÷ apparent is the power factor" title="The closer to one, the better" />
       <Cap opacity={span(frame, T(32.1), T(38.5))} kicker="A capacitor beside the motor" title="supplies its reactive current on the spot" />
       <Cap opacity={span(frame, T(38.8), T(52.8))} kicker="One thing we have not fixed" title={frame < T(42.7) ? 'Look at those hills again' : 'A hundred swells, and a hundred fades, every second'} />
