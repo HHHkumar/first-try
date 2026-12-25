@@ -6,7 +6,7 @@ import { INK } from '../../studio/parts';
 import { at, cam, Cap, Card, drift, Film, Glass, Mark, now, Num, shot, Strip, track } from '../../studio/film';
 import { chapterFrames, T } from '../../ui/Shell';
 import { Sym } from '../../ui/type';
-import { amps, Bell, Cursor, Hills, STRIP, VOICE } from './scenes';
+import { amps, Axes, Bell, Cursor, Hills, STRIP, TICKS, tickX, VOICE } from './scenes';
 
 // Chapter 6 - Sharp and blunt: the quality factor.
 export const RES6_FRAMES = chapterFrames(voice.duration);
@@ -23,7 +23,9 @@ export const Res6 = () => {
   const hi = span(frame, T(24.0), T(27.6));
   const gains = [all * (1 - 0.8 * hi), all * (1 - 0.8 * Math.max(lo, hi)), all * (1 - 0.8 * Math.max(lo, hi)), 1 - 0.8 * lo];
   const q = span(frame, T(27.7), T(53.3));
-  const pose = bells ? cam([drift(frame, 2), 1.6, 18.5], [0, 0.1, 0]) : cam([6.5 - t * 0.13, 3.2 + 0.3 * Math.sin(t * 0.2), 19.5], [0, 0.1, 0]);
+  const wide = at(frame, 8.8, 3.6);
+  const pose = bells ? cam([drift(frame, 2), 1.6, 18.5], [0, 0.1, 0]) : cam([(6.5 - t * 0.13) * wide - 3.6 * (1 - wide), 3.2 * wide + 0.3 * Math.sin(t * 0.2) + 0.6 * (1 - wide), 12.5 + 7.5 * wide], [-3.6 * (1 - wide), -0.6 - 1.7 * (1 - wide), 0]);
+  const axes = (1 - q) * (1 - at(frame, 20.0));
   return (
     <Film voice={VOICE(6)} frames={FRAMES} dim={q * 0.8} world={
       <Studio pose={pose} tint={1} opacity={op}>
@@ -34,6 +36,7 @@ export const Res6 = () => {
           </>
         ) : (
           <>
+            <Axes g={1 - at(frame, 20.0)} />
             <Hills t={t} gains={gains} upTo={upTo} dust={1} />
             {t > 2.4 && t < 17.4 ? <Cursor x={Math.min(x, upTo)} /> : null}
           </>
@@ -44,7 +47,8 @@ export const Res6 = () => {
         <>
           <Mark pose={pose} p={[0, GROUND + 6.4, 1.2]} dx={64} dy={26} align="left" size={40} color={INK.p} opacity={all * (1 - q) * gains[3]}>2 Ω</Mark>
           {([[16, '#8fa3ff', -3.3], [8, '#c3a2ff', -1.8], [4, INK.v, -0.3]] as const).map(([R, c, z], k) => <Mark key={R} pose={pose} p={[9, GROUND + 0.08 + amps(9, R), z]} dx={16} align="left" size={30} color={c} opacity={gains[k] * (1 - q)}>{R} Ω</Mark>)}
-          <Mark pose={pose} p={[-8.6, GROUND, 3.2]} dy={-6} align="left" size={30} color="#c9c0f0" opacity={(1 - q) * 0}>frequency →</Mark>
+{TICKS.map((f) => <Mark key={f} pose={pose} p={[tickX(f), GROUND, 1.7]} dy={-2} dx={8} align="left" size={f === 50 ? 38 : 28} color={f === 50 ? INK.p : '#c9c0f0'} opacity={axes}>{f} Hz</Mark>)}
+          {[1, 3, 5].map((a) => <Mark key={a} pose={pose} p={[-9, GROUND + 0.08 + a * 1.24, 1.2]} dx={-18} align="right" size={28} color="#c9c0f0" opacity={axes}>{a} A</Mark>)}
         </>
       ) : (
         <>

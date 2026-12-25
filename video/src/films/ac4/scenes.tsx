@@ -153,6 +153,19 @@ export const Hills = ({ t, gains = [1, 1, 1, 1], upTo = 9, dust = 1 }: { t: numb
     <Dust t={t} gain={dust * gains[3]} lim={upTo} />
   </>
 );
+export const TICKS = [30, 40, 50, 70, 90];
+export const tickX = (f: number) => Math.log(f / 50.3) / 0.075;
+/** Frequency along the floor and current up the side, with resonance marked by a beam. */
+export const Axes = ({ g }: { g: number }) =>
+  g <= 0.02 ? null : (
+    <>
+      <Rod a={[-9, GROUND + 0.05, 1.2]} b={[9, GROUND + 0.05, 1.2]} r={0.035} m={steel()} />
+      <Rod a={[-9, GROUND + 0.05, 1.2]} b={[-9, GROUND + 6.8, 1.2]} r={0.035} m={steel()} />
+      {[1, 2, 3, 4, 5].map((a) => <Rod key={a} a={[-9.15, GROUND + 0.08 + a * 1.24, 1.2]} b={[-8.85, GROUND + 0.08 + a * 1.24, 1.2]} r={0.035} m={steel()} />)}
+      {TICKS.map((f) => <Rod key={f} a={[tickX(f), GROUND + 0.05, 1.2]} b={[tickX(f), GROUND + 0.05, 1.65]} r={0.04} m={f === 50 ? gold() : steel()} />)}
+      <Neon f={(u) => [tickX(50.3), GROUND + 0.1 + u * 6.4, 1.2]} color={INK.p} r={0.018} n={2} gain={g * 0.45} closed dep={0} />
+    </>
+  );
 export const Cursor = ({ x, R = 2, z = 1.2 }: { x: number; R?: number; z?: number }) => (
   <>
     <Ball p={[x, GROUND + 0.08 + amps(x, R), z]} r={0.2} m={gloss({ color: INK.i, glow: 0.6 })} />
