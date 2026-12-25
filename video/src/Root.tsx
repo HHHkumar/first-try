@@ -91,6 +91,16 @@ import { B7, B7_FRAMES } from './films/ac2/B7';
 import { B8, B8_FRAMES } from './films/ac2/B8';
 import { B9, B9_FRAMES } from './films/ac2/B9';
 import { BThumb } from './films/ac2/BThumb';
+import { P1, P1_FRAMES } from './films/ac3/P1';
+import { P2, P2_FRAMES } from './films/ac3/P2';
+import { P3, P3_FRAMES } from './films/ac3/P3';
+import { P4, P4_FRAMES } from './films/ac3/P4';
+import { P5, P5_FRAMES } from './films/ac3/P5';
+import { P6, P6_FRAMES } from './films/ac3/P6';
+import { P7, P7_FRAMES } from './films/ac3/P7';
+import { P8, P8_FRAMES } from './films/ac3/P8';
+import { P9, P9_FRAMES } from './films/ac3/P9';
+import { PThumb } from './films/ac3/PThumb';
 import { S1, S1_FRAMES } from './films/shorts/S1';
 import { S2, S2_FRAMES } from './films/shorts/S2';
 import { S3, S3_FRAMES } from './films/shorts/S3';
@@ -167,6 +177,17 @@ const induction = [
   { id: 'I9', component: I9, frames: I9_FRAMES },
   { id: 'I10', component: I10, frames: I10_FRAMES },
 ];
+const ac3 = [
+  { id: 'P1', component: P1, frames: P1_FRAMES },
+  { id: 'P2', component: P2, frames: P2_FRAMES },
+  { id: 'P3', component: P3, frames: P3_FRAMES },
+  { id: 'P4', component: P4, frames: P4_FRAMES },
+  { id: 'P5', component: P5, frames: P5_FRAMES },
+  { id: 'P6', component: P6, frames: P6_FRAMES },
+  { id: 'P7', component: P7, frames: P7_FRAMES },
+  { id: 'P8', component: P8, frames: P8_FRAMES },
+  { id: 'P9', component: P9, frames: P9_FRAMES },
+];
 const ac2 = [
   { id: 'B1', component: B1, frames: B1_FRAMES },
   { id: 'B2', component: B2, frames: B2_FRAMES },
@@ -216,7 +237,7 @@ const chapters = [
 
 export const Root = () => (
   <>
-    {[...chapters, ...charge, ...capacitance, ...magnetism, ...inductance, ...fields, ...induction, ...ac1, ...ac2].map((c) => (
+    {[...chapters, ...charge, ...capacitance, ...magnetism, ...inductance, ...fields, ...induction, ...ac1, ...ac2, ...ac3].map((c) => (
       <Composition key={c.id} id={c.id} component={c.component} durationInFrames={c.frames} fps={FPS} width={W} height={H} />
     ))}
     {/* style options for the rest of the series */}
@@ -237,6 +258,7 @@ export const Root = () => (
     <Composition id="S8" component={S8} durationInFrames={S8_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="S9" component={S9} durationInFrames={S9_FRAMES} fps={FPS} width={1080} height={1920} />
     {/* SHORTS */}
+    <Composition id="PThumb" component={PThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="BThumb" component={BThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="AThumb" component={AThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="IThumb" component={IThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
