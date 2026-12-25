@@ -1,0 +1,728 @@
+{
+ "chapter": 3,
+ "title": "The loop that gets stuck",
+ "characters": 607,
+ "duration": 44.747755,
+ "words": [
+  {
+   "text": "Now",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "bend",
+   "start": 0.4,
+   "end": 0.64,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 0.72,
+   "end": 0.8,
+   "paragraph": 0
+  },
+  {
+   "text": "wire",
+   "start": 0.88,
+   "end": 1.2,
+   "paragraph": 0
+  },
+  {
+   "text": "into",
+   "start": 1.28,
+   "end": 1.52,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 1.56,
+   "end": 1.6,
+   "paragraph": 0
+  },
+  {
+   "text": "loop,",
+   "start": 1.76,
+   "end": 2.24,
+   "paragraph": 0
+  },
+  {
+   "text": "and",
+   "start": 2.32,
+   "end": 2.48,
+   "paragraph": 0
+  },
+  {
+   "text": "put",
+   "start": 2.64,
+   "end": 2.72,
+   "paragraph": 0
+  },
+  {
+   "text": "it",
+   "start": 2.8,
+   "end": 2.88,
+   "paragraph": 0
+  },
+  {
+   "text": "on",
+   "start": 2.96,
+   "end": 3.04,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 3.12,
+   "end": 3.2,
+   "paragraph": 0
+  },
+  {
+   "text": "shaft.",
+   "start": 3.44,
+   "end": 3.96,
+   "paragraph": 0
+  },
+  {
+   "text": "The",
+   "start": 4.24,
+   "end": 4.32,
+   "paragraph": 1
+  },
+  {
+   "text": "current",
+   "start": 4.4,
+   "end": 4.72,
+   "paragraph": 1
+  },
+  {
+   "text": "goes",
+   "start": 4.8,
+   "end": 5.04,
+   "paragraph": 1
+  },
+  {
+   "text": "in",
+   "start": 5.2,
+   "end": 5.44,
+   "paragraph": 1
+  },
+  {
+   "text": "along",
+   "start": 5.52,
+   "end": 5.84,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 5.92,
+   "end": 6.08,
+   "paragraph": 1
+  },
+  {
+   "text": "side,",
+   "start": 6.16,
+   "end": 6.72,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 6.8,
+   "end": 6.88,
+   "paragraph": 1
+  },
+  {
+   "text": "comes",
+   "start": 6.96,
+   "end": 7.28,
+   "paragraph": 1
+  },
+  {
+   "text": "back",
+   "start": 7.36,
+   "end": 7.68,
+   "paragraph": 1
+  },
+  {
+   "text": "along",
+   "start": 7.76,
+   "end": 8,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 8.08,
+   "end": 8.16,
+   "paragraph": 1
+  },
+  {
+   "text": "other.",
+   "start": 8.24,
+   "end": 8.56,
+   "paragraph": 1
+  },
+  {
+   "text": "So",
+   "start": 9.12,
+   "end": 9.28,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 9.36,
+   "end": 9.52,
+   "paragraph": 1
+  },
+  {
+   "text": "side",
+   "start": 9.6,
+   "end": 9.84,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 9.92,
+   "end": 10,
+   "paragraph": 1
+  },
+  {
+   "text": "pushed",
+   "start": 10.08,
+   "end": 10.32,
+   "paragraph": 1
+  },
+  {
+   "text": "up,",
+   "start": 10.4,
+   "end": 10.96,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 11.04,
+   "end": 11.12,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 11.2,
+   "end": 11.28,
+   "paragraph": 1
+  },
+  {
+   "text": "other",
+   "start": 11.36,
+   "end": 11.52,
+   "paragraph": 1
+  },
+  {
+   "text": "side",
+   "start": 11.6,
+   "end": 11.92,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 12,
+   "end": 12.08,
+   "paragraph": 1
+  },
+  {
+   "text": "pushed",
+   "start": 12.16,
+   "end": 12.48,
+   "paragraph": 1
+  },
+  {
+   "text": "down.",
+   "start": 12.68,
+   "end": 13.16,
+   "paragraph": 1
+  },
+  {
+   "text": "The",
+   "start": 13.44,
+   "end": 13.52,
+   "paragraph": 1
+  },
+  {
+   "text": "loop",
+   "start": 13.6,
+   "end": 13.84,
+   "paragraph": 1
+  },
+  {
+   "text": "turns.",
+   "start": 14,
+   "end": 14.56,
+   "paragraph": 1
+  },
+  {
+   "text": "It",
+   "start": 14.96,
+   "end": 15.04,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 15.12,
+   "end": 15.2,
+   "paragraph": 1
+  },
+  {
+   "text": "like",
+   "start": 15.28,
+   "end": 15.44,
+   "paragraph": 1
+  },
+  {
+   "text": "opening",
+   "start": 15.52,
+   "end": 15.84,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 15.88,
+   "end": 15.92,
+   "paragraph": 1
+  },
+  {
+   "text": "tap:",
+   "start": 16,
+   "end": 16.8,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 16.88,
+   "end": 17.04,
+   "paragraph": 1
+  },
+  {
+   "text": "finger",
+   "start": 17.12,
+   "end": 17.36,
+   "paragraph": 1
+  },
+  {
+   "text": "pushes,",
+   "start": 17.44,
+   "end": 18.16,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 18.2,
+   "end": 18.24,
+   "paragraph": 1
+  },
+  {
+   "text": "other",
+   "start": 18.4,
+   "end": 18.56,
+   "paragraph": 1
+  },
+  {
+   "text": "pulls.",
+   "start": 18.72,
+   "end": 19.2,
+   "paragraph": 1
+  },
+  {
+   "text": "But",
+   "start": 19.84,
+   "end": 19.92,
+   "paragraph": 2
+  },
+  {
+   "text": "watch",
+   "start": 20.08,
+   "end": 20.32,
+   "paragraph": 2
+  },
+  {
+   "text": "what",
+   "start": 20.4,
+   "end": 20.48,
+   "paragraph": 2
+  },
+  {
+   "text": "happens",
+   "start": 20.56,
+   "end": 20.96,
+   "paragraph": 2
+  },
+  {
+   "text": "after",
+   "start": 21.04,
+   "end": 21.28,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 21.36,
+   "end": 21.44,
+   "paragraph": 2
+  },
+  {
+   "text": "quarter",
+   "start": 21.52,
+   "end": 21.84,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 21.92,
+   "end": 22,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 22.04,
+   "end": 22.08,
+   "paragraph": 2
+  },
+  {
+   "text": "turn.",
+   "start": 22.16,
+   "end": 22.76,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 23.04,
+   "end": 23.12,
+   "paragraph": 2
+  },
+  {
+   "text": "loop",
+   "start": 23.28,
+   "end": 23.52,
+   "paragraph": 2
+  },
+  {
+   "text": "stands",
+   "start": 23.6,
+   "end": 24,
+   "paragraph": 2
+  },
+  {
+   "text": "upright.",
+   "start": 24.08,
+   "end": 24.92,
+   "paragraph": 2
+  },
+  {
+   "text": "Now",
+   "start": 25.2,
+   "end": 25.44,
+   "paragraph": 2
+  },
+  {
+   "text": "one",
+   "start": 25.52,
+   "end": 25.68,
+   "paragraph": 2
+  },
+  {
+   "text": "push",
+   "start": 25.84,
+   "end": 26.08,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 26.16,
+   "end": 26.32,
+   "paragraph": 2
+  },
+  {
+   "text": "straight",
+   "start": 26.52,
+   "end": 26.72,
+   "paragraph": 2
+  },
+  {
+   "text": "up,",
+   "start": 26.84,
+   "end": 27.2,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 27.28,
+   "end": 27.36,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 27.4,
+   "end": 27.44,
+   "paragraph": 2
+  },
+  {
+   "text": "other",
+   "start": 27.6,
+   "end": 27.92,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 28,
+   "end": 28.16,
+   "paragraph": 2
+  },
+  {
+   "text": "straight",
+   "start": 28.32,
+   "end": 28.48,
+   "paragraph": 2
+  },
+  {
+   "text": "down.",
+   "start": 28.64,
+   "end": 29.2,
+   "paragraph": 2
+  },
+  {
+   "text": "They",
+   "start": 29.44,
+   "end": 29.68,
+   "paragraph": 2
+  },
+  {
+   "text": "only",
+   "start": 29.76,
+   "end": 30,
+   "paragraph": 2
+  },
+  {
+   "text": "stretch",
+   "start": 30.16,
+   "end": 30.56,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 30.64,
+   "end": 30.72,
+   "paragraph": 2
+  },
+  {
+   "text": "loop.",
+   "start": 30.88,
+   "end": 31.24,
+   "paragraph": 2
+  },
+  {
+   "text": "Nothing",
+   "start": 31.44,
+   "end": 31.76,
+   "paragraph": 2
+  },
+  {
+   "text": "turns",
+   "start": 31.84,
+   "end": 32.16,
+   "paragraph": 2
+  },
+  {
+   "text": "it.",
+   "start": 32.24,
+   "end": 32.48,
+   "paragraph": 2
+  },
+  {
+   "text": "If",
+   "start": 32.96,
+   "end": 33.04,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 33.08,
+   "end": 33.12,
+   "paragraph": 3
+  },
+  {
+   "text": "swings",
+   "start": 33.2,
+   "end": 33.52,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 33.56,
+   "end": 33.6,
+   "paragraph": 3
+  },
+  {
+   "text": "little",
+   "start": 33.68,
+   "end": 33.84,
+   "paragraph": 3
+  },
+  {
+   "text": "too",
+   "start": 34,
+   "end": 34.16,
+   "paragraph": 3
+  },
+  {
+   "text": "far,",
+   "start": 34.24,
+   "end": 34.8,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 34.88,
+   "end": 34.96,
+   "paragraph": 3
+  },
+  {
+   "text": "pushes",
+   "start": 35.04,
+   "end": 35.44,
+   "paragraph": 3
+  },
+  {
+   "text": "bring",
+   "start": 35.52,
+   "end": 35.68,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 35.72,
+   "end": 35.76,
+   "paragraph": 3
+  },
+  {
+   "text": "back.",
+   "start": 35.92,
+   "end": 36.44,
+   "paragraph": 3
+  },
+  {
+   "text": "The",
+   "start": 36.64,
+   "end": 36.72,
+   "paragraph": 3
+  },
+  {
+   "text": "loop",
+   "start": 36.8,
+   "end": 37.04,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 37.2,
+   "end": 37.28,
+   "paragraph": 3
+  },
+  {
+   "text": "stuck.",
+   "start": 37.36,
+   "end": 37.84,
+   "paragraph": 3
+  },
+  {
+   "text": "We",
+   "start": 38.56,
+   "end": 38.64,
+   "paragraph": 4
+  },
+  {
+   "text": "need",
+   "start": 38.72,
+   "end": 38.96,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 39.04,
+   "end": 39.2,
+   "paragraph": 4
+  },
+  {
+   "text": "more",
+   "start": 39.28,
+   "end": 39.44,
+   "paragraph": 4
+  },
+  {
+   "text": "idea.",
+   "start": 39.64,
+   "end": 40.12,
+   "paragraph": 4
+  },
+  {
+   "text": "At",
+   "start": 40.4,
+   "end": 40.56,
+   "paragraph": 4
+  },
+  {
+   "text": "exactly",
+   "start": 40.64,
+   "end": 41.28,
+   "paragraph": 4
+  },
+  {
+   "text": "this",
+   "start": 41.4,
+   "end": 41.52,
+   "paragraph": 4
+  },
+  {
+   "text": "moment,",
+   "start": 41.6,
+   "end": 42.24,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 42.32,
+   "end": 42.4,
+   "paragraph": 4
+  },
+  {
+   "text": "current",
+   "start": 42.48,
+   "end": 42.8,
+   "paragraph": 4
+  },
+  {
+   "text": "in",
+   "start": 42.88,
+   "end": 42.96,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 43,
+   "end": 43.04,
+   "paragraph": 4
+  },
+  {
+   "text": "loop",
+   "start": 43.12,
+   "end": 43.44,
+   "paragraph": 4
+  },
+  {
+   "text": "must",
+   "start": 43.6,
+   "end": 43.92,
+   "paragraph": 4
+  },
+  {
+   "text": "reverse.",
+   "start": 44,
+   "end": 44.8,
+   "paragraph": 4
+  }
+ ]
+}

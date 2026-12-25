@@ -1,0 +1,764 @@
+{
+ "chapter": 6,
+ "title": "An accident in Vienna",
+ "characters": 765,
+ "duration": 53.394286,
+ "words": [
+  {
+   "text": "For",
+   "start": 0,
+   "end": 0.16,
+   "paragraph": 0
+  },
+  {
+   "text": "forty",
+   "start": 0.32,
+   "end": 0.64,
+   "paragraph": 0
+  },
+  {
+   "text": "years,",
+   "start": 0.72,
+   "end": 1.44,
+   "paragraph": 0
+  },
+  {
+   "text": "motors",
+   "start": 1.52,
+   "end": 2,
+   "paragraph": 0
+  },
+  {
+   "text": "and",
+   "start": 2.08,
+   "end": 2.16,
+   "paragraph": 0
+  },
+  {
+   "text": "generators",
+   "start": 2.24,
+   "end": 2.88,
+   "paragraph": 0
+  },
+  {
+   "text": "were",
+   "start": 2.96,
+   "end": 3.12,
+   "paragraph": 0
+  },
+  {
+   "text": "thought",
+   "start": 3.24,
+   "end": 3.36,
+   "paragraph": 0
+  },
+  {
+   "text": "of",
+   "start": 3.48,
+   "end": 3.6,
+   "paragraph": 0
+  },
+  {
+   "text": "as",
+   "start": 3.68,
+   "end": 3.84,
+   "paragraph": 0
+  },
+  {
+   "text": "different",
+   "start": 4,
+   "end": 4.32,
+   "paragraph": 0
+  },
+  {
+   "text": "machines.",
+   "start": 4.4,
+   "end": 5.28,
+   "paragraph": 0
+  },
+  {
+   "text": "Then",
+   "start": 5.6,
+   "end": 5.84,
+   "paragraph": 1
+  },
+  {
+   "text": "came",
+   "start": 5.92,
+   "end": 6.16,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 6.24,
+   "end": 6.32,
+   "paragraph": 1
+  },
+  {
+   "text": "Vienna",
+   "start": 6.4,
+   "end": 6.8,
+   "paragraph": 1
+  },
+  {
+   "text": "exhibition",
+   "start": 6.88,
+   "end": 7.44,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 7.52,
+   "end": 7.68,
+   "paragraph": 1
+  },
+  {
+   "text": "eighteen",
+   "start": 7.76,
+   "end": 8.08,
+   "paragraph": 1
+  },
+  {
+   "text": "seventy-three.",
+   "start": 8.24,
+   "end": 9.6,
+   "paragraph": 1
+  },
+  {
+   "text": "Zénobe",
+   "start": 9.68,
+   "end": 10.08,
+   "paragraph": 1
+  },
+  {
+   "text": "Gramme",
+   "start": 10.16,
+   "end": 10.56,
+   "paragraph": 1
+  },
+  {
+   "text": "had",
+   "start": 10.64,
+   "end": 10.8,
+   "paragraph": 1
+  },
+  {
+   "text": "built",
+   "start": 10.88,
+   "end": 11.04,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 11.12,
+   "end": 11.28,
+   "paragraph": 1
+  },
+  {
+   "text": "fine",
+   "start": 11.44,
+   "end": 11.6,
+   "paragraph": 1
+  },
+  {
+   "text": "new",
+   "start": 11.68,
+   "end": 11.84,
+   "paragraph": 1
+  },
+  {
+   "text": "generator,",
+   "start": 11.92,
+   "end": 12.88,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 12.96,
+   "end": 13.04,
+   "paragraph": 1
+  },
+  {
+   "text": "his",
+   "start": 13.12,
+   "end": 13.2,
+   "paragraph": 1
+  },
+  {
+   "text": "partner,",
+   "start": 13.28,
+   "end": 13.92,
+   "paragraph": 1
+  },
+  {
+   "text": "Hippolyte",
+   "start": 14,
+   "end": 14.4,
+   "paragraph": 1
+  },
+  {
+   "text": "Fontaine,",
+   "start": 14.48,
+   "end": 15.12,
+   "paragraph": 1
+  },
+  {
+   "text": "was",
+   "start": 15.2,
+   "end": 15.36,
+   "paragraph": 1
+  },
+  {
+   "text": "showing",
+   "start": 15.44,
+   "end": 15.68,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 15.76,
+   "end": 15.84,
+   "paragraph": 1
+  },
+  {
+   "text": "there.",
+   "start": 15.96,
+   "end": 16.44,
+   "paragraph": 1
+  },
+  {
+   "text": "The",
+   "start": 16.8,
+   "end": 16.88,
+   "paragraph": 1
+  },
+  {
+   "text": "story",
+   "start": 17.08,
+   "end": 17.28,
+   "paragraph": 1
+  },
+  {
+   "text": "goes",
+   "start": 17.36,
+   "end": 17.68,
+   "paragraph": 1
+  },
+  {
+   "text": "that",
+   "start": 17.84,
+   "end": 17.92,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 18,
+   "end": 18.08,
+   "paragraph": 1
+  },
+  {
+   "text": "wires",
+   "start": 18.16,
+   "end": 18.56,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 18.64,
+   "end": 18.72,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 18.88,
+   "end": 19.04,
+   "paragraph": 1
+  },
+  {
+   "text": "machine",
+   "start": 19.28,
+   "end": 19.52,
+   "paragraph": 1
+  },
+  {
+   "text": "were",
+   "start": 19.6,
+   "end": 19.76,
+   "paragraph": 1
+  },
+  {
+   "text": "joined",
+   "start": 19.84,
+   "end": 20.16,
+   "paragraph": 1
+  },
+  {
+   "text": "to",
+   "start": 20.24,
+   "end": 20.32,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 20.4,
+   "end": 20.48,
+   "paragraph": 1
+  },
+  {
+   "text": "second",
+   "start": 20.64,
+   "end": 20.8,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 20.88,
+   "end": 21.12,
+   "paragraph": 1
+  },
+  {
+   "text": "by",
+   "start": 21.2,
+   "end": 21.28,
+   "paragraph": 1
+  },
+  {
+   "text": "mistake.",
+   "start": 21.36,
+   "end": 22,
+   "paragraph": 1
+  },
+  {
+   "text": "And",
+   "start": 22.48,
+   "end": 22.56,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 22.64,
+   "end": 22.72,
+   "paragraph": 1
+  },
+  {
+   "text": "second",
+   "start": 22.88,
+   "end": 23.2,
+   "paragraph": 1
+  },
+  {
+   "text": "machine",
+   "start": 23.28,
+   "end": 23.68,
+   "paragraph": 1
+  },
+  {
+   "text": "began",
+   "start": 23.76,
+   "end": 24.08,
+   "paragraph": 1
+  },
+  {
+   "text": "to",
+   "start": 24.16,
+   "end": 24.32,
+   "paragraph": 1
+  },
+  {
+   "text": "turn.",
+   "start": 24.52,
+   "end": 25.04,
+   "paragraph": 1
+  },
+  {
+   "text": "One",
+   "start": 25.36,
+   "end": 25.52,
+   "paragraph": 2
+  },
+  {
+   "text": "generator",
+   "start": 25.6,
+   "end": 26.08,
+   "paragraph": 2
+  },
+  {
+   "text": "was",
+   "start": 26.16,
+   "end": 26.32,
+   "paragraph": 2
+  },
+  {
+   "text": "making",
+   "start": 26.4,
+   "end": 26.64,
+   "paragraph": 2
+  },
+  {
+   "text": "electricity.",
+   "start": 26.72,
+   "end": 27.52,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 27.84,
+   "end": 28,
+   "paragraph": 2
+  },
+  {
+   "text": "other",
+   "start": 28.08,
+   "end": 28.4,
+   "paragraph": 2
+  },
+  {
+   "text": "was",
+   "start": 28.48,
+   "end": 28.72,
+   "paragraph": 2
+  },
+  {
+   "text": "using",
+   "start": 28.88,
+   "end": 29.2,
+   "paragraph": 2
+  },
+  {
+   "text": "it,",
+   "start": 29.28,
+   "end": 29.44,
+   "paragraph": 2
+  },
+  {
+   "text": "as",
+   "start": 29.52,
+   "end": 29.6,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 29.64,
+   "end": 29.68,
+   "paragraph": 2
+  },
+  {
+   "text": "motor.",
+   "start": 29.76,
+   "end": 30.24,
+   "paragraph": 2
+  },
+  {
+   "text": "Power",
+   "start": 30.8,
+   "end": 31.2,
+   "paragraph": 2
+  },
+  {
+   "text": "had",
+   "start": 31.28,
+   "end": 31.52,
+   "paragraph": 2
+  },
+  {
+   "text": "travelled",
+   "start": 31.68,
+   "end": 32,
+   "paragraph": 2
+  },
+  {
+   "text": "along",
+   "start": 32.08,
+   "end": 32.4,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 32.48,
+   "end": 32.56,
+   "paragraph": 2
+  },
+  {
+   "text": "wire.",
+   "start": 32.64,
+   "end": 33.48,
+   "paragraph": 2
+  },
+  {
+   "text": "In",
+   "start": 33.92,
+   "end": 34,
+   "paragraph": 3
+  },
+  {
+   "text": "eighteen",
+   "start": 34.08,
+   "end": 34.4,
+   "paragraph": 3
+  },
+  {
+   "text": "eighty-eight,",
+   "start": 34.56,
+   "end": 35.44,
+   "paragraph": 3
+  },
+  {
+   "text": "Frank",
+   "start": 35.6,
+   "end": 35.76,
+   "paragraph": 3
+  },
+  {
+   "text": "Sprague",
+   "start": 35.84,
+   "end": 36.32,
+   "paragraph": 3
+  },
+  {
+   "text": "put",
+   "start": 36.48,
+   "end": 36.64,
+   "paragraph": 3
+  },
+  {
+   "text": "such",
+   "start": 36.72,
+   "end": 36.96,
+   "paragraph": 3
+  },
+  {
+   "text": "motors",
+   "start": 37.04,
+   "end": 37.44,
+   "paragraph": 3
+  },
+  {
+   "text": "under",
+   "start": 37.52,
+   "end": 37.68,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 37.76,
+   "end": 37.84,
+   "paragraph": 3
+  },
+  {
+   "text": "trams",
+   "start": 37.92,
+   "end": 38.32,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 38.4,
+   "end": 38.48,
+   "paragraph": 3
+  },
+  {
+   "text": "Richmond,",
+   "start": 38.56,
+   "end": 39.12,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 39.16,
+   "end": 39.2,
+   "paragraph": 3
+  },
+  {
+   "text": "America.",
+   "start": 39.28,
+   "end": 39.84,
+   "paragraph": 3
+  },
+  {
+   "text": "Many",
+   "start": 40.4,
+   "end": 40.64,
+   "paragraph": 3
+  },
+  {
+   "text": "other",
+   "start": 40.76,
+   "end": 40.88,
+   "paragraph": 3
+  },
+  {
+   "text": "cities",
+   "start": 40.96,
+   "end": 41.28,
+   "paragraph": 3
+  },
+  {
+   "text": "soon",
+   "start": 41.36,
+   "end": 41.6,
+   "paragraph": 3
+  },
+  {
+   "text": "followed.",
+   "start": 41.68,
+   "end": 42.32,
+   "paragraph": 3
+  },
+  {
+   "text": "And",
+   "start": 42.56,
+   "end": 42.64,
+   "paragraph": 4
+  },
+  {
+   "text": "on",
+   "start": 42.72,
+   "end": 42.8,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 42.88,
+   "end": 42.96,
+   "paragraph": 4
+  },
+  {
+   "text": "third",
+   "start": 43.04,
+   "end": 43.2,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 43.28,
+   "end": 43.36,
+   "paragraph": 4
+  },
+  {
+   "text": "February,",
+   "start": 43.44,
+   "end": 44,
+   "paragraph": 4
+  },
+  {
+   "text": "nineteen",
+   "start": 44.08,
+   "end": 44.4,
+   "paragraph": 4
+  },
+  {
+   "text": "twenty-five,",
+   "start": 44.56,
+   "end": 45.68,
+   "paragraph": 4
+  },
+  {
+   "text": "India's",
+   "start": 45.84,
+   "end": 46.16,
+   "paragraph": 4
+  },
+  {
+   "text": "first",
+   "start": 46.24,
+   "end": 46.56,
+   "paragraph": 4
+  },
+  {
+   "text": "electric",
+   "start": 46.64,
+   "end": 47.04,
+   "paragraph": 4
+  },
+  {
+   "text": "train",
+   "start": 47.12,
+   "end": 47.44,
+   "paragraph": 4
+  },
+  {
+   "text": "ran",
+   "start": 47.6,
+   "end": 47.84,
+   "paragraph": 4
+  },
+  {
+   "text": "in",
+   "start": 47.92,
+   "end": 48,
+   "paragraph": 4
+  },
+  {
+   "text": "Bombay,",
+   "start": 48.16,
+   "end": 48.8,
+   "paragraph": 4
+  },
+  {
+   "text": "from",
+   "start": 48.88,
+   "end": 48.96,
+   "paragraph": 4
+  },
+  {
+   "text": "Victoria",
+   "start": 49.04,
+   "end": 49.52,
+   "paragraph": 4
+  },
+  {
+   "text": "Terminus",
+   "start": 49.6,
+   "end": 50.08,
+   "paragraph": 4
+  },
+  {
+   "text": "to",
+   "start": 50.16,
+   "end": 50.24,
+   "paragraph": 4
+  },
+  {
+   "text": "Kurla.",
+   "start": 50.32,
+   "end": 51.2,
+   "paragraph": 4
+  },
+  {
+   "text": "It",
+   "start": 51.32,
+   "end": 51.44,
+   "paragraph": 4
+  },
+  {
+   "text": "too",
+   "start": 51.6,
+   "end": 51.76,
+   "paragraph": 4
+  },
+  {
+   "text": "ran",
+   "start": 51.84,
+   "end": 52.08,
+   "paragraph": 4
+  },
+  {
+   "text": "on",
+   "start": 52.16,
+   "end": 52.32,
+   "paragraph": 4
+  },
+  {
+   "text": "direct",
+   "start": 52.4,
+   "end": 52.72,
+   "paragraph": 4
+  },
+  {
+   "text": "current.",
+   "start": 52.8,
+   "end": 53.44,
+   "paragraph": 4
+  }
+ ]
+}

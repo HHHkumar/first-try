@@ -1,6 +1,6 @@
 # Electrical Machines 2: The DC Generator and Motor
 
-**Draft for approval. Not voiced.** Second film of the series, in the studio look, about nine minutes. Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken.
+**Approved 25 December 2026.** Second film of the series, in the studio look, about nine minutes. Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken.
 
 The series: 1 Transformer · **2 DC generator and motor** · 3 Induction motor · 4 Synchronous generator · 5 Synchronous motor · 6 Small motors around the house
 
