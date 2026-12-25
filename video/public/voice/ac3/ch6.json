@@ -1,0 +1,1274 @@
+{
+ "chapter": 6,
+ "title": "Impedance",
+ "characters": 1202,
+ "duration": 79.804082,
+ "words": [
+  {
+   "text": "Now",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "divide",
+   "start": 0.32,
+   "end": 0.72,
+   "paragraph": 0
+  },
+  {
+   "text": "every",
+   "start": 0.88,
+   "end": 1.12,
+   "paragraph": 0
+  },
+  {
+   "text": "side",
+   "start": 1.2,
+   "end": 1.44,
+   "paragraph": 0
+  },
+  {
+   "text": "of",
+   "start": 1.48,
+   "end": 1.52,
+   "paragraph": 0
+  },
+  {
+   "text": "that",
+   "start": 1.6,
+   "end": 1.68,
+   "paragraph": 0
+  },
+  {
+   "text": "triangle",
+   "start": 1.76,
+   "end": 2.24,
+   "paragraph": 0
+  },
+  {
+   "text": "by",
+   "start": 2.32,
+   "end": 2.48,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 2.52,
+   "end": 2.56,
+   "paragraph": 0
+  },
+  {
+   "text": "current.",
+   "start": 2.64,
+   "end": 3.12,
+   "paragraph": 0
+  },
+  {
+   "text": "Suppose",
+   "start": 3.6,
+   "end": 3.92,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 3.96,
+   "end": 4,
+   "paragraph": 1
+  },
+  {
+   "text": "current",
+   "start": 4.08,
+   "end": 4.4,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 4.48,
+   "end": 4.64,
+   "paragraph": 1
+  },
+  {
+   "text": "two",
+   "start": 4.8,
+   "end": 4.88,
+   "paragraph": 1
+  },
+  {
+   "text": "amperes.",
+   "start": 4.96,
+   "end": 5.6,
+   "paragraph": 1
+  },
+  {
+   "text": "Sixty",
+   "start": 6.08,
+   "end": 6.4,
+   "paragraph": 1
+  },
+  {
+   "text": "volts",
+   "start": 6.48,
+   "end": 6.88,
+   "paragraph": 1
+  },
+  {
+   "text": "divided",
+   "start": 6.96,
+   "end": 7.28,
+   "paragraph": 1
+  },
+  {
+   "text": "by",
+   "start": 7.36,
+   "end": 7.44,
+   "paragraph": 1
+  },
+  {
+   "text": "two",
+   "start": 7.6,
+   "end": 7.68,
+   "paragraph": 1
+  },
+  {
+   "text": "amperes",
+   "start": 7.76,
+   "end": 8.32,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 8.4,
+   "end": 8.64,
+   "paragraph": 1
+  },
+  {
+   "text": "thirty",
+   "start": 8.8,
+   "end": 9.04,
+   "paragraph": 1
+  },
+  {
+   "text": "ohms:",
+   "start": 9.12,
+   "end": 9.84,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 9.88,
+   "end": 9.92,
+   "paragraph": 1
+  },
+  {
+   "text": "resistance.",
+   "start": 10.04,
+   "end": 10.72,
+   "paragraph": 1
+  },
+  {
+   "text": "Eighty",
+   "start": 11.2,
+   "end": 11.44,
+   "paragraph": 1
+  },
+  {
+   "text": "volts",
+   "start": 11.52,
+   "end": 11.84,
+   "paragraph": 1
+  },
+  {
+   "text": "divided",
+   "start": 11.92,
+   "end": 12.24,
+   "paragraph": 1
+  },
+  {
+   "text": "by",
+   "start": 12.32,
+   "end": 12.4,
+   "paragraph": 1
+  },
+  {
+   "text": "two",
+   "start": 12.56,
+   "end": 12.64,
+   "paragraph": 1
+  },
+  {
+   "text": "amperes",
+   "start": 12.72,
+   "end": 13.28,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 13.44,
+   "end": 13.6,
+   "paragraph": 1
+  },
+  {
+   "text": "forty",
+   "start": 13.76,
+   "end": 14.04,
+   "paragraph": 1
+  },
+  {
+   "text": "ohms:",
+   "start": 14.08,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 14.84,
+   "end": 14.88,
+   "paragraph": 1
+  },
+  {
+   "text": "reactance",
+   "start": 14.96,
+   "end": 15.44,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 15.52,
+   "end": 15.6,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 15.64,
+   "end": 15.68,
+   "paragraph": 1
+  },
+  {
+   "text": "coil.",
+   "start": 15.76,
+   "end": 16.28,
+   "paragraph": 1
+  },
+  {
+   "text": "And",
+   "start": 16.48,
+   "end": 16.56,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 16.64,
+   "end": 16.72,
+   "paragraph": 1
+  },
+  {
+   "text": "long",
+   "start": 16.8,
+   "end": 16.96,
+   "paragraph": 1
+  },
+  {
+   "text": "side,",
+   "start": 17.04,
+   "end": 17.68,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 17.72,
+   "end": 17.76,
+   "paragraph": 1
+  },
+  {
+   "text": "hundred",
+   "start": 17.84,
+   "end": 18.16,
+   "paragraph": 1
+  },
+  {
+   "text": "volts",
+   "start": 18.24,
+   "end": 18.56,
+   "paragraph": 1
+  },
+  {
+   "text": "divided",
+   "start": 18.64,
+   "end": 18.96,
+   "paragraph": 1
+  },
+  {
+   "text": "by",
+   "start": 19.04,
+   "end": 19.12,
+   "paragraph": 1
+  },
+  {
+   "text": "two",
+   "start": 19.28,
+   "end": 19.36,
+   "paragraph": 1
+  },
+  {
+   "text": "amperes,",
+   "start": 19.44,
+   "end": 20.16,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 20.24,
+   "end": 20.32,
+   "paragraph": 1
+  },
+  {
+   "text": "fifty",
+   "start": 20.48,
+   "end": 20.8,
+   "paragraph": 1
+  },
+  {
+   "text": "ohms.",
+   "start": 20.88,
+   "end": 21.56,
+   "paragraph": 1
+  },
+  {
+   "text": "That",
+   "start": 21.84,
+   "end": 22.08,
+   "paragraph": 2
+  },
+  {
+   "text": "fifty",
+   "start": 22.16,
+   "end": 22.48,
+   "paragraph": 2
+  },
+  {
+   "text": "ohms",
+   "start": 22.64,
+   "end": 22.96,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 23.04,
+   "end": 23.12,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 23.2,
+   "end": 23.28,
+   "paragraph": 2
+  },
+  {
+   "text": "total",
+   "start": 23.44,
+   "end": 23.76,
+   "paragraph": 2
+  },
+  {
+   "text": "opposition",
+   "start": 23.84,
+   "end": 24.32,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 24.4,
+   "end": 24.44,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 24.48,
+   "end": 24.56,
+   "paragraph": 2
+  },
+  {
+   "text": "circuit",
+   "start": 24.64,
+   "end": 25.04,
+   "paragraph": 2
+  },
+  {
+   "text": "to",
+   "start": 25.12,
+   "end": 25.2,
+   "paragraph": 2
+  },
+  {
+   "text": "alternating",
+   "start": 25.28,
+   "end": 25.84,
+   "paragraph": 2
+  },
+  {
+   "text": "current.",
+   "start": 25.92,
+   "end": 26.32,
+   "paragraph": 2
+  },
+  {
+   "text": "It",
+   "start": 26.72,
+   "end": 26.8,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 26.88,
+   "end": 26.96,
+   "paragraph": 2
+  },
+  {
+   "text": "not",
+   "start": 27.04,
+   "end": 27.2,
+   "paragraph": 2
+  },
+  {
+   "text": "resistance,",
+   "start": 27.28,
+   "end": 28.08,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 28.2,
+   "end": 28.32,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 28.4,
+   "end": 28.48,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 28.56,
+   "end": 28.64,
+   "paragraph": 2
+  },
+  {
+   "text": "not",
+   "start": 28.72,
+   "end": 28.96,
+   "paragraph": 2
+  },
+  {
+   "text": "reactance.",
+   "start": 29.16,
+   "end": 29.68,
+   "paragraph": 2
+  },
+  {
+   "text": "It",
+   "start": 30.08,
+   "end": 30.16,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 30.24,
+   "end": 30.32,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 30.36,
+   "end": 30.4,
+   "paragraph": 2
+  },
+  {
+   "text": "two",
+   "start": 30.56,
+   "end": 30.64,
+   "paragraph": 2
+  },
+  {
+   "text": "combined,",
+   "start": 30.8,
+   "end": 31.6,
+   "paragraph": 2
+  },
+  {
+   "text": "at",
+   "start": 31.68,
+   "end": 31.76,
+   "paragraph": 2
+  },
+  {
+   "text": "right",
+   "start": 31.84,
+   "end": 32.08,
+   "paragraph": 2
+  },
+  {
+   "text": "angles.",
+   "start": 32.16,
+   "end": 32.64,
+   "paragraph": 2
+  },
+  {
+   "text": "It",
+   "start": 33.04,
+   "end": 33.12,
+   "paragraph": 2
+  },
+  {
+   "text": "has",
+   "start": 33.2,
+   "end": 33.36,
+   "paragraph": 2
+  },
+  {
+   "text": "its",
+   "start": 33.44,
+   "end": 33.52,
+   "paragraph": 2
+  },
+  {
+   "text": "own",
+   "start": 33.6,
+   "end": 33.76,
+   "paragraph": 2
+  },
+  {
+   "text": "name:",
+   "start": 33.84,
+   "end": 34.64,
+   "paragraph": 2
+  },
+  {
+   "text": "impedance.",
+   "start": 34.72,
+   "end": 35.52,
+   "paragraph": 2
+  },
+  {
+   "text": "Its",
+   "start": 35.92,
+   "end": 36.08,
+   "paragraph": 2
+  },
+  {
+   "text": "symbol",
+   "start": 36.32,
+   "end": 36.56,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 36.64,
+   "end": 36.8,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 36.84,
+   "end": 36.88,
+   "paragraph": 2
+  },
+  {
+   "text": "letter",
+   "start": 36.96,
+   "end": 37.2,
+   "paragraph": 2
+  },
+  {
+   "text": "Z.",
+   "start": 37.36,
+   "end": 37.76,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 38.16,
+   "end": 38.24,
+   "paragraph": 3
+  },
+  {
+   "text": "word",
+   "start": 38.32,
+   "end": 38.48,
+   "paragraph": 3
+  },
+  {
+   "text": "was",
+   "start": 38.56,
+   "end": 38.72,
+   "paragraph": 3
+  },
+  {
+   "text": "coined",
+   "start": 38.8,
+   "end": 39.12,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 39.2,
+   "end": 39.28,
+   "paragraph": 3
+  },
+  {
+   "text": "eighteen",
+   "start": 39.36,
+   "end": 39.6,
+   "paragraph": 3
+  },
+  {
+   "text": "eighty-six",
+   "start": 39.76,
+   "end": 40.4,
+   "paragraph": 3
+  },
+  {
+   "text": "by",
+   "start": 40.56,
+   "end": 40.64,
+   "paragraph": 3
+  },
+  {
+   "text": "Oliver",
+   "start": 40.8,
+   "end": 41.12,
+   "paragraph": 3
+  },
+  {
+   "text": "Heaviside,",
+   "start": 41.2,
+   "end": 42.08,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 42.16,
+   "end": 42.24,
+   "paragraph": 3
+  },
+  {
+   "text": "self-taught",
+   "start": 42.36,
+   "end": 42.8,
+   "paragraph": 3
+  },
+  {
+   "text": "English",
+   "start": 42.96,
+   "end": 43.12,
+   "paragraph": 3
+  },
+  {
+   "text": "engineer",
+   "start": 43.2,
+   "end": 43.68,
+   "paragraph": 3
+  },
+  {
+   "text": "who",
+   "start": 43.76,
+   "end": 43.92,
+   "paragraph": 3
+  },
+  {
+   "text": "gave",
+   "start": 43.973,
+   "end": 44.08,
+   "paragraph": 3
+  },
+  {
+   "text": "us",
+   "start": 44.2,
+   "end": 44.32,
+   "paragraph": 3
+  },
+  {
+   "text": "much",
+   "start": 44.4,
+   "end": 44.56,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 44.64,
+   "end": 44.72,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 44.76,
+   "end": 44.8,
+   "paragraph": 3
+  },
+  {
+   "text": "language",
+   "start": 44.88,
+   "end": 45.2,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 45.24,
+   "end": 45.28,
+   "paragraph": 3
+  },
+  {
+   "text": "circuits.",
+   "start": 45.36,
+   "end": 45.92,
+   "paragraph": 3
+  },
+  {
+   "text": "Impedance",
+   "start": 46.32,
+   "end": 46.96,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 47.04,
+   "end": 47.2,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 47.24,
+   "end": 47.28,
+   "paragraph": 4
+  },
+  {
+   "text": "square",
+   "start": 47.36,
+   "end": 47.68,
+   "paragraph": 4
+  },
+  {
+   "text": "root",
+   "start": 47.76,
+   "end": 48,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 48.08,
+   "end": 48.16,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 48.24,
+   "end": 48.32,
+   "paragraph": 4
+  },
+  {
+   "text": "resistance",
+   "start": 48.44,
+   "end": 48.88,
+   "paragraph": 4
+  },
+  {
+   "text": "squared",
+   "start": 48.96,
+   "end": 49.36,
+   "paragraph": 4
+  },
+  {
+   "text": "plus",
+   "start": 49.6,
+   "end": 49.84,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 49.92,
+   "end": 50,
+   "paragraph": 4
+  },
+  {
+   "text": "reactance",
+   "start": 50.08,
+   "end": 50.56,
+   "paragraph": 4
+  },
+  {
+   "text": "squared.",
+   "start": 50.64,
+   "end": 51.04,
+   "paragraph": 4
+  },
+  {
+   "text": "And",
+   "start": 51.44,
+   "end": 51.52,
+   "paragraph": 4
+  },
+  {
+   "text": "with",
+   "start": 51.6,
+   "end": 51.76,
+   "paragraph": 4
+  },
+  {
+   "text": "it,",
+   "start": 51.84,
+   "end": 52.24,
+   "paragraph": 4
+  },
+  {
+   "text": "Ohm's",
+   "start": 52.32,
+   "end": 52.64,
+   "paragraph": 4
+  },
+  {
+   "text": "law",
+   "start": 52.76,
+   "end": 52.88,
+   "paragraph": 4
+  },
+  {
+   "text": "works",
+   "start": 52.96,
+   "end": 53.2,
+   "paragraph": 4
+  },
+  {
+   "text": "again",
+   "start": 53.28,
+   "end": 53.68,
+   "paragraph": 4
+  },
+  {
+   "text": "for",
+   "start": 53.76,
+   "end": 53.84,
+   "paragraph": 4
+  },
+  {
+   "text": "alternating",
+   "start": 53.92,
+   "end": 54.4,
+   "paragraph": 4
+  },
+  {
+   "text": "current:",
+   "start": 54.48,
+   "end": 55.28,
+   "paragraph": 4
+  },
+  {
+   "text": "voltage",
+   "start": 55.36,
+   "end": 55.92,
+   "paragraph": 4
+  },
+  {
+   "text": "equals",
+   "start": 56,
+   "end": 56.32,
+   "paragraph": 4
+  },
+  {
+   "text": "current",
+   "start": 56.48,
+   "end": 56.8,
+   "paragraph": 4
+  },
+  {
+   "text": "times",
+   "start": 56.96,
+   "end": 57.28,
+   "paragraph": 4
+  },
+  {
+   "text": "impedance.",
+   "start": 57.36,
+   "end": 58.4,
+   "paragraph": 4
+  },
+  {
+   "text": "The",
+   "start": 58.72,
+   "end": 58.8,
+   "paragraph": 5
+  },
+  {
+   "text": "triangle",
+   "start": 58.88,
+   "end": 59.28,
+   "paragraph": 5
+  },
+  {
+   "text": "tells",
+   "start": 59.36,
+   "end": 59.6,
+   "paragraph": 5
+  },
+  {
+   "text": "us",
+   "start": 59.72,
+   "end": 59.84,
+   "paragraph": 5
+  },
+  {
+   "text": "one",
+   "start": 59.92,
+   "end": 60.08,
+   "paragraph": 5
+  },
+  {
+   "text": "more",
+   "start": 60.16,
+   "end": 60.32,
+   "paragraph": 5
+  },
+  {
+   "text": "thing.",
+   "start": 60.4,
+   "end": 60.88,
+   "paragraph": 5
+  },
+  {
+   "text": "The",
+   "start": 61.12,
+   "end": 61.28,
+   "paragraph": 5
+  },
+  {
+   "text": "angle",
+   "start": 61.36,
+   "end": 61.68,
+   "paragraph": 5
+  },
+  {
+   "text": "at",
+   "start": 61.76,
+   "end": 61.84,
+   "paragraph": 5
+  },
+  {
+   "text": "its",
+   "start": 61.92,
+   "end": 62,
+   "paragraph": 5
+  },
+  {
+   "text": "corner",
+   "start": 62.08,
+   "end": 62.56,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 62.64,
+   "end": 62.72,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 62.8,
+   "end": 62.96,
+   "paragraph": 5
+  },
+  {
+   "text": "phase",
+   "start": 63.04,
+   "end": 63.28,
+   "paragraph": 5
+  },
+  {
+   "text": "angle",
+   "start": 63.36,
+   "end": 63.68,
+   "paragraph": 5
+  },
+  {
+   "text": "between",
+   "start": 63.76,
+   "end": 64,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 64.08,
+   "end": 64.16,
+   "paragraph": 5
+  },
+  {
+   "text": "supply",
+   "start": 64.36,
+   "end": 64.56,
+   "paragraph": 5
+  },
+  {
+   "text": "voltage",
+   "start": 64.64,
+   "end": 65.2,
+   "paragraph": 5
+  },
+  {
+   "text": "and",
+   "start": 65.28,
+   "end": 65.36,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 65.4,
+   "end": 65.44,
+   "paragraph": 5
+  },
+  {
+   "text": "current.",
+   "start": 65.52,
+   "end": 66.32,
+   "paragraph": 5
+  },
+  {
+   "text": "Here",
+   "start": 66.48,
+   "end": 66.64,
+   "paragraph": 5
+  },
+  {
+   "text": "it",
+   "start": 66.72,
+   "end": 66.8,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 66.88,
+   "end": 66.96,
+   "paragraph": 5
+  },
+  {
+   "text": "about",
+   "start": 67.12,
+   "end": 67.28,
+   "paragraph": 5
+  },
+  {
+   "text": "fifty-three",
+   "start": 67.32,
+   "end": 67.76,
+   "paragraph": 5
+  },
+  {
+   "text": "degrees.",
+   "start": 67.92,
+   "end": 68.8,
+   "paragraph": 5
+  },
+  {
+   "text": "The",
+   "start": 68.88,
+   "end": 68.96,
+   "paragraph": 5
+  },
+  {
+   "text": "current",
+   "start": 69.12,
+   "end": 69.28,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 69.36,
+   "end": 69.6,
+   "paragraph": 5
+  },
+  {
+   "text": "not",
+   "start": 69.72,
+   "end": 69.84,
+   "paragraph": 5
+  },
+  {
+   "text": "in",
+   "start": 69.88,
+   "end": 69.92,
+   "paragraph": 5
+  },
+  {
+   "text": "step,",
+   "start": 70,
+   "end": 70.56,
+   "paragraph": 5
+  },
+  {
+   "text": "as",
+   "start": 70.6,
+   "end": 70.64,
+   "paragraph": 5
+  },
+  {
+   "text": "in",
+   "start": 70.72,
+   "end": 70.8,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 70.88,
+   "end": 70.96,
+   "paragraph": 5
+  },
+  {
+   "text": "pure",
+   "start": 71.04,
+   "end": 71.12,
+   "paragraph": 5
+  },
+  {
+   "text": "resistor,",
+   "start": 71.2,
+   "end": 72.08,
+   "paragraph": 5
+  },
+  {
+   "text": "and",
+   "start": 72.2,
+   "end": 72.32,
+   "paragraph": 5
+  },
+  {
+   "text": "not",
+   "start": 72.4,
+   "end": 72.48,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 72.56,
+   "end": 72.64,
+   "paragraph": 5
+  },
+  {
+   "text": "full",
+   "start": 72.72,
+   "end": 72.8,
+   "paragraph": 5
+  },
+  {
+   "text": "quarter",
+   "start": 72.96,
+   "end": 73.2,
+   "paragraph": 5
+  },
+  {
+   "text": "cycle",
+   "start": 73.28,
+   "end": 73.6,
+   "paragraph": 5
+  },
+  {
+   "text": "behind,",
+   "start": 73.68,
+   "end": 74.293,
+   "paragraph": 5
+  },
+  {
+   "text": "as",
+   "start": 74.347,
+   "end": 74.4,
+   "paragraph": 5
+  },
+  {
+   "text": "in",
+   "start": 74.44,
+   "end": 74.48,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 74.56,
+   "end": 74.64,
+   "paragraph": 5
+  },
+  {
+   "text": "pure",
+   "start": 74.76,
+   "end": 74.88,
+   "paragraph": 5
+  },
+  {
+   "text": "coil.",
+   "start": 74.96,
+   "end": 75.76,
+   "paragraph": 5
+  },
+  {
+   "text": "It",
+   "start": 75.8,
+   "end": 75.84,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 75.96,
+   "end": 76.08,
+   "paragraph": 5
+  },
+  {
+   "text": "somewhere",
+   "start": 76.16,
+   "end": 76.48,
+   "paragraph": 5
+  },
+  {
+   "text": "in",
+   "start": 76.56,
+   "end": 76.64,
+   "paragraph": 5
+  },
+  {
+   "text": "between,",
+   "start": 76.72,
+   "end": 77.44,
+   "paragraph": 5
+  },
+  {
+   "text": "and",
+   "start": 77.52,
+   "end": 77.6,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 77.64,
+   "end": 77.68,
+   "paragraph": 5
+  },
+  {
+   "text": "triangle",
+   "start": 77.76,
+   "end": 78.24,
+   "paragraph": 5
+  },
+  {
+   "text": "says",
+   "start": 78.32,
+   "end": 78.64,
+   "paragraph": 5
+  },
+  {
+   "text": "exactly",
+   "start": 78.72,
+   "end": 79.28,
+   "paragraph": 5
+  },
+  {
+   "text": "where.",
+   "start": 79.36,
+   "end": 79.84,
+   "paragraph": 5
+  }
+ ]
+}

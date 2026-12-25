@@ -50,7 +50,7 @@ So we do not need to watch them turn. Imagine riding round with them. From there
 
 An arrow used like this is called a phasor. And a drawing of them is a phasor diagram.
 
-The idea was set out in eighteen ninety-three, at a congress of electrical engineers in Chicago, by Charles Proteus Steinmetz. He had arrived in America four years earlier as a penniless refugee from Germany. In the same year an American, Arthur Kennelly, published the same idea. Until then, working out an alternating current circuit meant wrestling with waves and the mathematics of change. After them, it meant drawing arrows and measuring a triangle. One engineer said that Steinmetz had turned a problem in calculus into a problem in algebra.
+The idea was set out in eighteen ninety-three, at a congress of electrical engineers in Chicago, by Charles Proteus Steinmetz. He had arrived in America four years earlier as a penniless refugee from Germany. In the same year an American, Arthur Kennelly, published the same idea. Until then, working out an alternating current circuit meant wrestling with waves and the mathematics of change. After them, it meant drawing arrows and measuring a triangle. A problem in calculus had become a problem in algebra.
 
 One convention before we go on. We draw each arrow with a length equal to the RMS value, not the peak, because RMS is what our meters read.
 
