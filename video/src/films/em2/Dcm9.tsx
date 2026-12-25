@@ -20,19 +20,19 @@ export const Dcm9 = () => {
   const stop = at(frame, 25.0, 0.9);
   const help = at(frame, 28.2, 0.7);
   const pose = [
-    cam([-1 + t * 0.3, 2, 16], [0, 0, 0]), cam([track(t, [[6, 3.5], [14, 0.5]]), 5, 15.5], [0.3, -0.5, 0]), cam([2 - (t - 14) * 0.3, 4.8, 16], [0.4, -0.5, 0]), cam([0.5, 3.0, 19.5], [0.9, -0.1, 0]),
+    cam([-1 + t * 0.3, 2.6, 18], [0, 0.9, 0]), cam([track(t, [[6, 3.5], [14, 0.5]]), 5, 15.5], [0.3, -0.5, 0]), cam([2 - (t - 14) * 0.3, 4.8, 16], [0.4, -0.5, 0]), cam([0.5, 3.0, 19.5], [0.9, -0.1, 0]),
     cam([-1, 1.6, 19.5], [0, 0.3, 0]), cam([1, 1.6, 19.5], [0, 0.6, 0]), cam([track(t, [[36, 4.3], [47, 2.9]]), 2.8, track(t, [[36, 8.4], [47, 10]])], [1.7, 0.95, 2.2]), cam([-3 + (t - 47) * 0.4, 1.8, 17.5], [0, 0.4, 0]),
   ][Math.min(mode, 7)];
   return (
     <Film voice={VOICE(9)} frames={FRAMES} world={
       <Studio pose={pose} tint={mode} opacity={op}>
         {mode === 0 ? <OneWire t={t} x={at(frame, 5.0, 0.35)} dir={1} cur={at(frame, 2.6)} run={t} /> : null}
-        {mode === 1 ? <Machine t={t} a={turn(t, [[7.6, 0], [8.8, 2.4], [99, 2.4]])} battery={1} run={t * 1.3} force={1} /> : null}
+        {mode === 1 ? <Machine t={t} a={turn(t, [[7.6, 0], [8.8, 2.4], [99, 2.4]])} battery={1} run={t * 1.3} force={1} idle={1.3 * (Math.min(t, 7.6) - 6)} /> : null}
         {mode === 2 ? <Machine t={t} a={turn(t, [[14, 0.5], [15, 2.4], [99, 2.4]])} mode="gen" lamp={1} crank={1} hand={1} cur={at(frame, 15.6)} bright={at(frame, 16.8) * (0.7 + 0.3 * Math.abs(Math.cos(t * 2.4)))} /> : null}
         {mode === 3 ? <><Machine p={M} s={0.72} t={t} a={turn(t, [[20, 4], [25, 4], [25.9, 0], [28.2, 0], [30, 2]])} drum battery={1} run={t * 1.4} /><Column x={2.6} u={1} color={INK.v} /><Column x={5.2} u={0.95 * (1 - stop)} color={INK.p} /><Column x={7.8} u={0.12 + 0.88 * stop - 0.7 * help} color={mix(INK.i, '#ff5a2c', stop * (1 - help))} /></> : null}
         {mode === 4 ? <Wiring kind={0} t={t} a={t * 3} run={t * 1.2} /> : null}
         {mode === 5 ? <Wiring kind={1} t={t} a={turn(t, [[31, 0.4], [36, 3]])} run={t * 1.6} /> : null}
-        {mode === 6 ? <Machine t={t} a={turn(t, [[35, 1.4], [42, 1.4], [44, 0.3], [99, 0.3]])} brush={1 - at(frame, 42.6, 0.8)} comm={1 - at(frame, 43.6, 0.7)} spark={at(frame, 39.2) * (1 - at(frame, 42.2))} cur={1 - at(frame, 42.4)} field={0.4} bk={1.5} /> : null}
+        {mode === 6 ? <Machine t={t} a={turn(t, [[35, 1.4], [42, 1.4], [44, 0.3], [99, 0.3]])} brush={1 - at(frame, 42.6, 0.8)} comm={1 - at(frame, 43.6, 0.7)} battery={1} run={t * 1.2} spark={at(frame, 39.2) * (1 - at(frame, 42.2))} cur={1 - at(frame, 42.4)} field={0.4} bk={1.5} /> : null}
         {mode === 7 ? <Stator w={t * 1.6} coils={1} each={0} sum={1} cage={at(frame, 48.4)} /> : null}
       </Studio>
     }>

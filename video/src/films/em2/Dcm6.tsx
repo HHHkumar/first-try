@@ -30,13 +30,13 @@ export const Dcm6 = () => {
       </Studio>
     }>
       {mode === 0 ? <><Mark pose={pose} p={[-4.6, 2.3, 0]} size={42} color={PUSH} opacity={at(frame, 2.2) * op}>generator</Mark><Mark pose={pose} p={[4.6, 2.3, 0]} size={42} color={PUSH} opacity={at(frame, 1.5) * op}>motor</Mark></> : null}
-      {mode === 2 ? <><Mark pose={pose} p={[-3.7, 2.0, 0]} size={42} color={PUSH} opacity={at(frame, 25.5) * op}>generator</Mark><Mark pose={pose} p={[4.6, 2.0, 0]} size={42} color={PUSH} opacity={at(frame, 29.6) * op}>motor</Mark></> : null}
+      {mode === 2 ? <><Mark pose={pose} p={[-3.7, 1.75, 0]} size={42} color={PUSH} opacity={at(frame, 25.5) * op}>generator</Mark><Mark pose={pose} p={[4.6, 1.75, 0]} size={42} color={PUSH} opacity={at(frame, 29.6) * op}>motor</Mark></> : null}
       <Card opacity={mode === 1 ? op * at(frame, 6.0) : 0} over={frame < T(7.6) ? ' ' : '1873'} title="The Vienna exhibition" />
       <Cap opacity={span(frame, T(0.2), T(5.4))} kicker="For forty years" title={frame < T(3.0) ? 'Motors and generators' : 'Two different machines, everyone thought'} />
       <Cap opacity={span(frame, T(9.9), T(25.2))} kicker={frame < T(13.0) ? 'Zénobe Gramme' : frame < T(16.8) ? 'His partner, Hippolyte Fontaine' : 'The story goes'} title={frame < T(13.0) ? 'Had built a fine new generator' : frame < T(16.8) ? 'Was showing it there' : frame < T(22.5) ? 'Two machines were joined by mistake' : 'And the second machine began to turn'} />
       <Cap opacity={span(frame, T(25.6), T(33.7))} kicker={frame < T(27.8) ? 'One was making electricity' : 'The other was using it'} title={frame < T(27.8) ? 'A generator' : frame < T(30.8) ? 'As a motor' : 'Power had travelled along a wire'} />
       <Cap opacity={span(frame, T(34.1), T(42.4))} kicker="1888, Frank Sprague" title={frame < T(37.6) ? 'Put such motors under the trams' : frame < T(40.4) ? 'Of Richmond, in America' : 'Many other cities soon followed'} />
-      <Cap opacity={span(frame, T(42.8), T(99))} kicker="3 February 1925" title={frame < T(48.2) ? 'India’s first electric train' : frame < T(51.3) ? 'Bombay: Victoria Terminus to Kurla' : 'It too ran on direct current'} />
+      <Cap opacity={span(frame, T(42.8), T(99))} kicker={frame < T(44.0) ? '3 February' : '3 February 1925'} title={frame < T(45.6) ? 'A date to remember' : frame < T(48.2) ? 'India’s first electric train' : frame < T(51.3) ? 'Bombay: Victoria Terminus to Kurla' : 'It too ran on direct current'} />
       <Strip frame={frame} entries={STRIP} already={[0, 1]} events={[[2, 7.8], [3, 34.2]]} />
     </Film>
   );

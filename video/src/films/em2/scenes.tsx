@@ -37,11 +37,11 @@ const pole = (() => {
   g.translate(0, 0, -1.25);
   return g;
 })();
-export const Poles = ({ field = 1, yoke = true, t = 0, swap = 0 }: { field?: number; yoke?: boolean; t?: number; swap?: number }) => (
+export const Poles = ({ field = 1, yoke = true, t = 0, swap = 0, gap = 0 }: { gap?: number; field?: number; yoke?: boolean; t?: number; swap?: number }) => (
   <>
     <mesh geometry={pole} material={gloss({ color: mix('#f0357f', '#3558e8', swap), soft: 0.08 })} />
     <mesh geometry={pole} material={gloss({ color: mix('#3558e8', '#f0357f', swap), soft: 0.08 })} rotation={[0, 0, PI]} />
-    {yoke ? <><Box p={[0, -2.05, 0]} s={[8.3, 0.75, 2.5]} color="#5b46d8" soft={0.14} />{[-1, 1].map((s) => <Box key={s} p={[s * 3.6, -1.65, 0]} s={[1.0, 0.3, 2.4]} color="#5b46d8" soft={0.14} />)}</> : null}
+    {yoke ? <><Box p={[0, -2.05 - gap, 0]} s={[8.3, 0.75, 2.5]} color="#5b46d8" soft={0.14} />{[-1, 1].map((s) => <Box key={s} p={[s * 3.6, -1.65 - gap / 2, 0]} s={[1.0, 0.3 + gap, 2.4]} color="#5b46d8" soft={0.14} />)}</> : null}
     {field > 0.02 ? [-0.75, 0, 0.75].flatMap((z) => [0.95, 0, -0.95].map((y) => {
       const w = Math.sqrt(1.85 ** 2 - y * y) - 0.05;
       return <object3D key={`${z}${y}`}><Rod a={[-w, y, z]} b={[w, y, z]} r={0.022} m={gloss({ color: FL, glow: 0.6, opacity: step(field * 0.75) })} />{[0, 1].map((k) => { const u = (k / 2 + t * 0.12 + z * 0.2 + y * 0.3 + 5) % 1; return <Tip key={k} p={[-w + 2 * w * u, y, z]} d={[swap > 0.5 ? -1 : 1, 0, 0]} r={0.075} m={gloss({ color: FL, glow: 0.7, opacity: step(field) })} />; })}</object3D>;
@@ -91,11 +91,11 @@ export const Loop = ({ s = 1, pos = 0, cur = 1 }: { s?: number; pos?: number; cu
 export const Drum = ({ a, apart = 0, comm = true, on = 1 }: { a: number; apart?: number; comm?: boolean; on?: number }) => (
   <>
     {Array.from({ length: 10 }, (_, k) => <Cyl key={k} p={[0, 0, (k - 4.5) * (0.27 + 0.3 * apart)]} r={1.28} h={0.25} rot={[PI / 2, 0, 0]} m={gloss({ color: k % 2 ? '#7f8bd0' : '#97a2e2', metal: 0.75, soft: 0.14 })} />)}
-    {apart < 0.02 ? Array.from({ length: 12 }, (_, k) => {
+    {apart < 0.12 ? Array.from({ length: 12 }, (_, k) => {
       const q = (k * TAU) / 12;
       // conductors on the right carry current one way, those on the left the other
       const c = mix(P2, P1, 0.5 + 1.6 * Math.cos(q + a));
-      return <object3D key={k}><Rod a={[1.36 * Math.cos(q), 1.36 * Math.sin(q), -1.6]} b={[1.36 * Math.cos(q), 1.36 * Math.sin(q), 1.6]} r={0.12} m={gloss({ color: c, metal: 0.5, glow: 0.1 + 0.25 * step(on) })} />{comm ? <Rod a={[1.36 * Math.cos(q), 1.36 * Math.sin(q), 1.6]} b={[0.55 * Math.cos(q), 0.55 * Math.sin(q), 2.25]} r={0.07} m={gloss({ color: INK.cu, metal: 0.8 })} /> : null}</object3D>;
+      return <object3D key={k}><Rod a={[1.36 * Math.cos(q), 1.36 * Math.sin(q), -1.6]} b={[1.36 * Math.cos(q), 1.36 * Math.sin(q), 1.6]} r={0.12} m={gloss({ color: c, metal: 0.5, glow: 0.1 + 0.25 * step(on), ...(apart > 0.001 ? { opacity: step(1 - apart / 0.12) } : {}) })} />{comm ? <Rod a={[1.36 * Math.cos(q), 1.36 * Math.sin(q), 1.6]} b={[0.55 * Math.cos(q), 0.55 * Math.sin(q), 2.25]} r={0.07} m={gloss({ color: INK.cu, metal: 0.8, ...(apart > 0.001 ? { opacity: step(1 - apart / 0.12) } : {}) })} /> : null}</object3D>;
     }) : null}
     {comm ? BARS.map((g, k) => <mesh key={k} geometry={g} position={[0, 0, 2.25 + apart * 1.4]} material={gloss({ color: INK.cu, metal: 0.85, soft: 0.08 })} />) : null}
   </>
@@ -120,18 +120,18 @@ const Fist = ({ g }: { g: number }) => {
   const m = gloss({ color: '#ffb48a', soft: 0.25, opacity: step(g) });
   return <>{[0, 1, 2, 3].map((k) => <Ball key={k} p={[0.16, 0.12, 0.2 + k * 0.2]} r={0.2} m={m} />)}<Ball p={[-0.05, -0.2, 0.5]} r={0.36} m={m} /><Rod a={[0, -0.3, 0.5]} b={[1.2, -2.2, 1.2]} r={0.24} m={m} /><Rod a={[0.75, -1.5, 0.94]} b={[1.6, -2.85, 1.45]} r={0.36} m={gloss({ color: P2, soft: 0.2, opacity: step(g) })} /></>;
 };
-export type MachineProps = { p?: V3; s?: number; yaw?: number; t: number; a: number; mode?: 'motor' | 'gen'; dir?: number; pos?: number; bk?: number; cur?: number; force?: number; field?: number; comm?: number; cut?: number; open?: number; brush?: number; battery?: number; lamp?: number; bright?: number; crank?: number; hand?: number; drum?: boolean; apart?: number; run?: number; poles?: boolean; spark?: number; bend?: number; wires?: boolean; wound?: number; leads?: number; swap?: number };
+export type MachineProps = { p?: V3; s?: number; yaw?: number; t: number; a: number; mode?: 'motor' | 'gen'; dir?: number; pos?: number; bk?: number; cur?: number; force?: number; field?: number; comm?: number; cut?: number; open?: number; brush?: number; battery?: number; lamp?: number; bright?: number; crank?: number; hand?: number; drum?: boolean; apart?: number; run?: number; poles?: boolean; spark?: number; bend?: number; wires?: boolean; wound?: number; idle?: number; leads?: number; swap?: number };
 /** Field to the right, shaft along z. A motor and a generator turn the same way here; the current is reversed. */
-export const Machine = ({ p = MP, s = 1, yaw = YAW, t, a, mode = 'motor', dir, pos, bk = 1, cur = 1, force = 0, field = 1, comm = 1, cut = 1, open = 0, brush = 1, battery = 0, lamp = 0, bright = 0, crank = 0, hand = 0, drum = false, apart = 0, run = a, poles = true, spark = 0, bend = 1, wires = false, wound = 0, leads = 0, swap = 0 }: MachineProps) => {
+export const Machine = ({ p = MP, s = 1, yaw = YAW, t, a, mode = 'motor', dir, pos, bk = 1, cur = 1, force = 0, field = 1, comm = 1, cut = 1, open = 0, brush = 1, battery = 0, lamp = 0, bright = 0, crank = 0, hand = 0, drum = false, apart = 0, run = a, poles = true, spark = 0, bend = 1, wires = false, wound = 0, idle = 0, leads = 0, swap = 0 }: MachineProps) => {
   const sg = mode === 'motor' ? 1 : -1;
   const d = dir ?? sg * (Math.cos(a) >= 0 ? 1 : -1);
-  const at = pos ?? sg * tri(a) * bk;
+  const at = pos ?? sg * tri(a) * bk + idle; // idle: current still flows while the shaft stands still
   const W = 2.6; // half-width of the outside circuit
   const load = Math.max(battery, lamp);
   return (
     <object3D position={p} scale={s} rotation={[0, yaw, 0]}>
-      {poles ? <Poles field={field} t={t} /> : null}
-      {wound > 0.02 ? [-1, 1].map((k) => <Pipe key={k} f={(u) => { const q = u * wound * 7 * TAU; return [k * (2.0 + 1.75 * u * wound), 1.85 * Math.cos(q), 1.55 * Math.sin(q)]; }} m={gloss({ color: INK.cu, metal: 0.8, soft: 0.08, glow: 0.1 })} r={0.12} n={260} sides={8} dep={wound.toFixed(3)} />) : null}
+      {poles ? <Poles field={field} t={t} gap={wires || !wound ? 0 : 0.35} /> : null}
+      {wound > 0.02 ? [-1, 1].map((k) => <Pipe key={k} f={(u) => { const q = u * wound * 7 * TAU; return [k * (1.3 + 1.65 * u * wound), 1.79 * Math.cos(q), 1.5 * Math.sin(q)]; }} m={gloss({ color: INK.cu, metal: 0.8, soft: 0.08, glow: 0.1 })} r={0.12} n={260} sides={8} dep={wound.toFixed(3)} />) : null}
       <object3D rotation={[0, 0, a]}>
         <Rod a={[0, 0, -2.3]} b={[0, 0, crank > 0.02 ? 4.5 : 3.6]} r={0.13} m={steel()} />
         {drum ? <Drum a={a} apart={apart} on={cur} /> : <object3D scale={[bend, 1, 1]}><Loop s={d} pos={at} cur={cur} /></object3D>}
@@ -159,19 +159,19 @@ export const Machine = ({ p = MP, s = 1, yaw = YAW, t, a, mode = 'motor', dir, p
           <object3D position={[0, -3.2, 2.68]} rotation={[0, 0, PI * swap]}><Cell p={[0, 0, 0]} /></object3D>
         </>
       ) : null}
-      {(load > 0.02 || wires) && brush > 0.5 ? (
-        <>
+      {(load > 0.02 || wires) && brush > 0.02 ? (
+        <object3D position={[0, -(1 - brush) * 7, 0]}>
           <Wire3D pts={[[-1.6, 0, 2.68], [-W, 0, 2.68], [-W, -3.2, 2.68], [-1.2 + 0.85 * step(lamp), -3.2, 2.68]]} beads={cur > 0.03 ? 6 : 0} flow={-sg * run * 0.5} color={INK.p} />
           <Wire3D pts={[[1.2 - 0.85 * step(lamp), -3.2, 2.68], [W, -3.2, 2.68], [W, 0, 2.68], [1.6, 0, 2.68]]} beads={cur > 0.03 ? 6 : 0} flow={-sg * run * 0.5} color={INK.p} />
           {battery > 0.02 ? <object3D position={[-(1 - battery) * 11, -3.2, 2.68]}><Cell p={[0, 0, 0]} /></object3D> : null}
           {lamp > 0.02 ? <object3D position={[(1 - lamp) * 13, -2.4, 2.68]}><Bulb p={[0, 0, 0]} on={step(bright, 24)} s={1.0} /></object3D> : null}
-        </>
+        </object3D>
       ) : null}
       {force > 0.02 ? [0, 1].map((k) => {
         const q = a + k * PI;
         const f = (k ? -1 : 1) * d;
         const o: V3 = [LR * Math.cos(q), LR * Math.sin(q), 1.62];
-        return <Arrow3D key={k} a={[o[0], o[1] + 0.12 * f, 1.62]} b={[o[0], o[1] + (0.12 + 1.6 * force) * f, 1.62]} color={PUSH} r={0.12} gain={force} />;
+        return <Arrow3D key={k} a={[o[0], o[1] + 0.12 * f, 1.62]} b={[o[0], o[1] + (0.12 + 1.15 * force) * f, 1.62]} color={PUSH} r={0.12} gain={force} />;
       }) : null}
     </object3D>
   );
@@ -220,9 +220,9 @@ export const Crowd = ({ k, rings, push, t }: { k: number; rings: number; push: n
       })}
       {rings > 0.02 ? [0.8, 1.25, 1.75].map((r) => <Neon key={r} f={(u) => [r * Math.cos(u * TAU), r * Math.sin(u * TAU), 0.1]} color="#ff9a3c" r={0.035} n={70} gain={step(rings)} closed dep={0} />) : null}
       {rings > 0.02 ? [0.8, 1.25, 1.75].map((r, i) => { const q = t * 1.4 + i; return <Tip key={`t${r}`} p={[r * Math.cos(q), r * Math.sin(q), 0.1]} d={[-Math.sin(q), Math.cos(q), 0]} r={0.15} m={gloss({ color: '#ffb04c', glow: 0.7, opacity: step(rings) })} />; }) : null}
-      <Cyl p={[0, push * 0.9, 0.2]} r={0.34} h={0.8} rot={[PI / 2, 0, 0]} m={gloss({ color: INK.cu, metal: 0.8 })} />
-      <Ball p={[0, push * 0.9, 0.62]} r={0.13} m={gloss({ color: '#fff', glow: 0.8 })} />
-      {push > 0.03 ? <Arrow3D a={[0, push * 0.9 + 0.4, 0.3]} b={[0, push * 0.9 + 0.4 + 1.9 * push, 0.3]} color={PUSH} r={0.16} /> : null}
+      <Cyl p={[0, push * 0.35, 0.2]} r={0.34} h={0.8} rot={[PI / 2, 0, 0]} m={gloss({ color: INK.cu, metal: 0.8 })} />
+      <Ball p={[0, push * 0.35, 0.62]} r={0.13} m={gloss({ color: '#fff', glow: 0.8 })} />
+      {push > 0.03 ? <Arrow3D a={[0, push * 0.35 + 0.4, 0.3]} b={[0, push * 0.35 + 0.4 + 1.9 * push, 0.3]} color={PUSH} r={0.16} /> : null}
     </object3D>
   );
 };
@@ -232,7 +232,10 @@ export const Bowl = ({ a }: { a: number }) => {
   return (
     <>
       <Cyl p={[0, -2.2, 0]} r={2.7} h={0.4} m={gloss({ color: '#7a4bc8', soft: 0.2 })} />
-      <Box p={[1.9, -2.32, 0]} s={[4.2, 0.2, 1.4]} color="#7a4bc8" soft={0.2} />
+      <Box p={[3.4, -2.32, 0]} s={[7.0, 0.2, 1.8]} color="#7a4bc8" soft={0.2} />
+      <Cell p={[5.3, -1.83, 0]} s={0.7} />
+      <Wire3D pts={[[4.45, -1.83, 0], [3.6, -1.83, 0]]} beads={1} flow={a * 0.6} color={INK.i} />
+      <Wire3D pts={[[2.1, -1.5, 0.5], [2.9, -1.5, 0.9], [2.9, -1.83, 0.9], [6.5, -1.83, 0.9], [6.5, -1.83, 0], [6.15, -1.83, 0]]} beads={5} flow={a * 0.6} color={INK.i} />
       <Cyl p={[0, -1.35, 0]} r={2.15} h={1.3} m={gloss({ color: '#dfe6ff', opacity: 0.22, soft: 0.04 })} />
       <Cyl p={[0, -1.45, 0]} r={2.08} h={0.9} m={gloss({ color: '#cfd6f5', metal: 1, soft: 0.05 })} />
       <Cyl p={[0, -0.75, 0]} r={0.42} h={1.0} m={gloss({ color: '#f0357f', soft: 0.08 })} />
@@ -431,7 +434,7 @@ export const Wiring = ({ kind, t, a, run, cur = 1 }: { kind: 0 | 1; t: number; a
           <Wire3D pts={[[-6.2, m + 1.5, 0], [-6.2, T0, 0], [X, T0, 0], [X, m + 1.9, 0]]} beads={12} flow={run} color={INK.p} />
           <Wire3D pts={[[-0.6, T0, 0], [-0.6, m + 1.9, 0]]} beads={2} flow={t * 0.5} color={INK.v} />
           <object3D position={[-0.6, m, 0]} rotation={[0, 0, PI / 2]}><Coil3D p={[0, 0, 0]} cur={cur} t={t} s={0.8} rays={6} lead={0.6} /></object3D>
-          <Wire3D pts={[[-0.6, m - 1.9, 0], [-0.6, B0 - 0.2, 0]]} />
+          <Wire3D pts={[[-0.6, m - 1.9, 0], [-0.6, B0 - 0.2, 0]]} beads={1} flow={t * 0.5} color={INK.v} />
         </>
       )}
       <Arm p={[X, m, 0]} a={a} s={1.25} />
