@@ -38,7 +38,9 @@ Each file below has: the video, a cover image, a title, a description, hashtags,
 
 ## 1. The snail in your wire
 
-**Title (YouTube):** Electrons are slower than a snail — so why does the light come on instantly? #shorts
+**Title (YouTube):** Electrons are slower than a snail 🐌 Drift velocity explained #shorts
+
+**Previous title:** Electrons are slower than a snail — so why does the light come on instantly? #shorts
 
 **Description:**
 ```
@@ -64,7 +66,9 @@ The electrons in your charger cable are slower than a snail. 🐌 So why does th
 
 ## 2. Rub a balloon, bend a stream of water
 
-**Title (YouTube):** Why a balloon can bend water without touching it #shorts
+**Title (YouTube):** Why does a balloon bend water? Electric charge explained #shorts
+
+**Previous title:** Why a balloon can bend water without touching it #shorts
 
 **Description:**
 ```
@@ -92,6 +96,8 @@ A balloon can bend water without touching it. Here's the invisible push behind i
 
 **Title (YouTube):** How a capacitor stores energy in empty space #shorts
 
+**Previous title:** How a capacitor stores energy in empty space #shorts
+
 **Description:**
 ```
 Your camera flash keeps its energy between two metal plates that never touch. This is a capacitor: charge gathers on the plates, and the energy sits in the electric field between them.
@@ -116,7 +122,9 @@ Your camera flash stores its energy between two plates that never touch. 📸⚡
 
 ## 4. A compass needle twitched in 1820
 
-**Title (YouTube):** The 1820 accident that discovered electromagnetism #shorts
+**Title (YouTube):** Oersted's compass: how current makes a magnet #shorts
+
+**Previous title:** The 1820 accident that discovered electromagnetism #shorts
 
 **Description:**
 ```
@@ -142,7 +150,9 @@ In 1820 a compass needle twitched during a lecture, and physics changed for good
 
 ## 5. Why switches spark
 
-**Title (YouTube):** Why you sometimes see a spark when you unplug something #shorts
+**Title (YouTube):** Why do switches spark? Inductance in 70 seconds #shorts
+
+**Previous title:** Why you sometimes see a spark when you unplug something #shorts
 
 **Description:**
 ```
@@ -168,7 +178,9 @@ Ever seen a spark when you pull a plug out? ⚡ That's a coil refusing to let go
 
 ## 6. Light is electricity and magnetism
 
-**Title (YouTube):** Light is made of electricity and magnetism. Here's the proof #shorts
+**Title (YouTube):** What is light really made of? Maxwell's answer #shorts
+
+**Previous title:** Light is made of electricity and magnetism. Here's the proof #shorts
 
 **Description:**
 ```
@@ -194,7 +206,9 @@ Light is made of electricity and magnetism. 🌈⚡ Here's how Maxwell worked it
 
 ## 7. How a power station makes electricity
 
-**Title (YouTube):** How every power station makes electricity (it's just a spinning magnet) #shorts
+**Title (YouTube):** How a power station makes electricity: Faraday's law #shorts
+
+**Previous title:** How every power station makes electricity (it's just a spinning magnet) #shorts
 
 **Description:**
 ```
@@ -220,7 +234,9 @@ Almost every bit of electricity you've ever used came from a spinning magnet. �
 
 ## 8. Your socket changes direction 100 times a second
 
-**Title (YouTube):** Your wall socket switches direction 100 times a second #shorts
+**Title (YouTube):** Your 230 V socket really hits 325 V! RMS explained #shorts
+
+**Previous title:** Your wall socket switches direction 100 times a second #shorts
 
 **Description:**
 ```
@@ -246,7 +262,9 @@ Your wall socket changes direction 100 times every second. 🔌 And "230 V" actu
 
 ## 9. The current that runs late
 
-**Title (YouTube):** Why current lags voltage in a coil (and the CIVIL trick) #shorts
+**Title (YouTube):** Current lags or leads? The CIVIL trick for exams #shorts
+
+**Previous title:** Why current lags voltage in a coil (and the CIVIL trick) #shorts
 
 **Description:**
 ```

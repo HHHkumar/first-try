@@ -49,10 +49,16 @@ Historical dates and figures are from standard physics and engineering reference
 
 **Files:** `release/thumbnail.png` · `release/inside-the-wire.srt` · length 10:18
 
-**Title:** Inside the Wire: What Is Electrical Resistance? A Visual Explanation
+**Title:** What Is Electrical Resistance? Explained in 3D | KPTCL, KPCL AE/JE
+
+**Title to test against it:** Why Do Wires Resist? Resistance and Resistivity in 3D
+
+**Previous title** (to go back to if needed): Inside the Wire: What Is Electrical Resistance? A Visual Explanation
 
 **Description:**
 ```
+Electrical resistance is why heaters get hot and fuses melt. This 3D animation shows what it really is.
+
 Flip a switch and the lamp lights at once. Yet the electrons in the wire crawl along more slowly than a snail. How can both be true?
 
 In this video we go inside a copper wire to see what an electric current really is, what resistance is, and why a wire's length, thickness, material and temperature all change it.
@@ -64,6 +70,11 @@ You will learn:
 • What resistivity is, and why copper beats iron
 • Why resistance rises as a metal heats up
 • Where the lost energy goes: heat, heaters and fuses
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/subjects/electric-circuits/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#wire
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 The paradox
@@ -79,7 +90,7 @@ CHAPTERS
 ```
 
 **Tags:**
-`electrical resistance, what is resistance, resistance explained, resistivity, ohms law, electric current, drift velocity, electrons in a wire, how electricity works, electricity for beginners, basic electrical engineering, resistance and temperature, conductors, physics animation, electrical engineering basics, joule heating`
+`electrical resistance, what is resistance, resistance explained, resistivity, ohms law, electric current, drift velocity, electrons in a wire, how electricity works, electricity for beginners, basic electrical engineering, resistance and temperature, conductors, physics animation, electrical engineering basics, joule heating, KPTCL AE, KPCL AE, electric circuits mcq`
 
 ---
 
@@ -87,10 +98,16 @@ CHAPTERS
 
 **Files:** `release/charge/thumbnail.png` · `release/charge/the-invisible-push.srt` · length 13:57
 
-**Title:** The Invisible Push: Electric Charge and Electric Fields Explained Visually
+**Title:** Electric Charge and Electric Field in 3D | KPTCL, KPCL AE/JE
+
+**Title to test against it:** What Is an Electric Field? Coulomb's Law in 3D
+
+**Previous title** (to go back to if needed): The Invisible Push: Electric Charge and Electric Fields Explained Visually
 
 **Description:**
 ```
+Electric charge, Coulomb's law and the electric field, built up from nothing in 3D animation.
+
 Rub a piece of amber and it pulls at a feather without touching it. For two thousand years nobody could say why. The answer is the start of all of electricity.
 
 This video builds the idea of electric charge and the electric field from nothing, following the people who found each piece: from the ancient Greeks and their amber to Coulomb, Faraday and the discovery of the electron.
@@ -102,6 +119,11 @@ You will learn:
 • How to read field lines
 • Uniform fields, conductors and the Faraday cage
 • How field and voltage are connected
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/electrostatics/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#charge
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 A force across empty space
@@ -118,7 +140,7 @@ CHAPTERS
 ```
 
 **Tags:**
-`electric charge, electric field, electric field explained, coulombs law, field lines, what is charge, static electricity, faraday cage, voltage explained, electric potential, electrostatics, history of electricity, electricity for beginners, physics animation, electrical engineering basics, coulomb, faraday`
+`electric charge, electric field, electric field explained, coulombs law, field lines, what is charge, static electricity, faraday cage, voltage explained, electric potential, electrostatics, history of electricity, electricity for beginners, physics animation, electrical engineering basics, coulomb, faraday, KPTCL AE, KPCL AE, electrostatics mcq`
 
 ---
 
@@ -126,10 +148,16 @@ CHAPTERS
 
 **Files:** `release/capacitance/thumbnail.png` · `release/capacitance/the-space-between.srt` · length 9:07
 
-**Title:** The Space Between: How Capacitors Really Work | Capacitance Explained
+**Title:** How Does a Capacitor Work? Capacitance in 3D | KPTCL, KPCL AE/JE
+
+**Title to test against it:** Capacitor Explained: Where Is the Energy Stored?
+
+**Previous title** (to go back to if needed): The Space Between: How Capacitors Really Work | Capacitance Explained
 
 **Description:**
 ```
+How a capacitor works, what sets its capacitance, and where its energy is stored, in 3D animation.
+
 A capacitor is two pieces of metal that never touch. So how does it store anything, and where does the energy actually sit?
 
 Starting from the Leyden jar, the eighteenth-century "lightning in a jar", this video shows what a capacitor does, what capacitance means, and why the gap between the plates matters more than the plates themselves.
@@ -141,6 +169,11 @@ You will learn:
 • What a dielectric does inside the gap
 • Where the energy is stored: in the electric field
 • How capacitors behave in circuits, and where you meet them every day
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/capacitance-and-dielectrics/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#capacitor
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 Lightning in a jar
@@ -157,7 +190,7 @@ CHAPTERS
 ```
 
 **Tags:**
-`capacitor, capacitance, how capacitors work, capacitor explained, what is a capacitor, dielectric, farad, leyden jar, parallel plate capacitor, energy stored in capacitor, electric field, capacitors in circuits, electricity for beginners, physics animation, electrical engineering basics, electronics basics`
+`capacitor, capacitance, how capacitors work, capacitor explained, what is a capacitor, dielectric, farad, leyden jar, parallel plate capacitor, energy stored in capacitor, electric field, capacitors in circuits, electricity for beginners, physics animation, electrical engineering basics, electronics basics, KPTCL AE, KPCL AE, capacitance mcq`
 
 ---
 
@@ -165,10 +198,16 @@ CHAPTERS
 
 **Files:** `release/magnetism/thumbnail.png` · `release/magnetism/the-second-field.srt` · length 10:23
 
-**Title:** The Second Field: Magnetism and Magnetic Fields Explained Visually
+**Title:** Magnetic Field and Electromagnets in 3D | KPTCL, KPCL AE/JE
+
+**Title to test against it:** How Does Current Make a Magnet? Magnetic Fields in 3D
+
+**Previous title** (to go back to if needed): The Second Field: Magnetism and Magnetic Fields Explained Visually
 
 **Description:**
 ```
+Magnetic fields, electromagnets and the force on a moving charge, explained in 3D animation.
+
 In 1820 a compass needle twitched beside a wire carrying current. In that moment, electricity and magnetism stopped being two subjects and became one.
 
 This video explains magnetism from the beginning: from the lodestone that points north, to the magnetic field around a current, to the force that drives every motor.
@@ -180,6 +219,11 @@ You will learn:
 • How coils and electromagnets concentrate the field
 • Why iron is special
 • The force on a moving charge, and the unit that measures a field: the tesla
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/magnetostatics/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#magnet
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 The needle that moved
@@ -197,7 +241,7 @@ CHAPTERS
 ```
 
 **Tags:**
-`magnetism, magnetic field, magnetic field explained, how magnets work, electromagnet, oersted experiment, magnetic poles, right hand rule, solenoid, why iron is magnetic, tesla unit, lorentz force, electromagnetism, electricity for beginners, physics animation, electrical engineering basics`
+`magnetism, magnetic field, magnetic field explained, how magnets work, electromagnet, oersted experiment, magnetic poles, right hand rule, solenoid, why iron is magnetic, tesla unit, lorentz force, electromagnetism, electricity for beginners, physics animation, electrical engineering basics, KPTCL AE, KPCL AE, magnetostatics mcq`
 
 ---
 
@@ -205,10 +249,16 @@ CHAPTERS
 
 **Files:** `release/inductance/thumbnail.png` · `release/inductance/the-current-that-wont-stop.srt` · length 8:33
 
-**Title:** The Current That Won't Stop: Inductance and Inductors Explained
+**Title:** What Is Inductance? Inductors Explained in 3D | KPTCL, KPCL AE/JE
+
+**Title to test against it:** Why Do Switches Spark? Inductance Explained in 3D
+
+**Previous title** (to go back to if needed): The Current That Won't Stop: Inductance and Inductors Explained
 
 **Description:**
 ```
+What inductance is, what the henry measures, and why a coil fights any change in its current.
+
 Open a switch on a coil and a spark jumps across the gap. The current is trying to keep going. Why?
 
 This video shows what inductance is: why a coil resists any change in its current, where it keeps its energy, and why that makes the inductor one of the three basic components of every circuit.
@@ -220,6 +270,11 @@ You will learn:
 • How turns, size and an iron core set the inductance
 • Where the energy is stored: in the magnetic field
 • How inductors behave in circuits, and where they are used
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/inductance/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#inductor
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 The spark at the switch
@@ -236,7 +291,7 @@ CHAPTERS
 ```
 
 **Tags:**
-`inductance, inductor, inductor explained, what is inductance, how inductors work, self induction, henry unit, back emf, coil, energy stored in inductor, magnetic field, joseph henry, inductors in circuits, electricity for beginners, physics animation, electrical engineering basics, electronics basics`
+`inductance, inductor, inductor explained, what is inductance, how inductors work, self induction, henry unit, back emf, coil, energy stored in inductor, magnetic field, joseph henry, inductors in circuits, electricity for beginners, physics animation, electrical engineering basics, electronics basics, KPTCL AE, KPCL AE, inductance mcq`
 
 ---
 
@@ -245,10 +300,16 @@ CHAPTERS
 **Files:** `release/fields-v1/thumbnail.png` · `release/fields-v1/two-fields-one-light.srt` · length 13:52
 (Use these for the version you chose to keep. The 3D alternative uses `release/fields/` and has the same chapter titles, but its times may differ slightly.)
 
-**Title:** Two Fields, One Light: Electromagnetic Waves Explained Visually
+**Title:** Electromagnetic Waves and Maxwell Explained | KPTCL, KPCL AE/JE
+
+**Title to test against it:** What Is Light? Electromagnetic Waves Explained
+
+**Previous title** (to go back to if needed): Two Fields, One Light: Electromagnetic Waves Explained Visually
 
 **Description:**
 ```
+How changing electric and magnetic fields make electromagnetic waves, and why light is one of them.
+
 A changing magnetic field makes an electric field. A changing electric field makes a magnetic field. Put those two facts together and something escapes into empty space at the speed of light.
 
 This video tells the story of how the electric and magnetic fields were found to be one thing, from Faraday's experiments to Maxwell's missing piece to Hertz's first radio wave, and why light itself is an electromagnetic wave.
@@ -260,6 +321,11 @@ You will learn:
 • Why the speed of that wave turned out to be the speed of light
 • How Hertz proved the waves exist
 • Radio, microwaves, light and X-rays as one spectrum
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/maxwell-s-equations/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#light
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 Two fields
@@ -276,7 +342,7 @@ CHAPTERS
 ```
 
 **Tags:**
-`electromagnetic waves, electromagnetic waves explained, maxwell equations, what is light, displacement current, heinrich hertz, radio waves, electromagnetic spectrum, speed of light, electric and magnetic fields, electromagnetism, james clerk maxwell, faraday, physics animation, electricity for beginners, electrical engineering basics`
+`electromagnetic waves, electromagnetic waves explained, maxwell equations, what is light, displacement current, heinrich hertz, radio waves, electromagnetic spectrum, speed of light, electric and magnetic fields, electromagnetism, james clerk maxwell, faraday, physics animation, electricity for beginners, electrical engineering basics, KPTCL AE, KPCL AE, maxwell equations mcq`
 
 ---
 
@@ -284,10 +350,16 @@ CHAPTERS
 
 **Files:** `release/induction/thumbnail.png` · `release/induction/the-field-that-moves-the-world.srt` · length 13:46
 
-**Title:** The Field That Moves the World: Electromagnetic Induction and Faraday's Law
+**Title:** Faraday's Law and Lenz's Law in 3D | KPTCL, KPCL AE/JE
+
+**Title to test against it:** How Generators and Transformers Work: Faraday's Law in 3D
+
+**Previous title** (to go back to if needed): The Field That Moves the World: Electromagnetic Induction and Faraday's Law
 
 **Description:**
 ```
+Faraday's law, Lenz's law, the generator and the transformer, explained step by step in 3D.
+
 In the autumn of 1831, Michael Faraday moved a magnet near a coil and a current appeared. Every power station, transformer and electric motor on Earth comes from that one observation.
 
 This video explains electromagnetic induction step by step, in 3D: what flux is, what Faraday's law and Lenz's law say, and how they become the generator, the transformer and the motor.
@@ -300,6 +372,11 @@ You will learn:
 • How a generator makes alternating voltage
 • How a transformer changes voltage
 • Eddy currents, motors, and how the whole series fits together
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/electromagnetic-induction/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#generator
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 The autumn of 1831
@@ -317,7 +394,7 @@ CHAPTERS
 ```
 
 **Tags:**
-`electromagnetic induction, faradays law, lenzs law, magnetic flux, induced emf, how generators work, how transformers work, eddy currents, how electric motors work, michael faraday, induction explained, motional emf, electromagnetism, physics animation, electricity for beginners, electrical engineering basics`
+`electromagnetic induction, faradays law, lenzs law, magnetic flux, induced emf, how generators work, how transformers work, eddy currents, how electric motors work, michael faraday, induction explained, motional emf, electromagnetism, physics animation, electricity for beginners, electrical engineering basics, KPTCL AE, KPCL AE, faraday law mcq`
 
 ---
 
@@ -325,10 +402,16 @@ CHAPTERS
 
 **Files:** `release/ac1/thumbnail.png` · `release/ac1/back-and-forth.srt` · length 11:33
 
-**Title:** Back and Forth: What Is Alternating Current? AC, RMS and 50 vs 60 Hz
+**Title:** RMS Value Explained: Why 230 V Peaks at 325 V | KPTCL, KPCL AE/JE
+
+**Title to test against it:** What Is Alternating Current? RMS, Peak and 50 Hz
+
+**Previous title** (to go back to if needed): Back and Forth: What Is Alternating Current? AC, RMS and 50 vs 60 Hz
 
 **Description:**
 ```
+Alternating current, RMS value, peak value, frequency and phase, explained in 3D animation.
+
 The current in your wall socket changes direction a hundred times every second. So how does anything get done, and what does "230 volts" even mean when the voltage never stands still?
 
 This is the first video in a series that takes alternating current apart, one idea at a time. We start with its shape.
@@ -342,6 +425,11 @@ You will learn:
 • RMS, worked out step by step: the number that matters
 • Why the world split between 50 Hz and 60 Hz, and why Japan uses both
 • Phase: two waves in step, and out of step
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/ac-fundamentals/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#ac
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 The current that changes its mind
@@ -358,7 +446,7 @@ CHAPTERS
 ```
 
 **Tags:**
-`alternating current, what is alternating current, ac explained, ac vs dc, rms voltage, rms explained, root mean square, peak voltage, sine wave, frequency, period, hertz, 50 hz vs 60 hz, why 230 volts, mains electricity, phase, ac circuits, electrical engineering basics, electricity for beginners, physics animation`
+`alternating current, what is alternating current, ac explained, ac vs dc, rms voltage, rms explained, root mean square, peak voltage, sine wave, frequency, period, hertz, 50 hz vs 60 hz, why 230 volts, mains electricity, phase, ac circuits, electrical engineering basics, electricity for beginners, physics animation, KPTCL AE, KPCL AE, ac fundamentals mcq`
 
 ---
 
@@ -366,10 +454,16 @@ CHAPTERS
 
 **Files:** `release/ac2/thumbnail.png` · `release/ac2/out-of-step.srt` · length 11:12
 
-**Title:** Out of Step: Why Current Lags and Leads in AC | Reactance Explained
+**Title:** Why Current Lags in an Inductor, Leads in a Capacitor | KPTCL, KPCL AE/JE
+
+**Title to test against it:** Inductive and Capacitive Reactance Explained in 3D
+
+**Previous title** (to go back to if needed): Out of Step: Why Current Lags and Leads in AC | Reactance Explained
 
 **Description:**
 ```
+Why current lags in an inductor and leads in a capacitor, and what reactance is, in 3D animation.
+
 Connect a resistor, a coil and a capacitor to the same alternating supply. In the resistor, the current keeps time with the voltage. In the coil it runs late. In the capacitor it runs early. Why?
 
 This video shows where the phase shift comes from, what reactance is, and why a coil can limit a current without getting warm.
@@ -382,6 +476,11 @@ You will learn:
 • Capacitive reactance: X_C = 1/(2πfC), with a worked example
 • Why reactance borrows energy and gives it back: reactive power
 • Loudspeaker crossovers, the lamp choke, and the CIVIL memory aid
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/ac-fundamentals/
+🧪 Try the experiment yourself: https://electricalmcqs.in/lab/#rlc
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
 0:00 Three components, one supply
@@ -398,13 +497,15 @@ CHAPTERS
 ```
 
 **Tags:**
-`reactance, inductive reactance, capacitive reactance, current lags voltage, current leads voltage, phase shift, ac circuits, inductor in ac circuit, capacitor in ac circuit, resistor in ac circuit, reactive power, civil mnemonic, xl 2 pi f l, phase angle, alternating current, electrical engineering basics, electricity for beginners, physics animation`
+`reactance, inductive reactance, capacitive reactance, current lags voltage, current leads voltage, phase shift, ac circuits, inductor in ac circuit, capacitor in ac circuit, resistor in ac circuit, reactive power, civil mnemonic, xl 2 pi f l, phase angle, alternating current, electrical engineering basics, electricity for beginners, physics animation, KPTCL AE, KPCL AE`
 
 ---
 
 ## Notes on search optimisation
 
-- **Titles** put the memorable name first and the searched phrase second ("…Explained", "What Is…"). All are under 80 characters so they are not cut off in search results.
+- **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
+- **Do not retitle everything on one day.** Leave any video that is still gaining views alone. Change the two or three weakest first, note the date and their click-through rate, and compare after 14 days. If a title does worse, put the previous one back.
+- **Test, do not guess:** where YouTube Studio offers a title or thumbnail test for a video, run the main title against the "title to test against it".
 - **First two lines of each description** are what viewers see before "Show more"; they state the question the video answers and contain the main keyword naturally.
 - **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
 - **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
