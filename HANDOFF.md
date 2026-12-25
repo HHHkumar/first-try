@@ -20,7 +20,7 @@ Last updated: 25 December 2026.
 
 **Waiting on the owner:**
 
-1. **Script approval:** Electrical Machines 2, DC generator and motor (`script/machines-2-dc.md`). Not voiced.
+1. **Script approval:** Electrical Machines 3, induction motor (`script/machines-3-induction.md`). Not voiced.
 2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. The owner said yes on 25 December, but Netlify rejects the saved token (401), so it needs a new one (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
@@ -32,7 +32,11 @@ Last updated: 25 December 2026.
 
 **Beads and flow:** `Wire3D`'s `flow` is a position, not a speed. When the speed changes, pass the accumulated distance, never `t * speed(t)`, or the beads jump. Beads on a battery leave its + terminal (conventional current).
 
-**Next:** Electrical Machines 2 once its script is approved; Lab experiments for AC videos 4–6.
+**Film 2, DC generator and motor** (`em2`, compositions `Dcm1`–`Dcm9`, scenes in `src/films/em2/`): script approved, narration recorded (**never regenerate it**), built, audited, and the audit fixes done. Rebuild with `scripts/render-film.sh Dcm em2 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em2`. Upload text is entry 15. In `scenes.tsx`, `turn(t, points)` gives the angle for a speed that changes with time; use it instead of time × speed.
+
+**Delivered on 25 December 2026:** Shorts 10–13 and The Transformer (10:13).
+
+**Next:** Electrical Machines 3 once its script is approved; Lab experiments for AC videos 4–6.
 
 **Separate project:** the Tipu Sultan film for "Hemanth Explains" has its own handoff, `HANDOFF-tipu-sultan.md`.
 
@@ -236,7 +240,7 @@ Conventions in a Short:
 
 ## 11. Next actions
 
-1. Get approval for `script/machines-2-dc.md`, then voice, build, audit, render and deliver it.
+1. Get approval for `script/machines-3-induction.md`, then voice, build, audit, render and deliver it.
 2. Deploy Lab experiment 10 once the owner agrees (draft deploy first, section 9).
 3. Lab experiments for AC videos 4–6, if the owner wants them.
 4. If the owner asks, make stacked 9:16 versions of the long films for Instagram or Facebook.
