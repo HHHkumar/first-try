@@ -552,7 +552,7 @@ CHAPTERS
 
 ## 11. Resonance (series and parallel resonance)
 
-**Files:** `release/ac4/thumbnail.png` · `release/ac4/resonance.srt` · length 8:58
+**Files:** `release/ac4/thumbnail.png` · `release/ac4/resonance.srt` · length 9:03
 
 **Title:** Resonance Explained in 3D: Series & Parallel | KPTCL, KPCL AE/JE
 

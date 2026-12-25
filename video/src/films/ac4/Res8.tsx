@@ -25,7 +25,7 @@ export const Res8 = () => {
       <Studio pose={pose} tint={3} opacity={op}>
         {mode === 0 ? <Series w={t * 2.2} t={t} /> : null}
         {mode === 1 ? <Parallel w={t * 2.2} t={t} /> : null}
-        {mode === 2 ? <PeakAndDip a={t < 25.3 || t > 28.5 ? 1 : 0.15} b={t < 25.3 ? 0.15 : 1} t={t} /> : null}
+        {mode === 2 ? <PeakAndDip a={1 - 0.85 * span(frame, T(25.2), T(28.7))} b={0.15 + 0.85 * at(frame, 25.2)} t={t} /> : null}
         {mode === 3 ? <Network t={t} bank={ramp(frame, T(39.9), T(41.2))} /> : null}
         {mode === 4 ? <Ripple t={t} r={r} /> : null}
         {mode === 5 ? (

@@ -234,7 +234,7 @@ export const Tuner = ({ x, t }: { x: number; t: number }) => {
           </object3D>
         );
       })}
-      <object3D position={[7.6, 2.6, 1.5]} rotation={[-0.15, -0.35, 0]}>
+      <object3D position={[7.7, 3.5, 1.0]} rotation={[-0.15, -0.35, 0]} scale={0.7}>
         <mesh geometry={DISC} material={gloss({ color: '#2a1a70', soft: 0.06 })} rotation={[PI / 2, 0, 0]} scale={[1.7, 3, 1.7]} />
         <mesh geometry={RING} material={gold()} scale={1.7} />
         <object3D rotation={[0, 0, -x * 0.32]}>
@@ -247,14 +247,14 @@ export const Tuner = ({ x, t }: { x: number; t: number }) => {
 };
 
 /** Lodge's experiment: a jar and loop on each side; a spark in one answered in the other. */
-export const Jars = ({ t, spark, answer }: { t: number; spark: number; answer: number }) => (
+export const Jars = ({ t, spark, answer, detune = 0 }: { detune?: number; t: number; spark: number; answer: number }) => (
   <>
     {[-1, 1].map((side) => {
       const x = side * 5.2;
       const g = side < 0 ? spark : answer;
       const gx = x - side * 3.1; // spark gap, at the inner end of the loop
       return (
-        <object3D key={side}>
+        <object3D key={side} position={side > 0 ? [5.2 * 0.34 * detune, GROUND * 0.34 * detune, 0] : [0, 0, 0]} scale={side > 0 ? 1 - 0.34 * detune : 1}>
           <mesh geometry={CAN} material={glass('#9fd8ff', 0.2)} position={[x, -1.3, 0]} scale={[1.1, 3.2, 1.1]} />
           <mesh geometry={CAN} material={gloss({ color: '#d5b46a', metal: 1, soft: 0.12, opacity: 0.92 })} position={[x, -2, 0]} scale={[1.02, 1.9, 1.02]} />
           <mesh geometry={DISC} material={gloss({ color: '#7a4a2a' })} position={[x, 0.35, 0]} scale={[1.12, 2, 1.12]} />

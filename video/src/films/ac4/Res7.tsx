@@ -22,6 +22,7 @@ export const Res7 = () => {
   const pulse = (((t - 38.3) % 1.6) + 1.6) % 1.6;
   const spark = t > 38.2 ? Math.exp(-pulse * 3) : 0;
   const tuned = t < 43.0 ? 1 : 0;
+  const detune = at(frame, 42.6, 0.5); // the second jar shrinks, so the two no longer match
   const answer = t > 38.4 ? Math.exp(-Math.max(0, pulse - 0.12) * 3) * tuned * (pulse > 0.1 ? 1 : 0) : 0;
   const card = span(frame, T(45.4), T(56.7));
   return (
@@ -30,12 +31,12 @@ export const Res7 = () => {
         {mode === 0 ? <Hills t={t} /> : null}
         {mode === 1 ? <Aerial t={t} pick={pick > 0.01 ? 3 : -1} pickGain={pick} /> : null}
         {mode === 2 ? <Tuner x={x} t={t} /> : null}
-        {mode === 3 || mode === 4 ? <Jars t={t} spark={mode === 4 ? 0 : spark} answer={mode === 4 ? 0 : answer} /> : null}
+        {mode === 3 || mode === 4 ? <Jars t={t} spark={mode === 4 ? 0 : spark} answer={mode === 4 ? 0 : answer} detune={mode === 4 ? 0 : detune} /> : null}
         {mode === 5 ? <Charger t={t} /> : null}
       </Studio>
     }>
       <Mark pose={pose} p={[-4.6, 3.6, 0]} dy={-10} size={40} opacity={mode === 3 ? op * at(frame, 38.4) : 0}>{tuned ? 'tuned alike' : 'not tuned alike'}</Mark>
-      <Card opacity={card} size={100} over={frame < T(49.3) ? '1897' : '1900'} title={frame < T(49.3) ? 'Lodge applies for a patent on tuning' : 'Marconi is granted his own'} under={frame < T(55.3) ? '\u00a0' : <span style={{ fontSize: 90, color: INK.p, letterSpacing: 6 }}>No. 7777</span>} />
+      <Card opacity={card} size={100} over={frame < T(49.3) ? '1897' : '1900'} title={frame < T(49.3) ? 'Lodge applies for a patent on tuning' : 'Marconi is granted his own'} under={frame < T(54.0) ? '\u00a0' : <span style={{ fontSize: 90, color: INK.p, letterSpacing: 6 }}>No. 7777</span>} />
       <Cap opacity={span(frame, T(0.1), T(3.2))} kicker="That sharp peak" title="is what makes radio possible" />
       <Cap opacity={span(frame, T(3.5), T(12.1))} kicker="An aerial picks up every station at once" title="Hundreds of signals, each at its own frequency" />
       <Cap opacity={span(frame, T(12.3), T(20.7))} kicker="Connect a coil and a capacitor" title={frame < T(18.4) ? 'The circuit answers strongly to only one' : 'The one that matches its rhythm'} />
