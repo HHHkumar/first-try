@@ -26,6 +26,7 @@ const FILMS = {
   ac5: { dir: ['ac5'], voice: ['ac5'], chapters: 9, lead: () => 20, name: 'power-in-ac' },
   ac6: { dir: ['ac6'], voice: ['ac6'], chapters: 9, lead: () => 20, name: 'three-phase' },
   em1: { dir: ['em1'], voice: ['em1'], chapters: 9, lead: () => 20, name: 'the-transformer' },
+  em2: { dir: ['em2'], voice: ['em2'], chapters: 9, lead: () => 20, name: 'dc-generator-and-motor' },
 };
 const film = FILMS[process.argv[2] ?? 'resistance'];
 if (!film) throw new Error(`Unknown film "${process.argv[2]}"`);

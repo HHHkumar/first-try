@@ -737,6 +737,48 @@ CHAPTERTIMES
 
 ---
 
+## 15. DC Generator and Motor (Electrical Machines 2)
+
+**Files:** `release/em2/thumbnail.png` · `release/em2/dc-generator-and-motor.srt` · length LENGTH2
+
+**Title:** DC Motor and Generator in 3D: Commutator, Back EMF, Starter | KPTCL, KPCL AE/JE
+
+**Title to test against it:** Motor or Generator? It's the Same Machine
+
+**Description:**
+```
+DC motor and DC generator explained in 3D: one machine, two jobs. Turn the handle and it lights a lamp. Give it a battery and it turns by itself.
+
+This video builds the machine from a single wire between two magnets, then shows the one idea that explains almost everything about a motor: back EMF.
+
+You will learn:
+• Why a wire with current is pushed by a magnet: F = B × I × L
+• Fleming's left-hand rule
+• Why a simple loop gets stuck, and how the commutator frees it
+• What the armature is, and why its iron is built from thin sheets
+• How the same machine becomes a generator
+• Back EMF, with a worked example: 220 V, 1 ohm, 10 A
+• Why a large DC motor needs a starter
+• Shunt motor and series motor: speed and starting torque
+• Why a series motor must never run without a load
+• Faraday, Pixii, Gramme in Vienna, Sprague's trams, and Bombay's first electric train
+
+📝 Practise MCQs: https://electricalmcqs.in/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+CHAPTERTIMES2
+
+#dcmotor #electricalmachines #electricalengineering
+```
+
+**Tags:**
+`dc motor, dc generator, dc motor working principle, dc generator working principle, commutator, back emf, dc motor starter, shunt motor, series motor, series motor without load, fleming left hand rule, armature, brushes in dc motor, dc machines, torque of dc motor, electrical machines, KPTCL AE, KPCL AE, dc machine mcq`
+
+---
+
 ## Notes on search optimisation
 
 - **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
@@ -746,5 +788,5 @@ CHAPTERTIMES
 - **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
 - **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
 - **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
-- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14 into a new playlist, "Electrical Machines", so "Up next" follows the series.
+- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–15 into a new playlist, "Electrical Machines", so "Up next" follows the series.
 - Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
