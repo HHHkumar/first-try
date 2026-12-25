@@ -1,6 +1,6 @@
 # Three Phase: Why Power Lines Come in Threes
 
-Narration script, draft 1. English, about 9 minutes (1410 spoken words). Series 2 (Alternating Current), video 6 of 6. **Not yet approved.**
+Narration script, draft 1. English, about 9.2 minutes at the pace of video 3 (1410 spoken words). Series 2 (Alternating Current), video 6 of 6. **Not yet approved.**
 
 Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken. **Hero scene** marks a showpiece shot. The three phases are red, yellow and blue throughout.
 

@@ -1,6 +1,6 @@
 # Resonance: When the Coil and the Capacitor Cancel
 
-Narration script, draft 1. English, about 9 minutes (1374 spoken words). Series 2 (Alternating Current), video 4 of 6. **Not yet approved.**
+Narration script, draft 1. English, about 9.0 minutes at the pace of video 3 (1374 spoken words). Series 2 (Alternating Current), video 4 of 6. **Not yet approved.**
 
 Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken. **Hero scene** marks a showpiece shot. Voltage across the coil in copper, across the capacitor in violet, across the resistor in pink, the supply in gold, current in cyan.
 

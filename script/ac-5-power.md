@@ -1,6 +1,6 @@
 # Power in AC: The Current That Does No Work
 
-Narration script, draft 1. English, about 9 minutes (1427 spoken words). Series 2 (Alternating Current), video 5 of 6. **Not yet approved.**
+Narration script, draft 1. English, about 9.3 minutes at the pace of video 3 (1427 spoken words). Series 2 (Alternating Current), video 5 of 6. **Not yet approved.**
 
 Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken. **Hero scene** marks a showpiece shot. Voltage in pink, current in cyan, real power in gold, reactive power in violet.
 
@@ -72,7 +72,7 @@ Across the top is the apparent power: simply volts times amperes, measured in vo
 
 Think of a tall glass of lassi. The drink is the real power, the part you wanted. The froth on top is the reactive power. And the glass has to be big enough for both.
 
-That is why a transformer or a generator is rated in kilovolt-amperes, and not in kilowatts. Its maker knows how big the glass is. He cannot know how much of it you will fill with froth.
+That is why a transformer or a generator is rated in kilovolt-amperes, and not in kilowatts. Its maker knows how big the glass is. But the maker cannot know how much of it you will fill with froth.
 
 ---
 
