@@ -47,7 +47,7 @@ export const Pow4 = () => {
           <Mark pose={pose} p={[1.4, -1.3, 0]} dx={26} align="left" size={42} color={INK.p} opacity={at(frame, 41.6) * op}>the drink: real power</Mark>
           <Mark pose={pose} p={[1.4, 0.95, 0]} dx={26} align="left" size={42} color="#c3a2ff" opacity={at(frame, 45) * op}>the froth: reactive power</Mark>
           <Mark pose={pose} p={[-1.4, 1.75, 0]} dx={-30} align="right" size={42} color="#e9e4ff" opacity={at(frame, 47.6) * op}>the glass: apparent power</Mark>
-          <Mark pose={pose} p={[-7.9, 1.1, -0.5]} dy={-20} size={44} opacity={at(frame, 51.6) * op}>rated in kVA</Mark>
+          <Mark pose={pose} p={[-8.9, 1.0, -0.5]} dy={-20} size={44} opacity={at(frame, 51.6) * op}>rated in kVA</Mark>
         </>
       )}
       <Cap opacity={span(frame, T(0.1), T(5.6))} kicker="Multiply every side by the voltage" title="Three kinds of power" />

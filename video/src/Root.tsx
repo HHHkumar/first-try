@@ -121,6 +121,16 @@ import { Pow7, POW7_FRAMES } from './films/ac5/Pow7';
 import { Pow8, POW8_FRAMES } from './films/ac5/Pow8';
 import { Pow9, POW9_FRAMES } from './films/ac5/Pow9';
 import { PowThumb } from './films/ac5/PowThumb';
+import { Tri1, TRI1_FRAMES } from './films/ac6/Tri1';
+import { Tri2, TRI2_FRAMES } from './films/ac6/Tri2';
+import { Tri3, TRI3_FRAMES } from './films/ac6/Tri3';
+import { Tri4, TRI4_FRAMES } from './films/ac6/Tri4';
+import { Tri5, TRI5_FRAMES } from './films/ac6/Tri5';
+import { Tri6, TRI6_FRAMES } from './films/ac6/Tri6';
+import { Tri7, TRI7_FRAMES } from './films/ac6/Tri7';
+import { Tri8, TRI8_FRAMES } from './films/ac6/Tri8';
+import { Tri9, TRI9_FRAMES } from './films/ac6/Tri9';
+import { TriThumb } from './films/ac6/TriThumb';
 import { PThumb } from './films/ac3/PThumb';
 import { S1, S1_FRAMES } from './films/shorts/S1';
 import { S2, S2_FRAMES } from './films/shorts/S2';
@@ -220,6 +230,17 @@ const ac5 = [
   { id: 'Pow8', component: Pow8, frames: POW8_FRAMES },
   { id: 'Pow9', component: Pow9, frames: POW9_FRAMES },
 ];
+const ac6 = [
+  { id: 'Tri1', component: Tri1, frames: TRI1_FRAMES },
+  { id: 'Tri2', component: Tri2, frames: TRI2_FRAMES },
+  { id: 'Tri3', component: Tri3, frames: TRI3_FRAMES },
+  { id: 'Tri4', component: Tri4, frames: TRI4_FRAMES },
+  { id: 'Tri5', component: Tri5, frames: TRI5_FRAMES },
+  { id: 'Tri6', component: Tri6, frames: TRI6_FRAMES },
+  { id: 'Tri7', component: Tri7, frames: TRI7_FRAMES },
+  { id: 'Tri8', component: Tri8, frames: TRI8_FRAMES },
+  { id: 'Tri9', component: Tri9, frames: TRI9_FRAMES },
+];
 const ac3 = [
   { id: 'P1', component: P1, frames: P1_FRAMES },
   { id: 'P2', component: P2, frames: P2_FRAMES },
@@ -280,7 +301,7 @@ const chapters = [
 
 export const Root = () => (
   <>
-    {[...chapters, ...charge, ...capacitance, ...magnetism, ...inductance, ...fields, ...induction, ...ac1, ...ac2, ...ac3, ...ac4, ...ac5].map((c) => (
+    {[...chapters, ...charge, ...capacitance, ...magnetism, ...inductance, ...fields, ...induction, ...ac1, ...ac2, ...ac3, ...ac4, ...ac5, ...ac6].map((c) => (
       <Composition key={c.id} id={c.id} component={c.component} durationInFrames={c.frames} fps={FPS} width={W} height={H} />
     ))}
     {/* style options for the rest of the series */}
@@ -305,6 +326,7 @@ export const Root = () => (
     <Composition id="LookB" component={LookB} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="LookC" component={LookC} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="PThumb" component={PThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="TriThumb" component={TriThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="PowThumb" component={PowThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="ResThumb" component={ResThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="BThumb" component={BThumb} durationInFrames={1} fps={FPS} width={W} height={H} />

@@ -44,7 +44,7 @@ export const Pow7 = () => {
         <>
           <Mark pose={pose} p={[o[0] + 9.6, o[1] + 0.6, 0]} dy={-44} align="right" size={36} color={INK.v} opacity={op}>voltage</Mark>
           <Mark pose={pose} p={[o[0] + 6.4, o[1] - 2.2, 0]} dx={44} align="left" size={36} color={INK.b} opacity={op * Math.min(1, c * 3)}>capacitor</Mark>
-          <Mark pose={pose} p={[o[0] + 2.6, o[1] + (0.45 * (-6 + 6 * c) * 0.72), 0]} dx={-20} dy={c > 0.8 ? 70 : 60} align="right" size={38} color={INK.i} opacity={op}>supply current</Mark>
+          <Mark pose={pose} p={o} dx={-42} align="right" size={38} color={INK.i} opacity={op}>supply current</Mark>
         </>
       ) : null}
       {mode === 3 ? <Mark pose={pose} p={[-4.4, 1.5, 1.2]} dy={-14} size={38} color="#cfd6f5" opacity={op}>capacitor cabinets</Mark> : null}
@@ -57,7 +57,7 @@ export const Pow7 = () => {
       <Cap opacity={span(frame, T(12.5), T(35.8))} kicker={frame < T(26.2) ? 'So connect a capacitor across the motor' : 'The energy swings between the two of them'} title={frame < T(19.1) ? 'It still needs its six reactive amperes' : frame < T(26.2) ? 'The capacitor next door supplies them' : frame < T(33.2) ? 'Over a metre of cable, not hundreds of kilometres' : 'About 83 microfarads is enough'} />
       <Cap opacity={span(frame, T(36.2), T(48.6))} kicker="The current from the supply falls from 10 amperes to 8" title={frame < T(44.5) ? 'The motor runs exactly as before' : 'Losses in the line fall by more than a third'} />
       <Cap opacity={span(frame, T(49.0), T(56.6))} kicker="Power factor correction" title="Those grey cabinets in the corner of a factory" />
-      <Cap opacity={span(frame, T(57.0), T(64.6))} kicker="Engineers stop a little short of perfect" title={frame < T(61) ? 'A small lag is left on purpose' : 'Too many capacitors, and the current starts to lead'} />
+      <Cap opacity={span(frame, T(57.0), T(64.6))} kicker="Engineers stop a little short of perfect" title={frame < T(61) ? 'A small lag is left on purpose' : 'Add too many, and the current leads'} />
       <Cap opacity={span(frame, T(65.0), T(99))} kicker="And, as we saw last time" title="A coil and a capacitor can also resonate" />
       <Strip frame={frame} entries={STRIP} already={[1, 2]} />
     </Film>
