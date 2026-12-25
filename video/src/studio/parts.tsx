@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import * as THREE from 'three';
 import { glass, gloss, halo } from './materials';
-import { Ball, Neon, Pipe, Rod, type V3 } from './Studio';
+import { Ball, Neon, Pipe, Rod, Tip, type V3 } from './Studio';
 
 // The cast: real-looking components, in the series colours.
 export const INK = { v: '#ff4fa3', i: '#35c9ff', p: '#ffd646', b: '#5dffb0', e: '#a97bff', cu: '#ff9a5c', steel: '#b9c2ea' };
@@ -28,7 +28,7 @@ const BAND = new THREE.CylinderGeometry(1, 1, 1, 48, 1, true);
 export const Resistor3D = ({ p = [0, 0, 0], heat = 0, s = 1, lead = 1.6 }: { p?: V3; heat?: number; s?: number; lead?: number }) => (
   <object3D position={p} scale={s}>
     <object3D rotation={[0, 0, PI / 2]}>
-      <mesh geometry={BODY} material={gloss({ color: '#ff5aa8', glow: Math.round(heat * 10) / 14 })} />
+      <mesh geometry={BODY} material={gloss({ color: '#ff5aa8', glow: Math.round(heat * 60) / 84 })} />
       {([[-1.18, '#ffd646', 0.755], [-0.5, '#5b3bd6', 0.632], [0.02, '#35c9ff', 0.63], [0.5, '#ffffff', 0.632], [1.18, '#ffd646', 0.755]] as const).map(([y, c, r]) => (
         <mesh key={y} geometry={BAND} material={gloss({ color: c })} position={[0, y, 0]} scale={[r, 0.2, r]} />
       ))}
@@ -40,7 +40,7 @@ export const Resistor3D = ({ p = [0, 0, 0], heat = 0, s = 1, lead = 1.6 }: { p?:
 );
 
 /** A copper coil on a glass former, with neon field lines. Lies along x; leads leave at y = 0. */
-export const Coil3D = ({ p = [0, 0, 0], cur = 0, t = 0, turns = 8, len = 3.6, r = 0.95, s = 1, lead = 1.3, field = 1, rays = 5 }: { p?: V3; cur?: number; t?: number; turns?: number; len?: number; r?: number; s?: number; lead?: number; field?: number; rays?: number }) => {
+export const Coil3D = ({ p = [0, 0, 0], cur = 0, t = 0, turns = 8, len = 3.6, r = 0.95, s = 1, lead = 1.3, field = 1, rays = 8 }: { p?: V3; cur?: number; t?: number; turns?: number; len?: number; r?: number; s?: number; lead?: number; field?: number; rays?: number }) => {
   const g = Math.round(Math.abs(cur) * field * 20) / 20;
   const dash = useMemo(() => new THREE.CylinderGeometry(r * 0.8, r * 0.8, len * 1.12, 40, 1, false), [r, len]);
   return (
@@ -61,10 +61,13 @@ export const Coil3D = ({ p = [0, 0, 0], cur = 0, t = 0, turns = 8, len = 3.6, r 
             };
             return (
               <object3D key={q}>
-                <Neon f={loop} color={INK.b} r={0.022} n={90} gain={g * 0.85} spread={4} dep={`${len}${r}${q}`} />
-                {[0, 0.5].map((o) => (
-                  <Ball key={o} p={loop((((u) => u - Math.floor(u))(o + q * 0.13 + t * 0.35 * Math.sign(cur || 1))) )} r={0.07} m={gloss({ color: INK.b, glow: 0.8, opacity: g })} />
-                ))}
+                <Neon f={loop} color={INK.b} r={0.022} n={90} gain={g * 0.85} spread={4} closed dep={`${len}${r}${q}`} />
+                {[0.05, 0.38, 0.71].map((o) => {
+                  const u = o + q * 0.04 + t * 0.06;
+                  const a = loop(u);
+                  const b = loop(u + (cur < 0 ? -0.01 : 0.01));
+                  return <Tip key={o} p={a} d={[b[0] - a[0], b[1] - a[1], b[2] - a[2]]} r={0.075} m={gloss({ color: INK.b, glow: 0.8, opacity: g })} />;
+                })}
               </object3D>
             );
           })
@@ -88,7 +91,6 @@ const PLATE = (() => {
 /** Two plates with beads of charge and the field between them. q runs from -1 to 1. */
 export const Cap3D = ({ p = [0, 0, 0], q = 0, s = 1, gap = 0.62, lead = 1.6 }: { p?: V3; q?: number; s?: number; gap?: number; lead?: number }) => {
   const m = Math.round(Math.abs(q) * 20) / 20;
-  const count = Math.round(m * 9);
   return (
     <object3D position={p} scale={s}>
       {[-1, 1].map((side) => {
@@ -97,16 +99,12 @@ export const Cap3D = ({ p = [0, 0, 0], q = 0, s = 1, gap = 0.62, lead = 1.6 }: {
         return (
           <object3D key={side}>
             <mesh geometry={PLATE} material={glass('#a58bff', 0.3)} position={[side * gap - 0.08, 0, 0]} rotation={[0, PI / 2, 0]} />
-            {Array.from({ length: count }, (_, k) => {
-              const y = ((k % 3) - 1) * 0.72;
-              const z = (Math.floor(k / 3) - 1) * 0.72;
-              return <Ball key={k} p={[side * (gap - 0.24), y, z]} r={0.15} m={gloss({ color: c, glow: 0.25 })} />;
-            })}
+            {m > 0.02 ? <mesh geometry={PLATE} material={gloss({ color: c, glow: 0.45, opacity: m * 0.8 })} position={[side * (gap - 0.2) - 0.02, 0, 0]} rotation={[0, PI / 2, 0]} scale={[0.86, 0.86, 0.25]} /> : null}
             <Rod a={[side * (gap + 0.1), 0, 0]} b={[side * (gap + lead), 0, 0]} r={0.07} m={steel()} />
           </object3D>
         );
       })}
-      {m > 0.04 ? [-0.72, 0, 0.72].flatMap((y) => [-0.72, 0, 0.72].map((z) => <Neon key={`${y}${z}`} f={(u) => [-gap + 0.2 + u * (2 * gap - 0.4), y, z]} color={INK.e} r={0.028} n={2} gain={m} spread={5} dep={gap} />)) : null}
+      {m > 0.04 ? [-0.72, 0, 0.72].flatMap((y) => [-0.72, 0, 0.72].map((z) => <object3D key={`${y}${z}`}><Neon f={(u) => [-gap + 0.26 + u * (2 * gap - 0.52), y, z]} color="#e3d2ff" r={0.03} n={2} gain={m} spread={5} closed dep={gap} /><Tip p={[0, y, z]} d={[q, 0, 0]} r={0.09} m={gloss({ color: '#e3d2ff', glow: 0.8, opacity: m })} /></object3D>)) : null}
     </object3D>
   );
 };

@@ -33,7 +33,7 @@ const keep = (key: string, make: () => THREE.ShaderMaterial) => {
 export type Gloss = { color: string; metal?: number; soft?: number; glow?: number; opacity?: number };
 /** Solid, polished: ceramic, enamel, or (metal = 1) copper, steel, gold. */
 export const gloss = ({ color, metal = 0, soft = 0.12, glow = 0, opacity = 1 }: Gloss) =>
-  keep(`g${color}${metal}${soft}${glow.toFixed(2)}${opacity.toFixed(2)}`, () =>
+  keep(`g${color}${metal}${soft}${glow.toFixed(3)}|${opacity.toFixed(2)}`, () =>
     new THREE.ShaderMaterial({
       vertexShader: VERT,
       transparent: opacity < 0.995,
@@ -47,12 +47,12 @@ export const gloss = ({ color, metal = 0, soft = 0.12, glow = 0, opacity = 1 }: 
           if (!gl_FrontFacing) n = -n;
           float nv = max(dot(n, v), 0.0);
           vec3 e = room(reflect(-v, n), uS);
-          float d = 0.32 + 0.68 * pow(max(dot(n, normalize(vec3(-0.35, 0.8, 0.55))) * 0.5 + 0.5, 0.0), 1.5);
+          float d = 0.2 + 0.8 * pow(max(dot(n, normalize(vec3(-0.35, 0.8, 0.55))) * 0.5 + 0.5, 0.0), 1.5);
           float f = pow(1.0 - nv, 4.0);
-          vec3 enamel = uC * d + e * (0.10 + 0.75 * f);
+          vec3 enamel = uC * d + e * (0.22 + 0.75 * f);
           vec3 metal = uC * (0.16 + 0.35 * d) + uC * e * 1.55 + e * f * 0.5;
           vec3 c = mix(enamel, metal, uM);
-          c += mix(vec3(0.1, 0.8, 0.9), vec3(1.0, 0.3, 0.75), n.x * 0.5 + 0.5) * pow(1.0 - nv, 3.0) * 0.45;
+          c += mix(vec3(0.1, 0.8, 0.9), vec3(1.0, 0.3, 0.75), n.x * 0.5 + 0.5) * pow(1.0 - nv, 3.0) * 0.28;
           c = mix(c, uC * 1.25 + 0.12, uG);
           gl_FragColor = vec4(c, uO);
         }`,
@@ -96,8 +96,8 @@ export const neon = (color: string, gain = 1) =>
     }));
 
 /** The bloom round a neon tube, drawn as a wider tube that fades to its edge. */
-export const halo = (color: string, gain = 1) =>
-  keep(`h${color}${gain.toFixed(2)}`, () =>
+export const halo = (color: string, gain = 1, fade: 'none' | 'tube' | 'rod' = 'none') =>
+  keep(`h${color}${gain.toFixed(2)}${fade}`, () =>
     new THREE.ShaderMaterial({
       vertexShader: VERT,
       transparent: true,
@@ -105,10 +105,12 @@ export const halo = (color: string, gain = 1) =>
       blending: THREE.AdditiveBlending,
       uniforms: { uC: { value: new THREE.Color(color).convertLinearToSRGB() }, uG: { value: gain } },
       fragmentShader: /* glsl */ `
-        varying vec3 vN; varying vec3 vW; uniform vec3 uC; uniform float uG;
+        varying vec3 vN; varying vec3 vW; varying vec2 vUv; uniform vec3 uC; uniform float uG;
         void main() {
           float nv = abs(dot(normalize(vN), normalize(cameraPosition - vW)));
-          gl_FragColor = vec4(uC, pow(nv, 3.0) * 0.42 * uG);
+          float s = ${fade === 'none' ? '0.5' : fade === 'tube' ? 'vUv.x' : 'vUv.y'};
+          float e = ${fade === 'rod' ? '0.25' : '0.03'};
+          gl_FragColor = vec4(uC, pow(nv, 3.0) * 0.32 * uG * smoothstep(0.0, e, s) * smoothstep(1.0, 1.0 - e, s));
         }`,
     }));
 
@@ -125,8 +127,8 @@ export const veil = (color: string, gain = 1) =>
       fragmentShader: /* glsl */ `
         varying vec2 vUv; uniform vec3 uC; uniform float uG;
         void main() {
-          float rib = 0.75 + 0.25 * smoothstep(0.35, 0.5, abs(fract(vUv.x) - 0.5));
-          gl_FragColor = vec4(uC, pow(vUv.y, 1.6) * 0.55 * rib * uG);
+          float ends = smoothstep(0.0, 0.05, vUv.x) * smoothstep(1.0, 0.95, vUv.x);
+          gl_FragColor = vec4(uC, pow(vUv.y, 1.6) * 0.5 * ends * uG);
         }`,
     }));
 

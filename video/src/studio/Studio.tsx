@@ -3,7 +3,7 @@ import { useMemo, type ReactNode } from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import * as THREE from 'three';
 import { Camera, type CameraPose } from '../world/WireWorld';
-import { floorMat, gloss, halo, neon, sky, veil, type Gloss } from './materials';
+import { floorMat, gloss, halo, neon, sky, veil } from './materials';
 
 export type V3 = [number, number, number];
 export const GROUND = -3;
@@ -53,7 +53,40 @@ const between = (a: V3, b: V3) => {
   return { len, q: new THREE.Quaternion().setFromUnitVectors(UP, d.normalize()) };
 };
 
-export const Ball = ({ p, r, m, ...rest }: { p: V3; r: number; m: THREE.Material } & Partial<Gloss>) => <mesh geometry={BALL} material={m} position={p} scale={r} {...(rest as object)} />;
+export const Ball = ({ p, r, m }: { p: V3; r: number; m: THREE.Material }) => <mesh geometry={BALL} material={m} position={p} scale={r} />;
+
+/** A small cone at p, pointing along d. */
+export const Tip = ({ p, d, r, m }: { p: V3; d: V3; r: number; m: THREE.Material }) => <mesh geometry={CONE} material={m} position={p} quaternion={between([0, 0, 0], d).q} scale={[r, r * 2.4, r]} />;
+
+// Thousands of small glowing squares. `put` places mote i for this frame: it may
+// use only i, the four fixed random numbers and the frame, so frames repeat exactly.
+const MOTE = new THREE.PlaneGeometry(1, 1);
+const hash = (n: number) => {
+  const s = Math.sin(n * 127.1 + 11.7) * 43758.5453;
+  return s - Math.floor(s);
+};
+export const Motes = ({ n, color, put }: { n: number; color: string; put: (i: number, r: [number, number, number, number]) => { p: V3; size: number; a: number } | null }) => {
+  const mesh = useMemo(() => {
+    const m = new THREE.InstancedMesh(MOTE, new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }), n);
+    m.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
+    m.frustumCulled = false;
+    return m;
+  }, [n]);
+  const c = new THREE.Color(color).convertLinearToSRGB();
+  const mat = new THREE.Matrix4();
+  for (let i = 0; i < n; i++) {
+    const v = put(i, [hash(i), hash(i + 5000.5), hash(i + 9100.3), hash(i + 13300.9)]);
+    const s = v ? v.size : 0;
+    mat.makeScale(s, s, s);
+    if (v) mat.setPosition(...v.p);
+    mesh.setMatrixAt(i, mat);
+    const a = v ? v.a : 0;
+    mesh.instanceColor!.setXYZ(i, c.r * a, c.g * a, c.b * a);
+  }
+  mesh.instanceMatrix.needsUpdate = true;
+  mesh.instanceColor!.needsUpdate = true;
+  return <primitive object={mesh} />;
+};
 
 /** A straight polished rod. */
 export const Rod = ({ a, b, r, m }: { a: V3; b: V3; r: number; m: THREE.Material }) => {
@@ -67,13 +100,13 @@ export const Arrow3D = ({ a, b, color, r = 0.13, gain = 1 }: { a: V3; b: V3; col
   const { len, q } = between(a, b);
   if (gain <= 0.01 || len < 0.08) return null;
   const head = Math.min(r * 6.5, len * 0.5);
-  const m = gloss({ color, opacity: gain, glow: 0.12 });
+  const m = gloss({ color, opacity: gain, metal: 0.45, glow: 0.18 });
   return (
     <object3D position={a} quaternion={q}>
       <mesh geometry={ROD} material={m} position={[0, (len - head) / 2, 0]} scale={[r, len - head, r]} />
       <mesh geometry={BALL} material={m} scale={r * 1.02} />
       <mesh geometry={CONE} material={m} position={[0, len - head / 2, 0]} scale={[r * 2.7, head, r * 2.7]} />
-      <mesh geometry={ROD} material={halo(color, gain * 0.55)} position={[0, len / 2, 0]} scale={[r * 3.2, len * 0.9, r * 3.2]} />
+      <mesh geometry={ROD} material={halo(color, gain * 0.8, 'rod')} position={[0, len / 2, 0]} scale={[r * 3.2, len * 0.9, r * 3.2]} />
     </object3D>
   );
 };
@@ -87,17 +120,17 @@ class Path extends THREE.Curve<THREE.Vector3> {
   }
 }
 /** A neon tube along any path f(u), u from 0 to 1. */
-export const Neon = ({ f, color, r = 0.06, n = 160, gain = 1, spread = 5, dep }: { f: (u: number) => V3; color: string; r?: number; n?: number; gain?: number; spread?: number; dep: unknown }) => {
+export const Neon = ({ f, color, r = 0.06, n = 160, gain = 1, spread = 5, closed = false, dep }: { f: (u: number) => V3; color: string; r?: number; n?: number; gain?: number; spread?: number; closed?: boolean; dep: unknown }) => {
   const [core, wide] = useMemo(() => {
     const p = new Path(f);
-    return [new THREE.TubeGeometry(p, n, r, 8), new THREE.TubeGeometry(p, Math.round(n * 0.7), r * spread, 10)];
+    return [new THREE.TubeGeometry(p, n, r, 8), new THREE.TubeGeometry(p, Math.max(2, Math.round(n * 0.7)), r * spread, 10)];
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dep, r, n, spread]);
   if (gain <= 0.01) return null;
   return (
     <>
       <mesh geometry={core} material={neon(color, gain)} />
-      <mesh geometry={wide} material={halo(color, gain)} />
+      <mesh geometry={wide} material={halo(color, gain, closed ? 'none' : 'tube')} />
     </>
   );
 };
@@ -118,7 +151,7 @@ export const Wave3D = ({ x0, x1, y, color, axis = 0, z = 0, r = 0.06, gain = 1, 
     for (let i = 0; i <= n; i++) {
       const x = x0 + ((x1 - x0) * i) / n;
       pos.set([x, axis, z, x, y(x), z], i * 6);
-      uv.set([x * 3, 0.12, x * 3, 1], i * 4);
+      uv.set([i / n, 0.12, i / n, 1], i * 4);
       if (i < n) idx.push(i * 2, i * 2 + 1, i * 2 + 2, i * 2 + 1, i * 2 + 3, i * 2 + 2);
     }
     g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
