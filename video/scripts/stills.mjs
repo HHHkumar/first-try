@@ -11,7 +11,7 @@ const browserExecutable = existsSync(installed) ? installed : null;
 const browser = await openBrowser('chrome', { chromiumOptions, browserExecutable });
 for (const arg of process.argv.slice(2)) {
   const [id, list] = arg.split(':');
-  const composition = await selectComposition({ serveUrl: 'out/bundle', id, puppeteerInstance: browser, chromiumOptions, browserExecutable });
+  const composition = await selectComposition({ serveUrl: (process.env.BUNDLE ?? 'out/bundle'), id, puppeteerInstance: browser, chromiumOptions, browserExecutable });
   const tall = composition.height > composition.width;
   const dir = `out/sheets/tmp-${id}`;
   mkdirSync(dir, { recursive: true });
@@ -19,7 +19,7 @@ for (const arg of process.argv.slice(2)) {
 }
 const all = [...jobs];
 await Promise.all(Array.from({ length: 4 }, async () => {
-  for (let j; (j = jobs.shift()); ) await renderStill({ serveUrl: 'out/bundle', composition: j.composition, frame: j.frame, scale: j.tall ? 0.3 : 0.5, output: `${j.dir}/${String(j.i).padStart(2, '0')}.png`, puppeteerInstance: browser, chromiumOptions, browserExecutable, overwrite: true });
+  for (let j; (j = jobs.shift()); ) await renderStill({ serveUrl: (process.env.BUNDLE ?? 'out/bundle'), composition: j.composition, frame: j.frame, scale: j.tall ? 0.3 : 0.5, output: `${j.dir}/${String(j.i).padStart(2, '0')}.png`, puppeteerInstance: browser, chromiumOptions, browserExecutable, overwrite: true });
 }));
 await browser.close({ silent: true });
 for (const id of new Set(all.map((j) => j.id))) {
