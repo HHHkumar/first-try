@@ -29,8 +29,8 @@ export const Tri5 = () => {
         {mode < 2 ? <Stator w={w} coils={ramp(frame, T(1.6), T(6.2))} each={at(frame, 9.6, 1.2) * (1 - cage)} sum={at(frame, 23.4, 1.2)} cage={cage} /> : <Motor p={[-0.4, -0.4, 0]} turn={t * 6} s={1.35} />}
       </Studio>
     }>
-      {peak >= 0 ? <Glass opacity={span(frame, T(18.7), T(23.3))}><Num label="Peaking now" value={NAMES[peak]} color={PH[peak]} /></Glass> : null}
-      <Glass opacity={span(frame, T(24.9), T(33.3))}><Num label="Strength of the total" value="1.5" color={INK.b} />{frame >= T(27.5) ? <Num label="Turned" value={`${Math.floor((((w % TAU) + TAU) % TAU) * 57.2958)}°`} show={at(frame, 27.5)} /> : null}</Glass>
+      {peak >= 0 ? <Glass opacity={span(frame, T(18.7), T(23.3))}><Num label="Peaking now" value={NAMES[peak]} color={`${PH[peak]}${Math.round(255 * Math.max(0.08, Math.min(1, (Math.cos(w - (peak * TAU) / 3) - 0.78) * 8))).toString(16).padStart(2, '0')}`} /></Glass> : null}
+      <Glass opacity={span(frame, T(24.9), T(33.3))}><Num label="Strength of the total" value="1.5" unit="× one coil" color={INK.b} />{frame >= T(27.5) ? <Num label="Turned" value={`${Math.floor((((w % TAU) + TAU) % TAU) * 57.2958)}°`} show={at(frame, 27.5)} /> : null}</Glass>
       <Cap opacity={span(frame, T(0.1), T(9.9))} kicker={frame < T(3.1) ? 'And now' : 'Three coils in a ring, a third of a turn apart'} title={frame < T(3.1) ? 'the most beautiful part' : 'Each one fed from a different phase'} />
       <Cap opacity={span(frame, T(10.1), T(18.5))} kicker="Each field grows and shrinks along its own line" title="Nothing moves" />
       <Cap opacity={span(frame, T(18.7), T(27.3))} kicker="But they do not peak together" title={frame < T(23.4) ? 'Red, then yellow, then blue' : frame < T(24.8) ? 'Add the three fields' : 'The total never changes in strength'} />

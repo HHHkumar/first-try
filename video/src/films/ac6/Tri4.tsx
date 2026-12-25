@@ -15,12 +15,12 @@ const FRAMES = TRI4_FRAMES;
 export const Tri4 = () => {
   const frame = useCurrentFrame();
   const t = now(frame);
-  const cuts = [-1, 34.0, 45.5, 99];
+  const cuts = [-1, 36.05, 45.5, 99];
   const { mode, op } = cutter(frame, t, cuts);
   const w = t * 0.9;
   const stack = at(frame, 16.8, 8.6);
   const n = 1 + at(frame, 50.6, 0.6) + at(frame, 51.7, 0.6);
-  const pose = [cam([5 - t * 0.14, 2.4 + t * 0.02, 20], [0, -0.1, 0]), cam([-4 + (t - 34) * 0.4, 2.2, 16.5], [0.6, -0.5, 0]), cam([-2 + (t - 45) * 0.25, 1.4, 15], [0, 0.3, 0])][Math.min(mode, 2)];
+  const pose = [cam([5 - t * 0.14, 2.4 + t * 0.02, 20], [0, -0.1, 0]), cam([-4 + (t - 36) * 0.4, 2.2, 16.5], [0.6, -0.5, 0]), cam([-2 + (t - 45) * 0.25, 1.4, 15], [0, 0.3, 0])][Math.min(mode, 2)];
   return (
     <Film voice={VOICE(4)} frames={FRAMES} world={
       <Studio pose={pose} tint={mode + 2} opacity={op}>

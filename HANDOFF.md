@@ -63,7 +63,7 @@ Check composition IDs in `video/src/Root.tsx` before rendering.
 | 3 | The Turning Arrow: Phasors and Impedance | Owner published their own. Spare here: `ac3`, `P1`–`P9`, 11:11. Short 10 drafted; Lab experiment 10 built, not deployed. |
 | 4 | Resonance | Built (`ac4`, `Res1`–`Res9`, 9:03), studio look |
 | 5 | Power in AC, power factor | Built (`ac5`, `Pow1`–`Pow9`, 9:16), studio look |
-| 6 | Three phase | Built (`ac6`, `Tri1`–`Tri9`, 9:08), studio look |
+| 6 | Three phase | Built (`ac6`, `Tri1`–`Tri9`, 9:13), studio look |
 
 ### Shorts (9:16, all delivered)
 

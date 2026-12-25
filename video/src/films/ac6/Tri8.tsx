@@ -36,7 +36,7 @@ export const Tri8 = () => {
       <Cap opacity={span(frame, T(0.1), T(12.9))} kicker="How much power does a three-phase motor take?" title={frame < T(3.2) ? 'Count all three phases' : 'Three phases: voltage, current, power factor'} />
       <Cap opacity={span(frame, T(19.8), T(27.8))} kicker="400 volts, 10 amperes, power factor 0.8" title={frame < T(25.6) ? 'How much power is that?' : 'About five and a half kilowatts'} />
       <Cap opacity={span(frame, T(36.7), T(47.1))} kicker="The engineers set out to light it" title={frame < T(40.0) ? 'From a waterfall at Lauffen' : frame < T(42.7) ? '175 kilometres away' : frame < T(45) ? '175 kilometres, along three thin wires' : 'Many people doubted it could be done'} />
-      <Cap opacity={span(frame, T(47.3), T(61.6))} kicker="It worked" title={frame < T(48.2) ? 'Along three thin wires' : frame < T(52.0) ? 'About three quarters of the power arrived' : frame < T(57.2) ? 'Rows of lamps lit up, and a motor pumped water' : 'A waterfall in Frankfurt, driven by one in Lauffen'} />
+      <Cap opacity={span(frame, T(47.3), T(61.6))} kicker="It worked" title={frame < T(52.0) ? 'About three quarters of the power arrived' : frame < T(57.2) ? 'Rows of lamps lit up, and a motor pumped water' : 'A waterfall in Frankfurt, driven by one in Lauffen'} />
       <Cap opacity={span(frame, T(61.8), T(99))} kicker="Almost every power grid built since" title="has followed that pattern" />
       <Strip frame={frame} entries={STRIP} already={[0, 1, 2]} events={[[3, 31.8]]} opacity={1 - f} />
     </Film>

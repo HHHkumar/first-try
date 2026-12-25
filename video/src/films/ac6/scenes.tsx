@@ -168,7 +168,7 @@ export const Crank = ({ n, a }: { n: number; a: number }) => (
         <object3D key={k} scale={Math.min(1, n - k)}>
           <Rod a={[0, 0, 0.35]} b={e} r={0.15} m={steel()} />
           <Box p={[e[0], e[1], 0.8]} s={[1.1, 0.24, 0.8]} color={PH[k]} glow={0.1 + 0.6 * push} />
-          {push > 0.02 ? <Arrow3D a={[e[0], e[1] + 1.7, 0.8]} b={[e[0], e[1] + 0.4, 0.8]} color={INK.b} r={0.12} gain={Math.min(1, push * 2)} /> : null}
+          {push > 0.02 ? <Arrow3D a={[e[0], e[1] + 1.35, 0.8]} b={[e[0], e[1] + 0.4, 0.8]} color={INK.b} r={0.12} gain={Math.min(1, push * 2)} /> : null}
         </object3D>
       );
     })}
@@ -257,7 +257,7 @@ export const Street = ({ t, four, given, dark, broken, upset, spark }: { upset: 
         const a: V3 = [poles[i], y, -2];
         const b: V3 = [x, y, -2];
         if (!cut) return <Span key={`${k}${i}`} a={a} b={b} color={col} r={0.035} sag={0.3} gain={gain} />;
-        return <object3D key={`${k}${i}`}><Span a={a} b={[a[0] + 2.2, y - 0.9 * broken, -2]} color={col} r={0.035} sag={0.2} gain={gain} /><Span a={[x - 2.2, y - 0.9 * broken, -2]} b={b} color={col} r={0.035} sag={0.2} gain={gain} /></object3D>;
+        return <object3D key={`${k}${i}`}><Span a={a} b={[a[0] + 1.0, y - 0.9 * broken, -2]} color={col} r={0.035} sag={0.1} gain={gain} /><Span a={[a[0] + 1.95, y - 0.9 * broken, -2]} b={[HX[0] + 0.55, y, -2]} color={col} r={0.035} sag={0.15} gain={gain} /><Span a={[HX[0] + 0.55, y, -2]} b={b} color={col} r={0.035} sag={0.12} gain={gain} /></object3D>;
       }))}
       {HX.map((x, i) => {
         const k = i % 3;

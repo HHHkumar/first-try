@@ -648,7 +648,7 @@ CHAPTERS
 
 ## 13. Three Phase (three-phase supply, star and delta, rotating field)
 
-**Files:** `release/ac6/thumbnail.png` · `release/ac6/three-phase.srt` · length 9:08
+**Files:** `release/ac6/thumbnail.png` · `release/ac6/three-phase.srt` · length 9:13
 
 **Title:** Three Phase Explained in 3D: Star, Delta, 400 V | KPTCL, KPCL AE/JE
 

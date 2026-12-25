@@ -15,7 +15,7 @@ const FRAMES = TRI9_FRAMES;
 export const Tri9 = () => {
   const frame = useCurrentFrame();
   const t = now(frame);
-  const cuts = [-1, 6.5, 13.9, 16.5, 22.1, 31.2, 34.0, 37.3, 40.9, 43.2, 46.4, 49.6, 199];
+  const cuts = [-1, 6.5, 13.9, 16.5, 22.1, 31.7, 34.0, 37.3, 40.9, 43.2, 46.4, 49.6, 199];
   const { mode, op } = cutter(frame, t, cuts);
   const w = t * 1.4;
   const done = mode === 5 ? op : 0;
@@ -46,7 +46,7 @@ export const Tri9 = () => {
       <Cap opacity={span(frame, T(6.7), T(13.8))} kicker="Added together" title={frame < T(9.5) ? 'Balanced currents cancel' : frame < T(11.4) ? 'So the return wire can go' : 'Half the metal, for the same power'} />
       <Cap opacity={span(frame, T(14.1), T(16.4))} kicker="The total power" title="is perfectly steady" />
       <Cap opacity={span(frame, T(16.7), T(22.0))} kicker="Three coils, fed in turn" title="A magnetic field that rotates by itself" />
-      <Cap opacity={span(frame, T(22.3), T(31.1))} kicker="In a star" title="Line voltage is √3 times the voltage to neutral" />
+      <Cap opacity={span(frame, T(22.3), T(31.6))} kicker="In a star" title="Line voltage is √3 times the voltage to neutral" />
       <Cap opacity={span(frame, T(34.2), T(37.2))} kicker="We began with a current" title="that keeps changing its mind" />
       <Cap opacity={span(frame, T(37.5), T(40.8))} kicker="Late in a coil" title="early in a capacitor" />
       <Cap opacity={span(frame, T(41.0), T(43.15), 8)} kicker="We turned waves" title="into arrows" />
