@@ -4,23 +4,27 @@ For the Claude Code session taking this project over on the owner's PC. Read thi
 
 Everything is in this repository (`HHHkumar/first-try`, branch `ccr-8ea8d772-fjd5i1`, draft PR #1): scripts, narration audio, scene code, subtitles, thumbnails, Shorts covers, upload kits and the website Lab. **Rendered video files are not in the repository.** The owner downloaded every finished video from the cloud session. To get any video file again, re-render it from source (section 8).
 
-Last updated: 4 December 2026.
+Last updated: 25 December 2026.
 
 ## 0. Where we stopped (read this first)
 
-**Everything delivered so far is finished and in the owner's hands:** nine long films, nine Shorts, the upload kits, the YouTube metadata and the live Lab at electricalmcqs.in/lab. Nothing is half-built and nothing is rendering.
+**Delivered:** nine long films, nine Shorts, the upload kits, the YouTube metadata, and the live Lab (nine experiments) at electricalmcqs.in/lab.
 
-**Three things are waiting on the owner:**
+**In progress:** AC video 3, "The Turning Arrow" (film key `ac3`, compositions `P1`–`P9`), is approved, voiced and built, and its stills are checked. The full render started on 25 December 2026; assembly and delivery follow. If the render was lost, run `scripts/render-film.sh P ac3 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs ac3`.
 
-1. **AC video 3, "The Turning Arrow: Phasors and Impedance".** Script draft 1 is at `script/ac-3-turning-arrow.md` (about 11½ minutes). It has not been approved yet. This is the next film. Nothing else in the electricity series can move until the owner approves it or asks for changes.
-2. **The channel-growth plan.** On 23 November the owner said "my YouTube views are not growing". The analysis and five recommendations are in section 12. The owner has not yet chosen which to do, and has not yet sent the analytics numbers that were asked for.
-3. **Housekeeping on the owner's side:** downloading the current Netlify deploy as their master copy (section 9), and revoking the Netlify token made for the cloud session.
+**Titles:** all 18 published videos have new search- and exam-first titles in `video/release/youtube-metadata.md` and `video/release/shorts/upload-kit.md`, each with its previous title kept beside it. The owner applies them in YouTube Studio, a few at a time.
 
-**Separate project, not part of this series:** a history film for the owner's other channel, "Hemanth Explains", about Tipu Sultan. It has its own handoff, `HANDOFF-tipu-sultan.md`. Do not mix its look, music or end card with Electrical MCQs.
+**Waiting on the owner:**
 
-**Your first message to the owner should ask:**
-- Is the AC video 3 script approved, or what should change?
-- Which growth actions to start with (section 12), and can they share the YouTube Studio numbers listed there?
+1. **Short 10** for The Turning Arrow: draft script at `script/short-10-draft.md`. Not approved, not voiced.
+2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. It needs the owner's yes and a Netlify token (section 9).
+3. The YouTube Studio numbers listed in section 12.
+
+**Next to write:** the script for AC video 4, Resonance. AC videos 5 (power and power factor) and 6 (three phase) follow.
+
+**Separate project:** the Tipu Sultan film for "Hemanth Explains" has its own handoff, `HANDOFF-tipu-sultan.md`.
+
+**New tools:** `node scripts/stills.mjs P1:3,12 P2:5` makes contact sheets for several chapters in seconds (use it in place of `sheet.sh` and `vsheet.sh`). `Mark` and `project` in `src/films/ac3/kit.tsx` pin a label to an exact 3D point, so labels no longer need placing by eye.
 
 ## 1. What this project is
 
@@ -54,7 +58,7 @@ Check composition IDs in `video/src/Root.tsx` before rendering.
 
 | # | Title | State |
 |---|---|---|
-| 3 | The Turning Arrow: Phasors and Impedance | Script drafted at `script/ac-3-turning-arrow.md` (about 11½ min). **Not yet approved by the owner.** Suggested film key `ac3`, prefix `P`. |
+| 3 | The Turning Arrow: Phasors and Impedance | **Built, rendering** (`ac3`, `P1`–`P9`, 11:11). Short 10 is drafted; Lab experiment 10 is built but not deployed. |
 | 4 | Resonance | Not started |
 | 5 | Power in AC, power factor | Not started |
 | 6 | Three phase | Not started |
@@ -214,10 +218,11 @@ Conventions in a Short:
 
 ## 11. Next actions
 
-1. Ask the owner for a decision on `script/ac-3-turning-arrow.md`. On approval, make the whole package: the long film (register `ac3`, voice, build in Aurora, check, render, deliver), its Short (`S10`), metadata and upload-kit entries, and a Lab experiment (deployed with the owner's approval).
-2. Then draft AC videos 4 (resonance), 5 (power and power factor) and 6 (three phase), one script approval at a time.
-3. If the owner asks, make stacked 9:16 versions of the long films for Instagram or Facebook.
-4. Carry out whichever growth actions the owner picks from section 12.
+1. Get the owner's decision on `script/short-10-draft.md`, then voice, build and deliver Short 10.
+2. Deploy Lab experiment 10 once the owner agrees (draft deploy first, section 9).
+3. Draft the script for AC video 4, Resonance, and get it approved before generating narration. Then videos 5 and 6, one at a time.
+4. If the owner asks, make stacked 9:16 versions of the long films for Instagram or Facebook.
+5. Carry out whichever other growth actions the owner picks from section 12. The titles are done.
 
 ## 12. Channel growth: the open question
 
@@ -231,7 +236,7 @@ On 23 November the owner said their YouTube views were not growing. No analytics
 | Click-through rate below about 4 % | A packaging problem | New titles and thumbnails, tested with YouTube's Test & compare |
 | Average percentage viewed below about 35 % | A content problem | Shorter films, a stronger first 30 seconds |
 
-**The five recommendations made** (none chosen yet):
+**The five recommendations made** (the owner chose the first, titles, on 25 December; it is done):
 
 1. **Search- and exam-first titles.** The poetic titles ("The Space Between", "Out of Step") are not searched for, and the general topics are dominated by very large channels. The channel's edge is exam candidates (KPTCL, KPCL, ESCOM AE/JE). Example: "Capacitor explained in 3D | Capacitance for KPTCL, KPCL, ESCOM AE/JE". Offered: rewrite all 18 titles, descriptions and tags in `video/release/youtube-metadata.md` and `video/release/shorts/upload-kit.md`. This is free, needs no data, and was the suggested first step.
 2. **Tie the films to the exam.** Add a "Can you solve this KPTCL question?" moment to each Short, using real questions from the website's question bank (`https://electricalmcqs.in/questions.json` holds the bank), and pin three topic MCQs with a practice link under each long film.
