@@ -2,7 +2,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://electricalmcqs.in/lab/">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Nine hands-on experiments that go with the Electrical MCQs explainer videos: resistance, charge, capacitance, magnetism, inductance, light, induction and alternating current.">
+<meta name="description" content="Ten hands-on experiments that go with the Electrical MCQs explainer videos: resistance, charge, capacitance, magnetism, inductance, light, induction and alternating current.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Sora:wght@300;400;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -161,7 +161,7 @@ select { width: 100%; background: var(--bg-2); color: var(--fg); border: 1px sol
 <div class="labbar">
   <div class="labname">Lab <span>· experiments that go with the explainer videos</span></div>
   <div class="spacer"></div>
-  <div class="score" id="score" aria-live="polite">Quiz <strong>0</strong> / 27</div>
+  <div class="score" id="score" aria-live="polite">Quiz <strong>0</strong> / 30</div>
   <a class="sub" href="https://youtube.com/@electricalmcqs" target="_blank" rel="noopener">Subscribe on YouTube</a>
 </div>
 
@@ -993,6 +993,59 @@ const LABS = [
       { q: 'In a pure inductor on AC, the current…', o: ['is in step with the voltage', 'leads the voltage by 90°', 'lags the voltage by 90°', 'is 180° out of step'], a: 2, why: 'The coil’s voltage depends on how fast the current changes, so the current peaks a quarter cycle later.' },
       { q: 'You double the frequency. A capacitor’s reactance…', o: ['doubles', 'halves', 'stays the same', 'drops to zero'], a: 1, why: 'X_C = 1 ÷ (2πfC): it falls as the frequency rises.' },
       { q: 'The average power taken by an ideal coil on AC is…', o: ['V × I', 'I² × X', 'zero', 'the same as a resistor of equal ohms'], a: 2, why: 'It borrows energy for its field and gives it all back each cycle.' },
+    ],
+  },
+  {
+    id: 'phasor', n: 10, series: 'ac', video: 'The Turning Arrow', topic: 'Phasors and impedance',
+    blurb: 'A resistor, a coil and a capacitor in series on 230 V, 50 Hz. Set each one in ohms and watch the arrows add tip to tail into the impedance triangle.',
+    hint: 'Make the coil and the capacitor equal and see what happens to the current.',
+    state: { R: 30, XL: 40, XC: 0, view: 'ohms' },
+    controls: [
+      { type: 'range', key: 'R', label: 'Resistance R', min: 5, max: 100, step: 1, unit: 'Ω' },
+      { type: 'range', key: 'XL', label: 'Coil reactance', min: 0, max: 100, step: 1, unit: 'Ω' },
+      { type: 'range', key: 'XC', label: 'Capacitor reactance', min: 0, max: 100, step: 1, unit: 'Ω' },
+      { type: 'select', key: 'view', label: 'Label the arrows in', options: [['ohms', 'Ohms'], ['volts', 'Volts']] },
+    ],
+    calc(s) {
+      const X = s.XL - s.XC, Z = Math.hypot(s.R, X), I = 230 / Z;
+      return { X, Z, I, phi: Math.atan2(X, s.R) };
+    },
+    readouts(s) {
+      const c = this.calc(s), deg = Math.abs(c.phi) * 180 / Math.PI;
+      return [['Net reactance', String(c.X), 'Ω'], ['Impedance Z', ...eng(c.Z, 'Ω')], ['Current', ...eng(c.I, 'A')],
+        ['Phase angle', deg.toFixed(0) + '°', ''], ['The current', c.X === 0 ? 'is in step: resonance' : c.X > 0 ? 'lags the voltage' : 'leads the voltage', '']];
+    },
+    draw(ctx, w, h, dt, s, t) {
+      const c = this.calc(s);
+      // the triangle, scaled so the largest arrows always fit
+      const tall = Math.max(s.XL, 0) - Math.min(0, c.X), wide = s.R;
+      const k = Math.min((h * 0.66) / Math.max(tall, 30), (w * 0.3) / Math.max(wide, 30));
+      const x0 = w * 0.12, y0 = h * 0.14 + Math.max(s.XL, 0) * k + Math.max(0, h * 0.66 - tall * k) / 2;
+      const xr = x0 + s.R * k, yl = y0 - s.XL * k, yn = y0 - c.X * k;
+      const v = (o) => (s.view === 'ohms' ? `${Math.round(o)} Ω` : `${Math.round(o * c.I)} V`);
+      line(ctx, x0, y0, x0 + w * 0.36, y0, COL.line, 1.5, 1, [4, 6]);
+      glow(ctx, COL.pink, 12); arrow(ctx, x0, y0, xr, y0, COL.pink, 5, 16);
+      glow(ctx, COL.copper, 12); arrow(ctx, xr, y0, xr, yl, COL.copper, 5, 16);
+      glow(ctx, COL.violet, 12); arrow(ctx, xr + 16, yl, xr + 16, yn, COL.violet, 5, 16);
+      glow(ctx, COL.sun, 16); arrow(ctx, x0, y0, xr, yn, COL.sun, 6, 18); noGlow(ctx);
+      label(ctx, v(s.R), x0 + 6, y0 + (c.X < 0 ? -18 : 22), { align: 'left', color: COL.pink, size: 14 });
+      if (s.XL > 0) label(ctx, v(s.XL), xr - 12, y0 + (yl - y0) * (c.X < 0 ? 0.6 : 0.32), { align: 'right', color: COL.copper, size: 14 });
+      if (s.XC > 0) label(ctx, v(s.XC), xr + 30, (yl + yn) / 2, { color: COL.violet, size: 14 });
+      label(ctx, `total ${v(c.Z)}`, x0, h * 0.07, { color: COL.sun, size: 16, weight: 600 });
+      // the waves those arrows draw
+      const g0 = w * 0.6, g1 = w * 0.96, gy = h * 0.46, a = h * 0.24, kk = (TAU * 1.6) / (g1 - g0), th = reduceMotion ? 1 : t * 1.6;
+      const iA = a * clamp(c.I / 12, 0.08, 1);
+      graphAxes(ctx, g0, g1, gy);
+      plot(ctx, g0, g1, (x) => gy - a * Math.sin(th + (x - g0) * kk), COL.sun, 3);
+      plot(ctx, g0, g1, (x) => gy - iA * Math.sin(th + (x - g0) * kk - c.phi), COL.cyan, 3);
+      label(ctx, 'voltage', g0, gy + a + 24, { color: COL.sun, size: 13 });
+      label(ctx, 'current', g1, gy + a + 24, { align: 'right', color: COL.cyan, size: 13 });
+      if (c.X === 0) label(ctx, w < 600 ? 'resonance' : 'resonance: only the resistance is left', (g0 + g1) / 2, gy + a + 52, { align: 'center', color: COL.mint, size: 14, weight: 600 });
+    },
+    quiz: [
+      { q: 'In a series circuit the resistor has 60 V across it and the coil 80 V. The supply is…', o: ['140 V', '20 V', '100 V', '70 V'], a: 2, why: 'They are a quarter cycle apart, so they add as a right-angled triangle: √(60² + 80²) = 100.' },
+      { q: 'R = 40 Ω, coil reactance 40 Ω, capacitor reactance 10 Ω, in series. The impedance is…', o: ['50 Ω', '90 Ω', '70 Ω', '30 Ω'], a: 0, why: 'Net reactance is 40 − 10 = 30 Ω, and √(40² + 30²) = 50 Ω.' },
+      { q: 'On a phasor diagram with the current pointing right, a capacitor’s voltage points…', o: ['right', 'up', 'left', 'down'], a: 3, why: 'It is a quarter turn behind the current: straight down. A coil’s points up.' },
     ],
   },
 ];

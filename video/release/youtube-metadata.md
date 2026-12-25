@@ -1,4 +1,4 @@
-# YouTube metadata for all nine videos
+# YouTube metadata for all ten videos
 
 Channel: `youtube.com/@electricalmcqs`
 
@@ -17,7 +17,7 @@ How to use this file: for each video, paste the **Title**, then the **Descriptio
 | Licence | Standard YouTube Licence |
 | Altered or synthetic content | Animation is clearly not realistic footage, so no label is required for the pictures. The narration is a synthetic clone of your own voice; YouTube does not require a label for that, but adding the line in the credits below is good practice. |
 | Playlist 1 | **Electricity from the Ground Up** (videos 1–7 below) |
-| Playlist 2 | **Alternating Current, Made Visible** (videos 8–9, and the four still to come) |
+| Playlist 2 | **Alternating Current, Made Visible** (videos 8–10, and the three still to come) |
 | End screen | Last 5–20 seconds: Subscribe element + "Best for viewer" video + the playlist |
 | Cards | Add a card to the previous video in the series wherever the narration says "in the last video" |
 
@@ -501,6 +501,53 @@ CHAPTERS
 
 ---
 
+## 10. The Turning Arrow (phasors and impedance)
+
+**Files:** `release/ac3/thumbnail.png` · `release/ac3/the-turning-arrow.srt` · length 11:11
+
+**Title:** Phasors and Impedance Explained in 3D | KPTCL, KPCL AE/JE
+
+**Title to test against it:** Why 60 V + 80 V = 100 V: Impedance Explained in 3D
+
+**Description:**
+```
+Phasors and impedance, explained in 3D: how to add voltages that are out of step.
+
+A resistor in series with a coil. The meter reads 60 volts across one and 80 volts across the other, yet only 100 volts across both. Nothing is broken. This video shows why.
+
+You will learn:
+• How a sine wave is the height of a turning arrow
+• What a phasor is, and how to draw a phasor diagram
+• Where the voltage arrow points for a resistor, a coil and a capacitor
+• Why 60 V and 80 V add up to 100 V
+• Impedance: Z = √(R² + X²), and the phase angle
+• What changes when you add a capacitor
+• A worked example: an electromagnet on 230 V AC, and why DC would burn it out
+
+📝 Practise MCQs on this topic: https://electricalmcqs.in/topics/ac-fundamentals/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+0:00 Three plus four makes five
+1:02 A wave is a turning arrow
+2:13 Stop the clock
+3:41 The three components, as arrows
+4:30 Adding arrows
+5:53 Impedance
+7:14 Add a capacitor
+8:26 A real coil
+9:59 Recap
+
+#phasors #impedance #electricalengineering
+```
+
+**Tags:**
+`phasor diagram, phasors explained, impedance, impedance explained, impedance triangle, rlc series circuit, series rl circuit, z = root r square plus x square, phase angle, ac circuits, steinmetz, resistance and reactance, inductive reactance, capacitive reactance, alternating current, electrical engineering basics, KPTCL AE, KPCL AE, ac fundamentals mcq`
+
+---
+
 ## Notes on search optimisation
 
 - **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
@@ -510,5 +557,5 @@ CHAPTERS
 - **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
 - **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
 - **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
-- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–9 into playlist 2, so "Up next" follows the series.
+- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–10 into playlist 2, so "Up next" follows the series.
 - Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
