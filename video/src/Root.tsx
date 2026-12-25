@@ -91,6 +91,7 @@ import { B7, B7_FRAMES } from './films/ac2/B7';
 import { B8, B8_FRAMES } from './films/ac2/B8';
 import { B9, B9_FRAMES } from './films/ac2/B9';
 import { BThumb } from './films/ac2/BThumb';
+import { LookA, LookB, LookC } from './films/look/Look';
 import { P1, P1_FRAMES } from './films/ac3/P1';
 import { P2, P2_FRAMES } from './films/ac3/P2';
 import { P3, P3_FRAMES } from './films/ac3/P3';
@@ -258,6 +259,9 @@ export const Root = () => (
     <Composition id="S8" component={S8} durationInFrames={S8_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="S9" component={S9} durationInFrames={S9_FRAMES} fps={FPS} width={1080} height={1920} />
     {/* SHORTS */}
+    <Composition id="LookA" component={LookA} durationInFrames={150} fps={FPS} width={W} height={H} />
+    <Composition id="LookB" component={LookB} durationInFrames={150} fps={FPS} width={W} height={H} />
+    <Composition id="LookC" component={LookC} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="PThumb" component={PThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="BThumb" component={BThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="AThumb" component={AThumb} durationInFrames={1} fps={FPS} width={W} height={H} />

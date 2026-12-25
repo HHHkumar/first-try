@@ -1,0 +1,975 @@
+1
+00:00:00,667 --> 00:00:04,207
+Here is a circuit that seems to break arithmetic.
+
+2
+00:00:04,227 --> 00:00:07,847
+A resistor and a coil, connected one after the other,
+
+3
+00:00:07,867 --> 00:00:09,847
+on an alternating supply.
+
+4
+00:00:09,867 --> 00:00:12,327
+Put a voltmeter across the resistor.
+
+5
+00:00:12,347 --> 00:00:14,327
+It reads sixty volts.
+
+6
+00:00:14,347 --> 00:00:15,927
+Put it across the coil.
+
+7
+00:00:15,947 --> 00:00:17,287
+Eighty volts.
+
+8
+00:00:17,307 --> 00:00:19,967
+Now put the meter across both together.
+
+9
+00:00:19,987 --> 00:00:22,167
+You would expect a hundred and forty.
+
+10
+00:00:22,187 --> 00:00:24,247
+It reads one hundred.
+
+11
+00:00:24,267 --> 00:00:25,607
+Nothing is broken.
+
+12
+00:00:25,627 --> 00:00:28,087
+The meters are right, all three of them.
+
+13
+00:00:28,107 --> 00:00:31,167
+The trouble is that these are alternating voltages,
+
+14
+00:00:31,187 --> 00:00:34,487
+and in the last video we saw that a coil's voltage is
+
+15
+00:00:34,507 --> 00:00:36,487
+out of step with a resistor's.
+
+16
+00:00:36,507 --> 00:00:39,607
+The two reach their peaks at different moments.
+
+17
+00:00:39,627 --> 00:00:42,657
+When one is at its crest, the other is passing through
+
+18
+00:00:42,867 --> 00:00:43,287
+zero.
+
+19
+00:00:43,307 --> 00:00:45,394
+So they never add up in full.
+
+20
+00:00:45,414 --> 00:00:48,607
+To add voltages like these, we need a way to keep track
+
+21
+00:00:48,627 --> 00:00:51,847
+of two things at once: how big each wave is,
+
+22
+00:00:51,867 --> 00:00:53,367
+and when it peaks.
+
+23
+00:00:53,387 --> 00:00:56,327
+In this video we meet the tool that does it.
+
+24
+00:00:56,347 --> 00:00:58,780
+It turns every wave into an arrow,
+
+25
+00:00:58,800 --> 00:01:01,777
+and it turns this puzzle into a triangle.
+
+26
+00:01:03,133 --> 00:01:05,443
+Go back to where the sine wave came from.
+
+27
+00:01:05,853 --> 00:01:07,913
+In the first video of this series,
+
+28
+00:01:07,933 --> 00:01:11,073
+we watched a loop turning in a magnetic field,
+
+29
+00:01:11,093 --> 00:01:14,313
+and we plotted the height of one point on it as time went
+
+30
+00:01:14,333 --> 00:01:15,043
+by.
+
+31
+00:01:15,213 --> 00:01:16,483
+Out came the wave.
+
+32
+00:01:16,973 --> 00:01:18,643
+So strip the picture down.
+
+33
+00:01:18,893 --> 00:01:20,843
+Forget the loop and the magnet.
+
+34
+00:01:20,893 --> 00:01:24,473
+Keep only an arrow, turning at a steady rate about one
+
+35
+00:01:24,493 --> 00:01:25,043
+end.
+
+36
+00:01:25,453 --> 00:01:27,043
+Watch the height of its tip.
+
+37
+00:01:27,373 --> 00:01:30,553
+It rises, falls, goes negative,
+
+38
+00:01:30,573 --> 00:01:31,803
+and returns.
+
+39
+00:01:32,013 --> 00:01:36,443
+One full turn of the arrow is one full cycle of the wave.
+
+40
+00:01:36,573 --> 00:01:39,283
+Everything about the wave is there in the arrow.
+
+41
+00:01:39,613 --> 00:01:42,273
+The length of the arrow is the height of the wave:
+
+42
+00:01:42,293 --> 00:01:43,043
+its peak.
+
+43
+00:01:43,373 --> 00:01:46,163
+How fast the arrow turns is the frequency.
+
+44
+00:01:46,413 --> 00:01:49,833
+And the angle the arrow starts from decides when the wave
+
+45
+00:01:49,853 --> 00:01:51,123
+reaches its crest.
+
+46
+00:01:51,933 --> 00:01:54,713
+Now draw a second arrow on the same pivot,
+
+47
+00:01:54,733 --> 00:01:57,113
+a quarter of a turn behind the first,
+
+48
+00:01:57,133 --> 00:01:59,033
+and let them turn together.
+
+49
+00:01:59,053 --> 00:02:02,713
+The second wave comes out a quarter of a cycle late.
+
+50
+00:02:02,733 --> 00:02:06,323
+The gap in timing between two waves is simply the angle
+
+51
+00:02:06,493 --> 00:02:08,153
+between their two arrows.
+
+52
+00:02:08,173 --> 00:02:10,313
+That is why, from the very beginning,
+
+53
+00:02:10,333 --> 00:02:12,803
+we have measured phase in degrees.
+
+54
+00:02:14,167 --> 00:02:16,477
+Here is the step that makes this useful.
+
+55
+00:02:16,887 --> 00:02:21,587
+In any one circuit, every voltage and every current alternates
+
+56
+00:02:21,607 --> 00:02:23,587
+at the same frequency.
+
+57
+00:02:23,607 --> 00:02:26,707
+So all of their arrows turn at the same rate.
+
+58
+00:02:26,727 --> 00:02:29,947
+They go round together, like the spokes of a wheel.
+
+59
+00:02:29,967 --> 00:02:32,707
+The angles between them never change.
+
+60
+00:02:32,727 --> 00:02:35,517
+So we do not need to watch them turn.
+
+61
+00:02:35,607 --> 00:02:37,547
+Imagine riding round with them.
+
+62
+00:02:37,567 --> 00:02:40,707
+From there, every arrow stands still.
+
+63
+00:02:40,727 --> 00:02:43,107
+What is left is a simple drawing:
+
+64
+00:02:43,127 --> 00:02:46,707
+a few arrows, each with a length and a direction.
+
+65
+00:02:46,727 --> 00:02:48,707
+The length says how big.
+
+66
+00:02:48,727 --> 00:02:50,947
+The direction says when.
+
+67
+00:02:50,967 --> 00:02:54,107
+An arrow used like this is called a phasor.
+
+68
+00:02:54,127 --> 00:02:57,267
+And a drawing of them is a phasor diagram.
+
+69
+00:02:57,287 --> 00:03:00,120
+The idea was set out in eighteen ninety-three,
+
+70
+00:03:00,140 --> 00:03:03,294
+at a congress of electrical engineers in Chicago,
+
+71
+00:03:03,314 --> 00:03:05,747
+by Charles Proteus Steinmetz.
+
+72
+00:03:05,767 --> 00:03:09,027
+He had arrived in America four years earlier as a penniless
+
+73
+00:03:09,047 --> 00:03:10,814
+refugee from Germany.
+
+74
+00:03:10,834 --> 00:03:13,827
+In the same year an American, Arthur Kennelly,
+
+75
+00:03:13,847 --> 00:03:15,667
+published the same idea.
+
+76
+00:03:15,687 --> 00:03:18,947
+Until then, working out an alternating current circuit
+
+77
+00:03:18,967 --> 00:03:22,840
+meant wrestling with waves and the mathematics of change.
+
+78
+00:03:22,860 --> 00:03:26,867
+After them, it meant drawing arrows and measuring a triangle.
+
+79
+00:03:26,887 --> 00:03:31,027
+A problem in calculus had become a problem in algebra.
+
+80
+00:03:31,047 --> 00:03:33,187
+One convention before we go on.
+
+81
+00:03:33,207 --> 00:03:37,267
+We draw each arrow with a length equal to the RMS value,
+
+82
+00:03:37,287 --> 00:03:40,957
+not the peak, because RMS is what our meters read.
+
+83
+00:03:42,300 --> 00:03:45,930
+Now put last video's results into this new language.
+
+84
+00:03:46,060 --> 00:03:49,770
+For a resistor, voltage and current are in step.
+
+85
+00:03:49,900 --> 00:03:52,370
+So their two arrows point the same way.
+
+86
+00:03:52,620 --> 00:03:56,120
+For a coil, the current lags the voltage by a quarter
+
+87
+00:03:56,140 --> 00:03:57,210
+of a cycle.
+
+88
+00:03:57,340 --> 00:04:00,760
+So the voltage arrow points a quarter turn ahead of the
+
+89
+00:04:00,780 --> 00:04:01,650
+current arrow.
+
+90
+00:04:01,980 --> 00:04:03,370
+Ninety degrees ahead.
+
+91
+00:04:03,420 --> 00:04:06,130
+For a capacitor, it is the other way round.
+
+92
+00:04:06,220 --> 00:04:09,640
+The voltage arrow points ninety degrees behind the current
+
+93
+00:04:09,660 --> 00:04:10,290
+arrow.
+
+94
+00:04:10,380 --> 00:04:11,490
+And the lengths?
+
+95
+00:04:11,580 --> 00:04:14,720
+Ohm's law still gives them, with reactance standing in
+
+96
+00:04:14,740 --> 00:04:16,730
+for resistance where it is needed.
+
+97
+00:04:16,780 --> 00:04:19,880
+The voltage across a resistor is the current times the
+
+98
+00:04:19,900 --> 00:04:20,770
+resistance.
+
+99
+00:04:21,100 --> 00:04:24,610
+Across a coil, the current times its reactance.
+
+100
+00:04:24,700 --> 00:04:28,410
+Across a capacitor, the current times its reactance.
+
+101
+00:04:28,460 --> 00:04:29,970
+That is all we need.
+
+102
+00:04:31,333 --> 00:04:32,443
+Back to the puzzle.
+
+103
+00:04:32,933 --> 00:04:35,563
+A resistor and a coil in series.
+
+104
+00:04:35,973 --> 00:04:39,153
+Because they are in series, the same current flows through
+
+105
+00:04:39,173 --> 00:04:39,923
+both.
+
+106
+00:04:40,053 --> 00:04:43,313
+So start with the current, and draw its arrow pointing
+
+107
+00:04:43,333 --> 00:04:44,123
+to the right.
+
+108
+00:04:44,453 --> 00:04:46,683
+Everything else is measured from it.
+
+109
+00:04:47,173 --> 00:04:50,273
+The resistor's voltage is in step with the current.
+
+110
+00:04:50,293 --> 00:04:52,843
+So its arrow also points to the right.
+
+111
+00:04:53,173 --> 00:04:54,443
+Sixty volts long.
+
+112
+00:04:54,933 --> 00:04:58,443
+The coil's voltage is a quarter turn ahead of the current.
+
+113
+00:04:58,613 --> 00:05:01,083
+So its arrow points straight up.
+
+114
+00:05:01,333 --> 00:05:02,523
+Eighty volts long.
+
+115
+00:05:02,933 --> 00:05:04,203
+Now add them.
+
+116
+00:05:04,293 --> 00:05:07,153
+And arrows are not added like plain numbers.
+
+117
+00:05:07,173 --> 00:05:09,283
+They are added tip to tail.
+
+118
+00:05:09,413 --> 00:05:12,923
+Put the start of the second arrow at the tip of the first.
+
+119
+00:05:13,013 --> 00:05:15,873
+The total is the arrow from the very beginning to the
+
+120
+00:05:15,893 --> 00:05:17,003
+very end.
+
+121
+00:05:17,173 --> 00:05:18,123
+Look at the shape.
+
+122
+00:05:18,373 --> 00:05:22,553
+A right-angled triangle, with sides of sixty and eighty.
+
+123
+00:05:22,573 --> 00:05:25,553
+And you may remember the rule for such a triangle:
+
+124
+00:05:25,573 --> 00:05:28,153
+square the two short sides, add them,
+
+125
+00:05:28,173 --> 00:05:29,483
+and take the square root.
+
+126
+00:05:29,893 --> 00:05:32,713
+Sixty squared is three thousand six hundred.
+
+127
+00:05:32,733 --> 00:05:35,403
+Eighty squared is six thousand four hundred.
+
+128
+00:05:35,453 --> 00:05:37,233
+Together, ten thousand.
+
+129
+00:05:37,253 --> 00:05:40,593
+And the square root of ten thousand is one hundred.
+
+130
+00:05:40,613 --> 00:05:42,113
+One hundred volts.
+
+131
+00:05:42,133 --> 00:05:43,883
+Exactly what the meter said.
+
+132
+00:05:44,213 --> 00:05:47,553
+It is the same reason that walking three kilometres east
+
+133
+00:05:47,573 --> 00:05:50,993
+and then four kilometres north leaves you five kilometres
+
+134
+00:05:51,013 --> 00:05:52,843
+from home, not seven.
+
+135
+00:05:54,200 --> 00:05:57,470
+Now divide every side of that triangle by the current.
+
+136
+00:05:57,800 --> 00:05:59,950
+Suppose the current is two amperes.
+
+137
+00:06:00,280 --> 00:06:04,060
+Sixty volts divided by two amperes is thirty ohms:
+
+138
+00:06:04,080 --> 00:06:05,070
+the resistance.
+
+139
+00:06:05,400 --> 00:06:09,020
+Eighty volts divided by two amperes is forty ohms:
+
+140
+00:06:09,040 --> 00:06:10,630
+the reactance of the coil.
+
+141
+00:06:10,680 --> 00:06:14,420
+And the long side, a hundred volts divided by two amperes,
+
+142
+00:06:14,440 --> 00:06:15,910
+is fifty ohms.
+
+143
+00:06:16,040 --> 00:06:19,300
+That fifty ohms is the total opposition of the circuit
+
+144
+00:06:19,320 --> 00:06:20,670
+to alternating current.
+
+145
+00:06:20,920 --> 00:06:24,030
+It is not resistance, and it is not reactance.
+
+146
+00:06:24,280 --> 00:06:26,990
+It is the two combined, at right angles.
+
+147
+00:06:27,240 --> 00:06:29,870
+It has its own name: impedance.
+
+148
+00:06:30,120 --> 00:06:32,110
+Its symbol is the letter Z.
+
+149
+00:06:32,360 --> 00:06:36,340
+The word was coined in eighteen eighty-six by Oliver Heaviside,
+
+150
+00:06:36,360 --> 00:06:39,060
+the self-taught English engineer who gave us much of the
+
+151
+00:06:39,080 --> 00:06:40,270
+language of circuits.
+
+152
+00:06:40,520 --> 00:06:43,710
+Impedance is the square root of the resistance squared
+
+153
+00:06:43,800 --> 00:06:45,390
+plus the reactance squared.
+
+154
+00:06:45,640 --> 00:06:49,540
+And with it, Ohm's law works again for alternating current:
+
+155
+00:06:49,560 --> 00:06:52,750
+voltage equals current times impedance.
+
+156
+00:06:52,920 --> 00:06:55,230
+The triangle tells us one more thing.
+
+157
+00:06:55,320 --> 00:06:58,510
+The angle at its corner is the phase angle between the
+
+158
+00:06:58,560 --> 00:07:00,660
+supply voltage and the current.
+
+159
+00:07:00,680 --> 00:07:03,060
+Here it is about fifty-three degrees.
+
+160
+00:07:03,080 --> 00:07:06,380
+The current is not in step, as in a pure resistor,
+
+161
+00:07:06,400 --> 00:07:08,527
+and not a full quarter cycle behind,
+
+162
+00:07:08,547 --> 00:07:09,980
+as in a pure coil.
+
+163
+00:07:10,000 --> 00:07:13,540
+It is somewhere in between, and the triangle says exactly
+
+164
+00:07:13,560 --> 00:07:14,190
+where.
+
+165
+00:07:15,567 --> 00:07:18,707
+Now add a capacitor to the same circuit.
+
+166
+00:07:18,727 --> 00:07:22,437
+Its voltage arrow points a quarter turn behind the current:
+
+167
+00:07:22,487 --> 00:07:23,547
+straight down.
+
+168
+00:07:23,567 --> 00:07:25,867
+The coil's points straight up.
+
+169
+00:07:25,887 --> 00:07:28,667
+They are in exactly opposite directions.
+
+170
+00:07:28,687 --> 00:07:31,467
+So instead of adding, they subtract.
+
+171
+00:07:31,487 --> 00:07:34,427
+Take a circuit with a resistance of forty ohms,
+
+172
+00:07:34,447 --> 00:07:37,107
+a coil with a reactance of forty ohms,
+
+173
+00:07:37,127 --> 00:07:40,427
+and a capacitor with a reactance of ten ohms.
+
+174
+00:07:40,447 --> 00:07:43,547
+The coil's forty, less the capacitor's ten,
+
+175
+00:07:43,567 --> 00:07:46,507
+leaves a net reactance of thirty ohms.
+
+176
+00:07:46,527 --> 00:07:49,307
+And forty and thirty, at right angles,
+
+177
+00:07:49,327 --> 00:07:51,637
+make an impedance of fifty.
+
+178
+00:07:51,687 --> 00:07:53,387
+Notice something odd.
+
+179
+00:07:53,407 --> 00:07:56,667
+Adding a component has made the reactance smaller.
+
+180
+00:07:56,687 --> 00:08:00,827
+A coil and a capacitor in series work against each other.
+
+181
+00:08:00,847 --> 00:08:04,267
+At every instant, when the coil is taking energy in,
+
+182
+00:08:04,287 --> 00:08:06,747
+the capacitor is giving it out.
+
+183
+00:08:06,767 --> 00:08:10,427
+And what if the two reactances were exactly equal?
+
+184
+00:08:10,447 --> 00:08:12,934
+Then they would cancel completely.
+
+185
+00:08:12,954 --> 00:08:15,227
+The triangle would collapse flat.
+
+186
+00:08:15,247 --> 00:08:17,974
+The impedance would be the resistance alone,
+
+187
+00:08:17,994 --> 00:08:20,997
+and the current would be as large as it could possibly
+
+188
+00:08:21,207 --> 00:08:21,627
+be.
+
+189
+00:08:21,647 --> 00:08:25,797
+That is resonance, and it is the subject of the next video.
+
+190
+00:08:27,167 --> 00:08:29,957
+Let us use all this on something real.
+
+191
+00:08:30,127 --> 00:08:32,757
+No real coil is a pure inductance.
+
+192
+00:08:33,007 --> 00:08:36,517
+It is wound from wire, and wire has resistance.
+
+193
+00:08:36,927 --> 00:08:40,667
+So every real coil is a resistance and an inductance in
+
+194
+00:08:40,687 --> 00:08:44,037
+series, exactly the circuit we have been drawing.
+
+195
+00:08:44,207 --> 00:08:45,717
+Take an electromagnet.
+
+196
+00:08:45,807 --> 00:08:48,747
+Its winding has a resistance of twelve ohms,
+
+197
+00:08:48,767 --> 00:08:52,037
+and an inductance of fifty-one thousandths of a henry.
+
+198
+00:08:52,527 --> 00:08:55,387
+Connect it to the mains: two hundred and thirty volts,
+
+199
+00:08:55,407 --> 00:08:56,837
+at fifty hertz.
+
+200
+00:08:57,007 --> 00:08:58,717
+First the reactance.
+
+201
+00:08:58,847 --> 00:09:01,797
+Two pi, times fifty, times the inductance,
+
+202
+00:09:01,887 --> 00:09:03,797
+comes to sixteen ohms.
+
+203
+00:09:03,967 --> 00:09:05,157
+Then the impedance.
+
+204
+00:09:05,487 --> 00:09:08,147
+Twelve squared is a hundred and forty-four.
+
+205
+00:09:08,167 --> 00:09:10,677
+Sixteen squared is two hundred and fifty-six.
+
+206
+00:09:10,927 --> 00:09:12,787
+Together, four hundred.
+
+207
+00:09:12,807 --> 00:09:15,187
+The square root is twenty ohms.
+
+208
+00:09:15,207 --> 00:09:18,187
+So the current is two hundred and thirty volts divided
+
+209
+00:09:18,207 --> 00:09:21,637
+by twenty ohms: eleven and a half amperes.
+
+210
+00:09:21,727 --> 00:09:24,517
+And it lags the voltage by fifty-three degrees.
+
+211
+00:09:25,087 --> 00:09:28,027
+Now connect the same coil to two hundred and thirty volts
+
+212
+00:09:28,047 --> 00:09:29,517
+of direct current.
+
+213
+00:09:29,647 --> 00:09:31,237
+The reactance vanishes.
+
+214
+00:09:31,567 --> 00:09:34,307
+Only the twelve ohms of resistance is left,
+
+215
+00:09:34,327 --> 00:09:37,317
+and the current rises to nineteen amperes.
+
+216
+00:09:37,487 --> 00:09:39,837
+Every bit of it makes heat.
+
+217
+00:09:40,047 --> 00:09:43,467
+This is why a transformer or a motor built for alternating
+
+218
+00:09:43,487 --> 00:09:46,667
+current must never be connected to a direct supply of
+
+219
+00:09:46,687 --> 00:09:48,077
+the same voltage.
+
+220
+00:09:48,207 --> 00:09:51,547
+On alternating current, reactance does most of the work
+
+221
+00:09:51,567 --> 00:09:53,357
+of holding the current back.
+
+222
+00:09:53,487 --> 00:09:56,747
+Take the alternation away, and only the thin resistance
+
+223
+00:09:56,767 --> 00:09:58,677
+of the wire stands in the way.
+
+224
+00:10:00,033 --> 00:10:01,543
+So let's put it together.
+
+225
+00:10:01,873 --> 00:10:05,023
+A sine wave is the height of a turning arrow.
+
+226
+00:10:05,153 --> 00:10:08,093
+The arrow's length is the size of the wave,
+
+227
+00:10:08,113 --> 00:10:10,103
+and its angle is the timing.
+
+228
+00:10:10,433 --> 00:10:13,623
+In one circuit, all the arrows turn together.
+
+229
+00:10:13,873 --> 00:10:17,063
+So we freeze them, and draw a phasor diagram.
+
+230
+00:10:17,153 --> 00:10:20,423
+A resistor's voltage arrow lies along the current.
+
+231
+00:10:20,673 --> 00:10:22,983
+A coil's is a quarter turn ahead.
+
+232
+00:10:23,313 --> 00:10:26,303
+A capacitor's is a quarter turn behind.
+
+233
+00:10:26,433 --> 00:10:29,813
+Voltages that are out of step are added as arrows,
+
+234
+00:10:29,833 --> 00:10:32,263
+tip to tail, not as plain numbers.
+
+235
+00:10:32,513 --> 00:10:35,413
+And the total opposition is the impedance:
+
+236
+00:10:35,433 --> 00:10:38,823
+resistance and reactance combined at right angles.
+
+237
+00:10:39,153 --> 00:10:42,103
+Voltage equals current times impedance.
+
+238
+00:10:42,353 --> 00:10:46,503
+We saw that a coil and a capacitor pull in opposite directions.
+
+239
+00:10:46,593 --> 00:10:49,933
+Next time, we set them exactly against each other,
+
+240
+00:10:49,953 --> 00:10:52,423
+and find out what happens when they cancel.
+
+241
+00:10:52,753 --> 00:10:56,343
+It is how a radio picks one station out of thousands.
+
+242
+00:10:56,673 --> 00:10:58,583
+Next time: resonance.
+
+243
+00:10:58,913 --> 00:11:02,333
+If this helped you see it, and not just calculate it,
+
+244
+00:11:02,353 --> 00:11:05,463
+please like, share, and subscribe to this channel.
