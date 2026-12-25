@@ -45,7 +45,7 @@ export const Trf2 = () => {
         ) : null}
         {mode === 2 ? <Ring v={s} run={-Math.cos(w)} spin={-0.25 + 0.05 * Math.sin(t * 0.4)} /> : null}
         {mode === 3 ? <Trafo t={t} second={false} on={at(frame, 23.7)} flux={at(frame, 28.6)} /> : null}
-        {mode === 4 ? <Trafo t={t} lamp={at(frame, 51.2)} /> : null}
+        {mode === 4 ? <Trafo t={t} lamp={0.25 + 0.75 * at(frame, 51.2)} /> : null}
         {mode === 5 ? <Trafo t={t} /> : null}
       </Studio>
     }>

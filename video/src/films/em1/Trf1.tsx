@@ -38,7 +38,7 @@ export const Trf1 = () => {
       <Cap opacity={span(frame, T(18.9), T(28.0))} kicker={frame < T(23.4) ? 'More turns on the second coil' : 'Take turns away'} title={frame < T(21.6) ? 'Watch the lamp' : frame < T(23.4) ? 'It grows brighter' : frame < T(24.8) ? 'Watch the lamp' : 'It fades'} />
       <Cap opacity={span(frame, T(30.3), T(35.1))} kicker="No moving parts" title={frame < T(31.9) ? 'Nothing to wear out' : 'Forty years without being touched'} />
       <Cap opacity={span(frame, T(35.3), T(42.0))} kicker="You are never far from one" title={frame < T(37.0) ? 'Near your street' : frame < T(39.2) ? 'At every substation' : 'In the charger of your phone'} />
-      <Cap opacity={span(frame, T(42.3), T(99))} kicker="Without it" title={frame < T(46.6) ? 'Electricity could not reach the next town' : 'Let us open one up'} />
+      <Cap opacity={span(frame, T(42.3), T(99))} kicker="Without it" title={frame < T(46.6) ? 'Electricity could not travel past the next town' : 'Let us open one up'} />
       <Strip frame={frame} entries={STRIP} opacity={mode === 1 ? 1 - op : 1} />
     </Film>
   );

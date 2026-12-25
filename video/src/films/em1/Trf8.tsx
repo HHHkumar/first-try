@@ -33,7 +33,7 @@ export const Trf8 = () => {
         {mode < 2 ? <Trafo t={t} w={phase} lamp={mode ? 0.45 + 0.55 * fast : 0.8} /> : null}
         {mode === 2 ? <Phone t={t} /> : null}
         {mode === 3 ? <TwoCores t={t} small={at(frame, 38.9)} /> : null}
-        {mode === 4 ? <OnBattery t={t} join={join} field={field} hot={hot} flash={flash} /> : null}
+        {mode === 4 ? <OnBattery t={t} run={0.4 * t + 3 * (t < 66.2 ? Math.max(0, t - 60.6) ** 2 / 11.2 : 2.8 + t - 66.2)} join={join} field={field} hot={hot} flash={flash} /> : null}
         {mode === 5 ? <><Wave3D x0={-9} x1={9} axis={1.9} color={FL} y={(x) => 1.9 + 1.4 * Math.sin(x * 0.9 - t * 2.2)} dep={t} n={180} /><Wave3D x0={-9} x1={9} axis={-1.6} z={0.4} color="#ff9a6c" y={() => -0.8} fill={0.3} gain={at(frame, 70.0)} n={20} dep={0} /></> : null}
       </Studio>
     }>

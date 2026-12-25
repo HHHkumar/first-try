@@ -30,15 +30,15 @@ export const Trf5 = () => {
         {mode === 2 ? <Grid t={t} hot={0} boxes={boxes} /> : null}
       </Studio>
     }>
-      {mode === 2 ? <><Mark pose={pose} p={[-5.9, -1.95, 2.2]} dy={18} size={34} color="#fff" opacity={at(frame, 48.7) * op}>step up</Mark><Mark pose={pose} p={[5.5, -1.95, 2.2]} dy={18} size={34} color="#fff" opacity={at(frame, 50.7) * op}>step down</Mark></> : null}
+      {mode === 2 ? <><Mark pose={pose} p={[-5.9, -1.95, 3.0]} dy={18} size={34} color="#fff" opacity={at(frame, 48.7) * op}>step up</Mark><Mark pose={pose} p={[5.5, -1.95, 3.0]} dy={18} size={34} color="#fff" opacity={at(frame, 50.7) * op}>step down</Mark></> : null}
       <Glass opacity={mode === 1 ? span(frame, T(10.8), T(43.6)) : 0}>
         <Num label="Sent at" value={second ? (frame < T(28.4) ? '…' : '100,000') : '10,000'} unit="V" color={INK.v} />
         <Num label="Current" value={second ? (frame < T(31.3) ? '…' : '10') : frame < T(13.3) ? '…' : '100'} unit="A" color={INK.i} />
         <Num label="Lost as heat" value={second ? (frame < T(34.6) ? '…' : '1,000') : frame < T(21.8) ? '…' : '100,000'} unit="W" color="#ff9a6c" />
       </Glass>
       <Cap opacity={span(frame, T(0.2), T(4.0))} kicker="Why go to all this trouble?" title={frame < T(2.1) ? 'Look at the wires' : 'Because of the heat in a wire'} />
-      <Cap opacity={span(frame, T(4.5), T(27.1))} kicker={frame < T(10.6) ? 'A town needs one million watts' : frame < T(14.9) ? 'Sent at 10,000 volts' : 'Heat = current squared × resistance'} title={frame < T(7.4) ? 'And a line must carry it' : frame < T(10.6) ? 'The line has a resistance of 10 ohms' : frame < T(13.3) ? 'How much current is that?' : frame < T(14.9) ? '100 amperes' : frame < T(18.7) ? 'So what is lost on the way?' : frame < T(23.8) ? '100 × 100 × 10 = 100,000 watts' : 'A tenth is gone before it arrives'} />
-      <Cap opacity={span(frame, T(27.5), T(43.6))} kicker={frame < T(38.6) ? 'Step it up to 100,000 volts' : 'Ten times the voltage'} title={frame < T(31.3) ? 'The current falls' : frame < T(32.6) ? 'Only 10 amperes' : frame < T(36.3) ? '10 × 10 × 10 = 1,000 watts' : frame < T(38.6) ? 'A tenth of one percent' : frame < T(40.2) ? 'In the very same wire' : 'One hundredth of the loss, in the very same wire'} />
+      <Cap opacity={span(frame, T(4.5), T(27.1))} kicker={frame < T(10.6) ? 'A town needs one million watts' : frame < T(14.9) ? 'Sent at 10,000 volts' : 'Heat = current squared × resistance'} title={frame < T(7.4) ? 'And a line must carry it' : frame < T(10.6) ? 'The line has a resistance of 10 ohms' : frame < T(13.3) ? 'How much current is that?' : frame < T(14.9) ? '100 amperes' : frame < T(18.7) ? 'So what is lost on the way?' : frame < T(23.8) ? frame < T(21.8) ? '100 × 100 × 10' : '100 × 100 × 10 = 100,000 watts' : 'A tenth is gone before it arrives'} />
+      <Cap opacity={span(frame, T(27.5), T(43.6))} kicker={frame < T(38.6) ? 'Step it up to 100,000 volts' : 'Ten times the voltage'} title={frame < T(31.3) ? 'The current falls' : frame < T(32.6) ? 'Only 10 amperes' : frame < T(36.3) ? frame < T(34.6) ? '10 × 10 × 10' : '10 × 10 × 10 = 1,000 watts' : frame < T(38.6) ? 'A tenth of one percent' : frame < T(40.2) ? 'In the very same wire' : 'One hundredth of the loss, in the very same wire'} />
       <Cap opacity={span(frame, T(44.1), T(99))} kicker={frame < T(47.4) ? 'But nobody wants' : frame < T(53.0) ? 'So the voltage is stepped up at the station' : 'High to travel'} title={frame < T(47.4) ? '100,000 volts in the kitchen' : frame < T(50.5) ? 'For the long journey' : frame < T(53.0) ? 'And stepped down near your home' : frame < T(54.2) ? 'Little current, little heat' : 'Low to use'} />
       <Strip frame={frame} entries={STRIP} already={[0]} />
     </Film>
