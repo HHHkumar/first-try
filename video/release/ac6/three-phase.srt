@@ -1,0 +1,823 @@
+1
+00:00:00,667 --> 00:00:02,647
+Next time you pass a power line,
+
+2
+00:00:02,667 --> 00:00:04,017
+count the wires.
+
+3
+00:00:04,107 --> 00:00:06,737
+Leave out the thin one along the very top.
+
+4
+00:00:06,827 --> 00:00:08,817
+That one is there to catch lightning.
+
+5
+00:00:09,307 --> 00:00:12,377
+Count the thick ones, hanging from their insulators.
+
+6
+00:00:12,427 --> 00:00:13,697
+You will find three.
+
+7
+00:00:13,947 --> 00:00:14,887
+Or six.
+
+8
+00:00:14,907 --> 00:00:15,697
+Or twelve.
+
+9
+00:00:16,107 --> 00:00:18,897
+Almost always a multiple of three.
+
+10
+00:00:19,067 --> 00:00:22,217
+It is the same in nearly every country on Earth.
+
+11
+00:00:22,347 --> 00:00:26,737
+A lamp needs only two wires, one in and one out.
+
+12
+00:00:26,907 --> 00:00:30,327
+So why does the whole world send its electricity along
+
+13
+00:00:30,347 --> 00:00:31,217
+three?
+
+14
+00:00:31,387 --> 00:00:35,217
+The answer is one of the most elegant ideas in engineering.
+
+15
+00:00:35,627 --> 00:00:38,057
+It halves the metal in the wires.
+
+16
+00:00:38,107 --> 00:00:40,777
+It delivers power without a flicker.
+
+17
+00:00:40,907 --> 00:00:44,727
+And it makes a magnetic field that turns by itself,
+
+18
+00:00:44,747 --> 00:00:46,577
+with nothing moving at all.
+
+19
+00:00:47,933 --> 00:00:49,753
+Go back to the generator.
+
+20
+00:00:49,773 --> 00:00:52,313
+One loop, turning in a magnetic field,
+
+21
+00:00:52,333 --> 00:00:53,873
+gives one wave.
+
+22
+00:00:53,893 --> 00:00:57,593
+But look how much empty space there is around that loop.
+
+23
+00:00:57,613 --> 00:01:00,313
+So add a second one on the same shaft,
+
+24
+00:01:00,333 --> 00:01:02,633
+a third of a turn behind the first.
+
+25
+00:01:02,653 --> 00:01:06,073
+And a third, another third of a turn behind that.
+
+26
+00:01:06,093 --> 00:01:07,193
+One shaft.
+
+27
+00:01:07,213 --> 00:01:08,313
+One magnet.
+
+28
+00:01:08,333 --> 00:01:09,433
+Three loops.
+
+29
+00:01:09,453 --> 00:01:12,873
+And out come three waves, identical in shape,
+
+30
+00:01:12,893 --> 00:01:15,673
+each a third of a cycle behind the last.
+
+31
+00:01:15,693 --> 00:01:17,833
+A hundred and twenty degrees.
+
+32
+00:01:17,853 --> 00:01:21,193
+Engineers call them phases, and in India you will often
+
+33
+00:01:21,213 --> 00:01:25,073
+see them named by colour: red, yellow and blue.
+
+34
+00:01:25,093 --> 00:01:27,833
+As arrows, they are three equal spokes,
+
+35
+00:01:27,853 --> 00:01:30,393
+evenly spaced, turning together.
+
+36
+00:01:30,413 --> 00:01:32,233
+At the first video of this series,
+
+37
+00:01:32,253 --> 00:01:35,753
+we said that phase was the secret of the system that carries
+
+38
+00:01:35,773 --> 00:01:38,083
+power across every country.
+
+39
+00:01:38,133 --> 00:01:39,123
+This is it.
+
+40
+00:01:40,467 --> 00:01:43,167
+Each of those loops could feed its own lamp,
+
+41
+00:01:43,187 --> 00:01:45,247
+with its own pair of wires.
+
+42
+00:01:45,267 --> 00:01:47,727
+Three circuits, six wires.
+
+43
+00:01:47,747 --> 00:01:50,394
+Now bring the three return wires together,
+
+44
+00:01:50,414 --> 00:01:51,927
+and make them one.
+
+45
+00:01:51,947 --> 00:01:54,727
+What current does that shared wire carry?
+
+46
+00:01:54,747 --> 00:01:57,487
+Add the three arrows, tip to tail.
+
+47
+00:01:57,507 --> 00:01:59,167
+The first goes out.
+
+48
+00:01:59,187 --> 00:02:01,087
+The second turns back.
+
+49
+00:02:01,107 --> 00:02:04,927
+And the third comes home, exactly to where we started.
+
+50
+00:02:04,947 --> 00:02:06,687
+A closed triangle.
+
+51
+00:02:06,707 --> 00:02:08,487
+The total is zero.
+
+52
+00:02:08,507 --> 00:02:10,727
+And it is zero not just on average,
+
+53
+00:02:10,747 --> 00:02:13,257
+but at every single instant.
+
+54
+00:02:13,307 --> 00:02:15,647
+Whenever one phase is pushing current out,
+
+55
+00:02:15,667 --> 00:02:18,007
+the others are taking it back.
+
+56
+00:02:18,027 --> 00:02:20,020
+So if the three lamps are the same,
+
+57
+00:02:20,040 --> 00:02:22,314
+the return wire carries nothing.
+
+58
+00:02:22,334 --> 00:02:25,767
+And a wire that carries nothing can be taken away.
+
+59
+00:02:25,787 --> 00:02:27,887
+Six wires have become three.
+
+60
+00:02:27,907 --> 00:02:30,527
+The same power, with half the metal.
+
+61
+00:02:30,547 --> 00:02:33,327
+Over a line hundreds of kilometres long,
+
+62
+00:02:33,347 --> 00:02:35,337
+that is an enormous saving.
+
+63
+00:02:36,700 --> 00:02:39,090
+Last time, we left a problem.
+
+64
+00:02:39,260 --> 00:02:42,960
+On a single pair of wires, the power swells and fades
+
+65
+00:02:42,980 --> 00:02:45,410
+a hundred times every second.
+
+66
+00:02:45,580 --> 00:02:49,290
+Now take three phases, and draw the power in each.
+
+67
+00:02:49,420 --> 00:02:53,090
+Three sets of hills, each a third of a cycle apart.
+
+68
+00:02:53,420 --> 00:02:54,730
+Add them together.
+
+69
+00:02:54,860 --> 00:02:57,810
+Where one falls, another is rising.
+
+70
+00:02:57,900 --> 00:03:01,130
+The hills of one fill in the valleys of the others.
+
+71
+00:03:01,180 --> 00:03:04,280
+And when you work it out, the total does not ripple at
+
+72
+00:03:04,300 --> 00:03:04,770
+all.
+
+73
+00:03:05,020 --> 00:03:06,890
+It is perfectly flat.
+
+74
+00:03:07,020 --> 00:03:10,370
+Three pulsing supplies make one steady flow.
+
+75
+00:03:10,700 --> 00:03:12,890
+For a lamp it hardly matters.
+
+76
+00:03:12,940 --> 00:03:16,360
+But for a large motor, driving a pump or a mill,
+
+77
+00:03:16,380 --> 00:03:18,090
+it matters very much.
+
+78
+00:03:18,140 --> 00:03:20,610
+The push on the shaft never fades.
+
+79
+00:03:20,700 --> 00:03:22,330
+It simply turns.
+
+80
+00:03:22,380 --> 00:03:24,290
+You know the feeling from a bicycle.
+
+81
+00:03:24,380 --> 00:03:27,170
+One pedal gives a push, then a gap.
+
+82
+00:03:27,260 --> 00:03:28,290
+Two are better.
+
+83
+00:03:28,460 --> 00:03:32,120
+And three, evenly spaced, would never leave you a gap
+
+84
+00:03:32,140 --> 00:03:32,930
+at all.
+
+85
+00:03:34,267 --> 00:03:37,217
+And now the most beautiful part.
+
+86
+00:03:37,387 --> 00:03:41,337
+Set three coils in a ring, a third of a turn apart.
+
+87
+00:03:41,467 --> 00:03:44,177
+Feed each one from a different phase.
+
+88
+00:03:44,347 --> 00:03:48,287
+Each coil's magnetic field simply grows and shrinks along
+
+89
+00:03:48,307 --> 00:03:49,457
+its own line.
+
+90
+00:03:49,547 --> 00:03:50,777
+Nothing moves.
+
+91
+00:03:50,907 --> 00:03:52,897
+But they do not peak together.
+
+92
+00:03:53,067 --> 00:03:56,327
+Red peaks first, then yellow, then blue,
+
+93
+00:03:56,347 --> 00:03:57,537
+then red again.
+
+94
+00:03:57,707 --> 00:04:01,697
+Add the three fields, and the total never changes in strength.
+
+95
+00:04:01,787 --> 00:04:03,057
+It turns.
+
+96
+00:04:03,227 --> 00:04:07,617
+Round and round, smoothly, once in every cycle.
+
+97
+00:04:07,787 --> 00:04:10,017
+Put a cage of metal bars in the middle.
+
+98
+00:04:10,347 --> 00:04:13,727
+The turning field sweeps across it and induces currents
+
+99
+00:04:13,747 --> 00:04:17,287
+in it, and those currents drag the cage round after the
+
+100
+00:04:17,307 --> 00:04:17,857
+field.
+
+101
+00:04:18,267 --> 00:04:20,457
+That is an induction motor.
+
+102
+00:04:20,587 --> 00:04:21,607
+No brushes.
+
+103
+00:04:21,627 --> 00:04:22,697
+No magnets.
+
+104
+00:04:22,747 --> 00:04:25,257
+No connection to the turning part at all.
+
+105
+00:04:25,467 --> 00:04:29,087
+In Italy, Galileo Ferraris built a small machine around
+
+106
+00:04:29,107 --> 00:04:32,007
+a turning field in eighteen eighty-five.
+
+107
+00:04:32,027 --> 00:04:36,047
+Nikola Tesla patented his motors in eighteen eighty-eight.
+
+108
+00:04:36,067 --> 00:04:38,977
+Their early machines mostly used two phases.
+
+109
+00:04:39,307 --> 00:04:41,927
+And in eighteen eighty-nine, in Berlin,
+
+110
+00:04:41,947 --> 00:04:46,247
+Mikhail Dolivo-Dobrovolsky of the firm AEG built one with
+
+111
+00:04:46,267 --> 00:04:49,337
+three, very much like the motors we use today.
+
+112
+00:04:49,467 --> 00:04:52,527
+A great deal of the world's electricity still goes into
+
+113
+00:04:52,547 --> 00:04:53,857
+motors like these.
+
+114
+00:04:55,200 --> 00:04:58,150
+There are two ways to join three phases together.
+
+115
+00:04:58,640 --> 00:05:01,380
+Join one end of each at a common point,
+
+116
+00:05:01,400 --> 00:05:02,870
+and you have a star.
+
+117
+00:05:03,040 --> 00:05:05,300
+Join them end to end in a loop,
+
+118
+00:05:05,320 --> 00:05:06,910
+and you have a triangle.
+
+119
+00:05:07,040 --> 00:05:10,550
+Engineers call it a delta, after the Greek letter.
+
+120
+00:05:10,720 --> 00:05:12,710
+The star has a useful trick.
+
+121
+00:05:12,960 --> 00:05:15,500
+Its centre can carry a fourth wire,
+
+122
+00:05:15,520 --> 00:05:16,910
+called the neutral.
+
+123
+00:05:17,040 --> 00:05:19,670
+Now you have a choice of two voltages.
+
+124
+00:05:19,760 --> 00:05:21,940
+From any one phase to the neutral,
+
+125
+00:05:21,960 --> 00:05:24,220
+you get two hundred and thirty volts.
+
+126
+00:05:24,240 --> 00:05:27,190
+But from one phase to another, you get more.
+
+127
+00:05:27,280 --> 00:05:30,750
+Not double, because the two are not exactly opposite.
+
+128
+00:05:30,880 --> 00:05:34,340
+Draw the two arrows, a hundred and twenty degrees apart,
+
+129
+00:05:34,360 --> 00:05:36,700
+and measure the gap between their tips.
+
+130
+00:05:36,720 --> 00:05:39,340
+It is longer by the square root of three.
+
+131
+00:05:39,360 --> 00:05:41,300
+About one point seven three.
+
+132
+00:05:41,320 --> 00:05:44,380
+Two hundred and thirty, times one point seven three,
+
+133
+00:05:44,400 --> 00:05:46,460
+is about four hundred volts.
+
+134
+00:05:46,480 --> 00:05:49,660
+So one set of four wires can run your lamp on two hundred
+
+135
+00:05:49,680 --> 00:05:53,110
+and thirty, and a workshop motor on four hundred.
+
+136
+00:05:54,467 --> 00:05:56,617
+Follow those wires to your street.
+
+137
+00:05:56,947 --> 00:06:00,367
+A small transformer there takes in three phases at high
+
+138
+00:06:00,387 --> 00:06:03,247
+voltage, and gives out four wires:
+
+139
+00:06:03,267 --> 00:06:05,017
+three phases and a neutral.
+
+140
+00:06:05,507 --> 00:06:07,817
+Most houses need only one phase.
+
+141
+00:06:08,147 --> 00:06:10,527
+So the first house is given red,
+
+142
+00:06:10,547 --> 00:06:12,847
+the next yellow, the next blue,
+
+143
+00:06:12,867 --> 00:06:14,377
+and so on down the road.
+
+144
+00:06:14,787 --> 00:06:17,367
+If everyone uses about the same amount,
+
+145
+00:06:17,387 --> 00:06:19,567
+the three stay nearly balanced,
+
+146
+00:06:19,587 --> 00:06:21,977
+and the neutral carries very little.
+
+147
+00:06:22,307 --> 00:06:24,977
+This explains something you may have noticed.
+
+148
+00:06:25,107 --> 00:06:27,407
+Sometimes your house goes dark,
+
+149
+00:06:27,427 --> 00:06:29,497
+while the neighbour's lights stay on.
+
+150
+00:06:29,667 --> 00:06:32,687
+Often it is because only one phase has failed,
+
+151
+00:06:32,707 --> 00:06:34,617
+and your neighbour is on another.
+
+152
+00:06:34,787 --> 00:06:37,417
+The neutral matters more than it seems.
+
+153
+00:06:37,587 --> 00:06:40,767
+If it breaks while the houses are drawing different amounts,
+
+154
+00:06:40,787 --> 00:06:43,617
+the voltages are no longer held in place.
+
+155
+00:06:43,747 --> 00:06:47,697
+Some houses get too little, and some get far too much.
+
+156
+00:06:47,827 --> 00:06:50,377
+That can destroy everything plugged in.
+
+157
+00:06:50,467 --> 00:06:53,977
+It is one of the most serious faults on a street supply.
+
+158
+00:06:55,333 --> 00:06:58,553
+How much power does a three-phase motor take?
+
+159
+00:06:58,573 --> 00:07:01,393
+Three phases, each with its own voltage,
+
+160
+00:07:01,413 --> 00:07:03,363
+current and power factor.
+
+161
+00:07:03,493 --> 00:07:05,873
+Written with the voltage between two lines,
+
+162
+00:07:05,893 --> 00:07:07,953
+which is what a meter usually reads,
+
+163
+00:07:07,973 --> 00:07:09,243
+it comes to this.
+
+164
+00:07:09,333 --> 00:07:12,153
+The square root of three, times the voltage,
+
+165
+00:07:12,173 --> 00:07:14,523
+times the current, times the power factor.
+
+166
+00:07:14,853 --> 00:07:18,193
+A motor on four hundred volts, drawing ten amperes,
+
+167
+00:07:18,213 --> 00:07:20,713
+with a power factor of zero point eight,
+
+168
+00:07:20,733 --> 00:07:23,003
+takes about five and a half kilowatts.
+
+169
+00:07:23,573 --> 00:07:26,603
+The world was convinced in a single summer.
+
+170
+00:07:26,933 --> 00:07:30,753
+In eighteen ninety-one, Frankfurt in Germany held an electrical
+
+171
+00:07:30,773 --> 00:07:31,563
+exhibition.
+
+172
+00:07:31,813 --> 00:07:34,673
+The engineers set out to light it from a waterfall at
+
+173
+00:07:34,693 --> 00:07:38,193
+Lauffen, a hundred and seventy-five kilometres away,
+
+174
+00:07:38,213 --> 00:07:39,963
+along three thin wires.
+
+175
+00:07:40,293 --> 00:07:42,523
+Many people doubted it could be done.
+
+176
+00:07:42,613 --> 00:07:43,603
+It worked.
+
+177
+00:07:43,653 --> 00:07:46,353
+About three quarters of the power that left the river
+
+178
+00:07:46,373 --> 00:07:47,323
+arrived.
+
+179
+00:07:47,413 --> 00:07:50,993
+Rows of lamps lit up, and a motor pumped water for an
+
+180
+00:07:51,013 --> 00:07:52,563
+artificial waterfall.
+
+181
+00:07:52,613 --> 00:07:57,083
+A waterfall in Frankfurt, driven by a waterfall in Lauffen.
+
+182
+00:07:57,173 --> 00:08:00,283
+Almost every power grid built since has followed that
+
+183
+00:08:00,333 --> 00:08:01,003
+pattern.
+
+184
+00:08:02,367 --> 00:08:04,077
+So let's put it together.
+
+185
+00:08:04,207 --> 00:08:06,987
+Three phases are three equal waves,
+
+186
+00:08:07,007 --> 00:08:08,917
+a third of a cycle apart.
+
+187
+00:08:09,007 --> 00:08:12,027
+Added together, balanced currents cancel,
+
+188
+00:08:12,047 --> 00:08:13,837
+so the return wire can go.
+
+189
+00:08:13,887 --> 00:08:16,117
+Half the metal, for the same power.
+
+190
+00:08:16,367 --> 00:08:18,837
+The total power is perfectly steady.
+
+191
+00:08:19,007 --> 00:08:22,827
+And three coils, fed in turn, make a magnetic field that
+
+192
+00:08:22,847 --> 00:08:24,477
+rotates by itself.
+
+193
+00:08:24,527 --> 00:08:27,867
+In a star, the voltage between two lines is the square
+
+194
+00:08:27,887 --> 00:08:30,597
+root of three times the voltage to the neutral.
+
+195
+00:08:30,847 --> 00:08:33,627
+Two hundred and thirty becomes four hundred.
+
+196
+00:08:33,647 --> 00:08:36,397
+And with that, this series is complete.
+
+197
+00:08:36,447 --> 00:08:39,557
+We began with a current that keeps changing its mind.
+
+198
+00:08:39,727 --> 00:08:43,307
+We saw it run late in a coil and early in a capacitor.
+
+199
+00:08:43,327 --> 00:08:45,627
+We turned waves into arrows.
+
+200
+00:08:45,647 --> 00:08:48,827
+We found the one frequency where opposites cancel.
+
+201
+00:08:48,847 --> 00:08:52,027
+We learned to tell working current from idle current.
+
+202
+00:08:52,047 --> 00:08:56,307
+And we ended with three waves, holding each other in balance,
+
+203
+00:08:56,327 --> 00:08:58,477
+carrying the power of the world.
+
+204
+00:08:58,607 --> 00:09:01,437
+Tell me in the comments what you would like to see next.
+
+205
+00:09:01,487 --> 00:09:04,587
+If this helped you see it, and not just calculate it,
+
+206
+00:09:04,607 --> 00:09:07,637
+please like, share, and subscribe to this channel.

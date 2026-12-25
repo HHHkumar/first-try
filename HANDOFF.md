@@ -12,7 +12,9 @@ Last updated: 25 December 2026.
 
 **AC video 3:** the owner published their own version (youtube.com/watch?v=hOTFDk_eivA). The version built here (`ac3`, `P1`–`P9`) was delivered as a spare. Do not suggest uploading it as a second copy.
 
-**The new "studio" look:** on 25 December 2026 the owner approved a brighter, solid 3D look (enamel, copper, glass, aurora sky, mirrored floor) and the scripts of AC videos 4, 5 and 6. All three are voiced and built. Narration is recorded: **never regenerate it.** To rebuild a video file: `npx remotion bundle src/index.ts --out-dir=out/bundle`, then `scripts/render-film.sh Res ac4 1 2 3 4 5 6 7 8 9` (or `Pow ac5`, `Tri ac6`), then `node scripts/assemble.mjs ac4`. Allow about 50 minutes a film on four cores.
+**The new "studio" look:** on 25 December 2026 the owner approved a brighter, solid 3D look (enamel, copper, glass, aurora sky, mirrored floor) and the scripts of AC videos 4, 5 and 6. All three are finished and were sent to the owner that day (film, subtitles, thumbnail). Narration is recorded: **never regenerate it.** To rebuild a video file: `npx remotion bundle src/index.ts --out-dir=out/bundle`, then `scripts/render-film.sh Res ac4 1 2 3 4 5 6 7 8 9` (or `Pow ac5`, `Tri ac6`), then `node scripts/assemble.mjs ac4`. Allow about 60 minutes a film on four cores.
+
+**Learned on these three films:** check the timing in the source before rendering. A caption, label or read-out must not give a result before the voice says it; nothing may switch in a single frame (fade with `at()` or `span()`, not `t <`); every graph needs its axes from the first frame. Move the cues in `scripts/sound/acN.json` whenever a scene change moves.
 
 **Titles:** all 18 published videos have new search- and exam-first titles in `video/release/youtube-metadata.md` and `video/release/shorts/upload-kit.md`, each with its previous title kept beside it. The owner applies them in YouTube Studio, a few at a time.
 
@@ -61,9 +63,9 @@ Check composition IDs in `video/src/Root.tsx` before rendering.
 | # | Title | State |
 |---|---|---|
 | 3 | The Turning Arrow: Phasors and Impedance | Owner published their own. Spare here: `ac3`, `P1`–`P9`, 11:11. Short 10 drafted; Lab experiment 10 built, not deployed. |
-| 4 | Resonance | Built (`ac4`, `Res1`–`Res9`, 9:03), studio look |
-| 5 | Power in AC, power factor | Built (`ac5`, `Pow1`–`Pow9`, 9:16), studio look |
-| 6 | Three phase | Built (`ac6`, `Tri1`–`Tri9`, 9:13), studio look |
+| 4 | Resonance | Delivered 25 Dec 2026 (`ac4`, `Res1`–`Res9`, 9:03), studio look |
+| 5 | Power in AC, power factor | Delivered 25 Dec 2026 (`ac5`, `Pow1`–`Pow9`, 9:16), studio look |
+| 6 | Three phase | Delivered 25 Dec 2026 (`ac6`, `Tri1`–`Tri9`, 9:13), studio look |
 
 ### Shorts (9:16, all delivered)
 
