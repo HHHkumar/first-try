@@ -101,6 +101,16 @@ import { P6, P6_FRAMES } from './films/ac3/P6';
 import { P7, P7_FRAMES } from './films/ac3/P7';
 import { P8, P8_FRAMES } from './films/ac3/P8';
 import { P9, P9_FRAMES } from './films/ac3/P9';
+import { Res1, RES1_FRAMES } from './films/ac4/Res1';
+import { Res2, RES2_FRAMES } from './films/ac4/Res2';
+import { Res3, RES3_FRAMES } from './films/ac4/Res3';
+import { Res4, RES4_FRAMES } from './films/ac4/Res4';
+import { Res5, RES5_FRAMES } from './films/ac4/Res5';
+import { Res6, RES6_FRAMES } from './films/ac4/Res6';
+import { Res7, RES7_FRAMES } from './films/ac4/Res7';
+import { Res8, RES8_FRAMES } from './films/ac4/Res8';
+import { Res9, RES9_FRAMES } from './films/ac4/Res9';
+import { ResThumb } from './films/ac4/ResThumb';
 import { PThumb } from './films/ac3/PThumb';
 import { S1, S1_FRAMES } from './films/shorts/S1';
 import { S2, S2_FRAMES } from './films/shorts/S2';
@@ -178,6 +188,17 @@ const induction = [
   { id: 'I9', component: I9, frames: I9_FRAMES },
   { id: 'I10', component: I10, frames: I10_FRAMES },
 ];
+const ac4 = [
+  { id: 'Res1', component: Res1, frames: RES1_FRAMES },
+  { id: 'Res2', component: Res2, frames: RES2_FRAMES },
+  { id: 'Res3', component: Res3, frames: RES3_FRAMES },
+  { id: 'Res4', component: Res4, frames: RES4_FRAMES },
+  { id: 'Res5', component: Res5, frames: RES5_FRAMES },
+  { id: 'Res6', component: Res6, frames: RES6_FRAMES },
+  { id: 'Res7', component: Res7, frames: RES7_FRAMES },
+  { id: 'Res8', component: Res8, frames: RES8_FRAMES },
+  { id: 'Res9', component: Res9, frames: RES9_FRAMES },
+];
 const ac3 = [
   { id: 'P1', component: P1, frames: P1_FRAMES },
   { id: 'P2', component: P2, frames: P2_FRAMES },
@@ -238,7 +259,7 @@ const chapters = [
 
 export const Root = () => (
   <>
-    {[...chapters, ...charge, ...capacitance, ...magnetism, ...inductance, ...fields, ...induction, ...ac1, ...ac2, ...ac3].map((c) => (
+    {[...chapters, ...charge, ...capacitance, ...magnetism, ...inductance, ...fields, ...induction, ...ac1, ...ac2, ...ac3, ...ac4].map((c) => (
       <Composition key={c.id} id={c.id} component={c.component} durationInFrames={c.frames} fps={FPS} width={W} height={H} />
     ))}
     {/* style options for the rest of the series */}
@@ -263,6 +284,7 @@ export const Root = () => (
     <Composition id="LookB" component={LookB} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="LookC" component={LookC} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="PThumb" component={PThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="ResThumb" component={ResThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="BThumb" component={BThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="AThumb" component={AThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="IThumb" component={IThumb} durationInFrames={1} fps={FPS} width={W} height={H} />

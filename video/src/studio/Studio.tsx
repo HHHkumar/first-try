@@ -1,9 +1,9 @@
 import { ThreeCanvas } from '@remotion/three';
-import { useMemo, type ReactNode } from 'react';
+import { useEffect, useMemo, type ReactNode } from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import * as THREE from 'three';
 import { Camera, type CameraPose } from '../world/WireWorld';
-import { floorMat, gloss, halo, neon, sky, veil } from './materials';
+import { floorMat, gloss, halo, neon, sky, SKIES, veil } from './materials';
 
 export type V3 = [number, number, number];
 export const GROUND = -3;
@@ -16,11 +16,12 @@ const CONE = new THREE.ConeGeometry(1, 1, 32, 1, false);
 // The set: an aurora sky, a dark polished floor, and everything on it mirrored.
 // Children are drawn twice, so they must be plain meshes in <object3D>, not <group>
 // (a <group> would reset the drawing order the reflection relies on).
-export const Studio = ({ pose, children, opacity = 1, floor = true, gleam = 0.8, aurora = 1 }: { pose: CameraPose; children: ReactNode; opacity?: number; floor?: boolean; gleam?: number; aurora?: number }) => {
+export const Studio = ({ pose, children, opacity = 1, floor = true, gleam = 0.8, aurora = 1, tint = 0 }: { tint?: number; pose: CameraPose; children: ReactNode; opacity?: number; floor?: boolean; gleam?: number; aurora?: number }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   sky.uniforms.uT.value = frame / 30;
   sky.uniforms.uG.value = aurora;
+  SKIES[tint % SKIES.length].forEach((c, i) => sky.uniforms[`u${i + 1}`].value.set(...c));
   floorMat.uniforms.uA.value = gleam;
   if (opacity <= 0.003) return null;
   return (
@@ -52,6 +53,9 @@ const between = (a: V3, b: V3) => {
   const len = d.length();
   return { len, q: new THREE.Quaternion().setFromUnitVectors(UP, d.normalize()) };
 };
+
+// Geometry rebuilt for each frame is freed as soon as it is replaced.
+const useFreed = (...gs: { dispose: () => void }[]) => useEffect(() => () => gs.forEach((g) => g.dispose()), gs); // eslint-disable-line react-hooks/exhaustive-deps
 
 export const Ball = ({ p, r, m }: { p: V3; r: number; m: THREE.Material }) => <mesh geometry={BALL} material={m} position={p} scale={r} />;
 
@@ -126,6 +130,7 @@ export const Neon = ({ f, color, r = 0.06, n = 160, gain = 1, spread = 5, closed
     return [new THREE.TubeGeometry(p, n, r, 8), new THREE.TubeGeometry(p, Math.max(2, Math.round(n * 0.7)), r * spread, 10)];
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dep, r, n, spread]);
+  useFreed(core, wide);
   if (gain <= 0.01) return null;
   return (
     <>
@@ -138,6 +143,7 @@ export const Neon = ({ f, color, r = 0.06, n = 160, gain = 1, spread = 5, closed
 /** Any path as a solid polished tube. */
 export const Pipe = ({ f, m, r = 0.1, n = 240, sides = 12, dep }: { f: (u: number) => V3; m: THREE.Material; r?: number; n?: number; sides?: number; dep: unknown }) => {
   const g = useMemo(() => new THREE.TubeGeometry(new Path(f), n, r, sides), [dep, r, n, sides]); // eslint-disable-line react-hooks/exhaustive-deps
+  useFreed(g);
   return <mesh geometry={g} material={m} />;
 };
 
@@ -160,6 +166,7 @@ export const Wave3D = ({ x0, x1, y, color, axis = 0, z = 0, r = 0.06, gain = 1, 
     g.setIndex(idx);
     return g;
   }, [dep, x0, x1, axis, z, n]); // eslint-disable-line react-hooks/exhaustive-deps
+  useFreed(sheet);
   if (gain <= 0.01) return null;
   return (
     <>

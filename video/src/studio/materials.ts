@@ -135,10 +135,10 @@ export const veil = (color: string, gain = 1) =>
 export const sky = new THREE.ShaderMaterial({
   side: THREE.BackSide,
   depthWrite: false,
-  uniforms: { uT: { value: 0 }, uG: { value: 1 } },
+  uniforms: { uT: { value: 0 }, uG: { value: 1 }, u1: { value: new THREE.Vector3(0, 0.8, 0.72) }, u2: { value: new THREE.Vector3(0.8, 0.16, 0.86) }, u3: { value: new THREE.Vector3(0.24, 0.34, 1) } },
   vertexShader: `varying vec3 vD; void main() { vD = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
   fragmentShader: /* glsl */ `
-    varying vec3 vD; uniform float uT, uG;
+    varying vec3 vD; uniform float uT, uG; uniform vec3 u1, u2, u3;
     float h(float n) { return fract(sin(n * 127.1) * 43758.5453); }
     float h2(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
     float n1(float x) { float i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 * f); return mix(h(i), h(i + 1.0), f); }
@@ -153,7 +153,7 @@ export const sky = new THREE.ShaderMaterial({
         float fold = n1((x + wave) * 5.0 + q * 19.0 + uT * 0.11) * 0.65 + n1((x + wave) * 13.0 - uT * 0.17 + q) * 0.35;
         float foot = 0.012 + 0.06 * n1(x * 0.8 + q * 3.1 + uT * 0.07);
         float body = smoothstep(foot - 0.03, foot + 0.05, y) * exp(-max(y - foot, 0.0) * (6.5 + q * 2.0));
-        vec3 a = k == 0 ? vec3(0.0, 0.80, 0.72) : k == 1 ? vec3(0.80, 0.16, 0.86) : vec3(0.24, 0.34, 1.0);
+        vec3 a = k == 0 ? u1 : k == 1 ? u2 : u3;
         c += a * body * pow(fold, 2.2) * n1(x * 0.35 + q * 5.0 + uT * 0.04) * 1.05 * uG;
       }
       c += vec3(0.42, 0.14, 0.72) * exp(-pow(max(y, 0.0) * 13.0, 2.0)) * 0.28;
@@ -163,6 +163,14 @@ export const sky = new THREE.ShaderMaterial({
       gl_FragColor = vec4(c, 1.0);
     }`,
 });
+
+// Aurora colours, one set per chapter so the backdrop keeps changing.
+export const SKIES: [number, number, number][][] = [
+  [[0, 0.8, 0.72], [0.8, 0.16, 0.86], [0.24, 0.34, 1]],
+  [[0.1, 0.9, 0.5], [0.1, 0.45, 1], [0.6, 0.2, 0.9]],
+  [[0.55, 0.3, 1], [0.05, 0.85, 0.65], [1, 0.25, 0.6]],
+  [[1, 0.4, 0.35], [0.7, 0.2, 0.95], [0.1, 0.6, 0.95]],
+];
 
 export const floorMat = new THREE.ShaderMaterial({
   transparent: true,
