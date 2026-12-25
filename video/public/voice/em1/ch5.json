@@ -1,0 +1,962 @@
+{
+ "chapter": 5,
+ "title": "Why the whole grid depends on it",
+ "characters": 838,
+ "duration": 58.67102,
+ "words": [
+  {
+   "text": "Why",
+   "start": 0,
+   "end": 0.32,
+   "paragraph": 0
+  },
+  {
+   "text": "go",
+   "start": 0.4,
+   "end": 0.48,
+   "paragraph": 0
+  },
+  {
+   "text": "to",
+   "start": 0.56,
+   "end": 0.64,
+   "paragraph": 0
+  },
+  {
+   "text": "all",
+   "start": 0.72,
+   "end": 0.8,
+   "paragraph": 0
+  },
+  {
+   "text": "this",
+   "start": 0.88,
+   "end": 0.96,
+   "paragraph": 0
+  },
+  {
+   "text": "trouble?",
+   "start": 1.04,
+   "end": 1.52,
+   "paragraph": 0
+  },
+  {
+   "text": "Because",
+   "start": 2.08,
+   "end": 2.32,
+   "paragraph": 0
+  },
+  {
+   "text": "of",
+   "start": 2.4,
+   "end": 2.48,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 2.52,
+   "end": 2.56,
+   "paragraph": 0
+  },
+  {
+   "text": "heat",
+   "start": 2.72,
+   "end": 2.96,
+   "paragraph": 0
+  },
+  {
+   "text": "in",
+   "start": 3.04,
+   "end": 3.12,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 3.16,
+   "end": 3.2,
+   "paragraph": 0
+  },
+  {
+   "text": "wire.",
+   "start": 3.28,
+   "end": 4,
+   "paragraph": 0
+  },
+  {
+   "text": "Suppose",
+   "start": 4.32,
+   "end": 4.64,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 4.72,
+   "end": 4.8,
+   "paragraph": 1
+  },
+  {
+   "text": "town",
+   "start": 4.96,
+   "end": 5.12,
+   "paragraph": 1
+  },
+  {
+   "text": "needs",
+   "start": 5.32,
+   "end": 5.52,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 5.6,
+   "end": 5.76,
+   "paragraph": 1
+  },
+  {
+   "text": "million",
+   "start": 5.84,
+   "end": 6.16,
+   "paragraph": 1
+  },
+  {
+   "text": "watts,",
+   "start": 6.24,
+   "end": 6.96,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 7.04,
+   "end": 7.12,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 7.16,
+   "end": 7.2,
+   "paragraph": 1
+  },
+  {
+   "text": "line",
+   "start": 7.28,
+   "end": 7.52,
+   "paragraph": 1
+  },
+  {
+   "text": "to",
+   "start": 7.6,
+   "end": 7.68,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 7.8,
+   "end": 7.92,
+   "paragraph": 1
+  },
+  {
+   "text": "has",
+   "start": 8,
+   "end": 8.08,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 8.12,
+   "end": 8.16,
+   "paragraph": 1
+  },
+  {
+   "text": "resistance",
+   "start": 8.24,
+   "end": 8.8,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 8.88,
+   "end": 9.04,
+   "paragraph": 1
+  },
+  {
+   "text": "ten",
+   "start": 9.12,
+   "end": 9.28,
+   "paragraph": 1
+  },
+  {
+   "text": "ohms.",
+   "start": 9.44,
+   "end": 10.48,
+   "paragraph": 1
+  },
+  {
+   "text": "Send",
+   "start": 10.6,
+   "end": 10.72,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 10.8,
+   "end": 10.88,
+   "paragraph": 2
+  },
+  {
+   "text": "at",
+   "start": 11,
+   "end": 11.12,
+   "paragraph": 2
+  },
+  {
+   "text": "ten",
+   "start": 11.2,
+   "end": 11.28,
+   "paragraph": 2
+  },
+  {
+   "text": "thousand",
+   "start": 11.44,
+   "end": 11.68,
+   "paragraph": 2
+  },
+  {
+   "text": "volts,",
+   "start": 11.76,
+   "end": 12.4,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 12.48,
+   "end": 12.56,
+   "paragraph": 2
+  },
+  {
+   "text": "you",
+   "start": 12.64,
+   "end": 12.72,
+   "paragraph": 2
+  },
+  {
+   "text": "need",
+   "start": 12.8,
+   "end": 13.04,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 13.12,
+   "end": 13.2,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 13.28,
+   "end": 13.6,
+   "paragraph": 2
+  },
+  {
+   "text": "amperes.",
+   "start": 13.68,
+   "end": 14.8,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 14.88,
+   "end": 14.96,
+   "paragraph": 2
+  },
+  {
+   "text": "heat",
+   "start": 15.08,
+   "end": 15.2,
+   "paragraph": 2
+  },
+  {
+   "text": "lost",
+   "start": 15.28,
+   "end": 15.68,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 15.76,
+   "end": 15.84,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 15.92,
+   "end": 16,
+   "paragraph": 2
+  },
+  {
+   "text": "current",
+   "start": 16.08,
+   "end": 16.32,
+   "paragraph": 2
+  },
+  {
+   "text": "squared,",
+   "start": 16.4,
+   "end": 17.04,
+   "paragraph": 2
+  },
+  {
+   "text": "times",
+   "start": 17.2,
+   "end": 17.36,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 17.4,
+   "end": 17.44,
+   "paragraph": 2
+  },
+  {
+   "text": "resistance.",
+   "start": 17.56,
+   "end": 18.64,
+   "paragraph": 2
+  },
+  {
+   "text": "A",
+   "start": 18.72,
+   "end": 18.8,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 18.84,
+   "end": 19.12,
+   "paragraph": 2
+  },
+  {
+   "text": "squared,",
+   "start": 19.2,
+   "end": 19.84,
+   "paragraph": 2
+  },
+  {
+   "text": "times",
+   "start": 20,
+   "end": 20.16,
+   "paragraph": 2
+  },
+  {
+   "text": "ten.",
+   "start": 20.24,
+   "end": 20.96,
+   "paragraph": 2
+  },
+  {
+   "text": "That",
+   "start": 21.04,
+   "end": 21.2,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 21.28,
+   "end": 21.6,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 21.68,
+   "end": 21.76,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 21.84,
+   "end": 22.16,
+   "paragraph": 2
+  },
+  {
+   "text": "thousand",
+   "start": 22.4,
+   "end": 22.8,
+   "paragraph": 2
+  },
+  {
+   "text": "watts.",
+   "start": 22.88,
+   "end": 23.76,
+   "paragraph": 2
+  },
+  {
+   "text": "A",
+   "start": 23.84,
+   "end": 24,
+   "paragraph": 2
+  },
+  {
+   "text": "tenth",
+   "start": 24.08,
+   "end": 24.32,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 24.4,
+   "end": 24.48,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 24.56,
+   "end": 24.64,
+   "paragraph": 2
+  },
+  {
+   "text": "power",
+   "start": 24.84,
+   "end": 25.04,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 25.12,
+   "end": 25.36,
+   "paragraph": 2
+  },
+  {
+   "text": "gone",
+   "start": 25.52,
+   "end": 25.68,
+   "paragraph": 2
+  },
+  {
+   "text": "before",
+   "start": 25.8,
+   "end": 25.92,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 26,
+   "end": 26.08,
+   "paragraph": 2
+  },
+  {
+   "text": "arrives.",
+   "start": 26.2,
+   "end": 27.2,
+   "paragraph": 2
+  },
+  {
+   "text": "Now",
+   "start": 27.28,
+   "end": 27.44,
+   "paragraph": 3
+  },
+  {
+   "text": "step",
+   "start": 27.52,
+   "end": 27.76,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 27.8,
+   "end": 27.84,
+   "paragraph": 3
+  },
+  {
+   "text": "up",
+   "start": 27.96,
+   "end": 28.08,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 28.12,
+   "end": 28.16,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 28.24,
+   "end": 28.32,
+   "paragraph": 3
+  },
+  {
+   "text": "hundred",
+   "start": 28.4,
+   "end": 28.64,
+   "paragraph": 3
+  },
+  {
+   "text": "thousand",
+   "start": 28.8,
+   "end": 29.12,
+   "paragraph": 3
+  },
+  {
+   "text": "volts.",
+   "start": 29.2,
+   "end": 30,
+   "paragraph": 3
+  },
+  {
+   "text": "The",
+   "start": 30.08,
+   "end": 30.16,
+   "paragraph": 3
+  },
+  {
+   "text": "current",
+   "start": 30.24,
+   "end": 30.56,
+   "paragraph": 3
+  },
+  {
+   "text": "falls",
+   "start": 30.64,
+   "end": 30.96,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 31.08,
+   "end": 31.2,
+   "paragraph": 3
+  },
+  {
+   "text": "ten",
+   "start": 31.28,
+   "end": 31.36,
+   "paragraph": 3
+  },
+  {
+   "text": "amperes.",
+   "start": 31.44,
+   "end": 32.48,
+   "paragraph": 3
+  },
+  {
+   "text": "Ten",
+   "start": 32.56,
+   "end": 32.64,
+   "paragraph": 3
+  },
+  {
+   "text": "squared,",
+   "start": 32.72,
+   "end": 33.36,
+   "paragraph": 3
+  },
+  {
+   "text": "times",
+   "start": 33.44,
+   "end": 33.68,
+   "paragraph": 3
+  },
+  {
+   "text": "ten,",
+   "start": 33.84,
+   "end": 34.32,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 34.44,
+   "end": 34.56,
+   "paragraph": 3
+  },
+  {
+   "text": "one",
+   "start": 34.64,
+   "end": 34.8,
+   "paragraph": 3
+  },
+  {
+   "text": "thousand",
+   "start": 34.96,
+   "end": 35.28,
+   "paragraph": 3
+  },
+  {
+   "text": "watts.",
+   "start": 35.36,
+   "end": 36.16,
+   "paragraph": 3
+  },
+  {
+   "text": "A",
+   "start": 36.28,
+   "end": 36.4,
+   "paragraph": 3
+  },
+  {
+   "text": "tenth",
+   "start": 36.44,
+   "end": 36.72,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 36.88,
+   "end": 37.04,
+   "paragraph": 3
+  },
+  {
+   "text": "one",
+   "start": 37.12,
+   "end": 37.28,
+   "paragraph": 3
+  },
+  {
+   "text": "percent.",
+   "start": 37.44,
+   "end": 38.48,
+   "paragraph": 3
+  },
+  {
+   "text": "Ten",
+   "start": 38.56,
+   "end": 38.64,
+   "paragraph": 4
+  },
+  {
+   "text": "times",
+   "start": 38.72,
+   "end": 38.96,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 39.04,
+   "end": 39.08,
+   "paragraph": 4
+  },
+  {
+   "text": "voltage,",
+   "start": 39.12,
+   "end": 39.84,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 39.92,
+   "end": 40,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 40.16,
+   "end": 40.32,
+   "paragraph": 4
+  },
+  {
+   "text": "hundredth",
+   "start": 40.48,
+   "end": 40.88,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 40.96,
+   "end": 41.04,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 41.12,
+   "end": 41.16,
+   "paragraph": 4
+  },
+  {
+   "text": "loss.",
+   "start": 41.2,
+   "end": 41.8,
+   "paragraph": 4
+  },
+  {
+   "text": "In",
+   "start": 42,
+   "end": 42.08,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 42.16,
+   "end": 42.24,
+   "paragraph": 4
+  },
+  {
+   "text": "very",
+   "start": 42.32,
+   "end": 42.56,
+   "paragraph": 4
+  },
+  {
+   "text": "same",
+   "start": 42.72,
+   "end": 42.88,
+   "paragraph": 4
+  },
+  {
+   "text": "wire.",
+   "start": 42.96,
+   "end": 43.64,
+   "paragraph": 4
+  },
+  {
+   "text": "But",
+   "start": 43.92,
+   "end": 44.08,
+   "paragraph": 5
+  },
+  {
+   "text": "nobody",
+   "start": 44.24,
+   "end": 44.56,
+   "paragraph": 5
+  },
+  {
+   "text": "wants",
+   "start": 44.64,
+   "end": 44.88,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 44.96,
+   "end": 45.04,
+   "paragraph": 5
+  },
+  {
+   "text": "hundred",
+   "start": 45.08,
+   "end": 45.36,
+   "paragraph": 5
+  },
+  {
+   "text": "thousand",
+   "start": 45.52,
+   "end": 45.76,
+   "paragraph": 5
+  },
+  {
+   "text": "volts",
+   "start": 45.84,
+   "end": 46.16,
+   "paragraph": 5
+  },
+  {
+   "text": "in",
+   "start": 46.2,
+   "end": 46.24,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 46.32,
+   "end": 46.4,
+   "paragraph": 5
+  },
+  {
+   "text": "kitchen.",
+   "start": 46.533,
+   "end": 47.28,
+   "paragraph": 5
+  },
+  {
+   "text": "So",
+   "start": 47.44,
+   "end": 47.6,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 47.76,
+   "end": 47.84,
+   "paragraph": 5
+  },
+  {
+   "text": "voltage",
+   "start": 47.92,
+   "end": 48.32,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 48.4,
+   "end": 48.56,
+   "paragraph": 5
+  },
+  {
+   "text": "stepped",
+   "start": 48.64,
+   "end": 48.96,
+   "paragraph": 5
+  },
+  {
+   "text": "up",
+   "start": 49.04,
+   "end": 49.12,
+   "paragraph": 5
+  },
+  {
+   "text": "at",
+   "start": 49.2,
+   "end": 49.28,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 49.32,
+   "end": 49.36,
+   "paragraph": 5
+  },
+  {
+   "text": "power",
+   "start": 49.44,
+   "end": 49.68,
+   "paragraph": 5
+  },
+  {
+   "text": "station,",
+   "start": 49.76,
+   "end": 50.4,
+   "paragraph": 5
+  },
+  {
+   "text": "and",
+   "start": 50.48,
+   "end": 50.56,
+   "paragraph": 5
+  },
+  {
+   "text": "stepped",
+   "start": 50.64,
+   "end": 50.96,
+   "paragraph": 5
+  },
+  {
+   "text": "down",
+   "start": 51.08,
+   "end": 51.2,
+   "paragraph": 5
+  },
+  {
+   "text": "again",
+   "start": 51.28,
+   "end": 51.68,
+   "paragraph": 5
+  },
+  {
+   "text": "near",
+   "start": 51.76,
+   "end": 51.92,
+   "paragraph": 5
+  },
+  {
+   "text": "your",
+   "start": 52,
+   "end": 52.08,
+   "paragraph": 5
+  },
+  {
+   "text": "home.",
+   "start": 52.16,
+   "end": 52.56,
+   "paragraph": 5
+  },
+  {
+   "text": "High",
+   "start": 53.04,
+   "end": 53.2,
+   "paragraph": 5
+  },
+  {
+   "text": "to",
+   "start": 53.28,
+   "end": 53.36,
+   "paragraph": 5
+  },
+  {
+   "text": "travel,",
+   "start": 53.44,
+   "end": 54.16,
+   "paragraph": 5
+  },
+  {
+   "text": "low",
+   "start": 54.24,
+   "end": 54.4,
+   "paragraph": 5
+  },
+  {
+   "text": "to",
+   "start": 54.48,
+   "end": 54.56,
+   "paragraph": 5
+  },
+  {
+   "text": "use.",
+   "start": 54.64,
+   "end": 55.44,
+   "paragraph": 5
+  },
+  {
+   "text": "And",
+   "start": 55.52,
+   "end": 55.6,
+   "paragraph": 5
+  },
+  {
+   "text": "only",
+   "start": 55.68,
+   "end": 56,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 56.04,
+   "end": 56.08,
+   "paragraph": 5
+  },
+  {
+   "text": "transformer",
+   "start": 56.24,
+   "end": 56.96,
+   "paragraph": 5
+  },
+  {
+   "text": "makes",
+   "start": 57.04,
+   "end": 57.28,
+   "paragraph": 5
+  },
+  {
+   "text": "both",
+   "start": 57.44,
+   "end": 57.6,
+   "paragraph": 5
+  },
+  {
+   "text": "of",
+   "start": 57.68,
+   "end": 57.76,
+   "paragraph": 5
+  },
+  {
+   "text": "those",
+   "start": 57.84,
+   "end": 58,
+   "paragraph": 5
+  },
+  {
+   "text": "easy.",
+   "start": 58.08,
+   "end": 58.72,
+   "paragraph": 5
+  }
+ ]
+}

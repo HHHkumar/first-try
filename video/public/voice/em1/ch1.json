@@ -1,0 +1,788 @@
+{
+ "chapter": 1,
+ "title": "Two coils that never touch",
+ "characters": 688,
+ "duration": 48.587755,
+ "words": [
+  {
+   "text": "Here",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "are",
+   "start": 0.32,
+   "end": 0.4,
+   "paragraph": 0
+  },
+  {
+   "text": "two",
+   "start": 0.56,
+   "end": 0.72,
+   "paragraph": 0
+  },
+  {
+   "text": "coils",
+   "start": 0.8,
+   "end": 1.2,
+   "paragraph": 0
+  },
+  {
+   "text": "of",
+   "start": 1.28,
+   "end": 1.36,
+   "paragraph": 0
+  },
+  {
+   "text": "copper",
+   "start": 1.44,
+   "end": 1.68,
+   "paragraph": 0
+  },
+  {
+   "text": "wire.",
+   "start": 1.76,
+   "end": 2.16,
+   "paragraph": 0
+  },
+  {
+   "text": "The",
+   "start": 2.64,
+   "end": 2.72,
+   "paragraph": 0
+  },
+  {
+   "text": "first",
+   "start": 2.8,
+   "end": 3.12,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 3.2,
+   "end": 3.28,
+   "paragraph": 0
+  },
+  {
+   "text": "connected",
+   "start": 3.36,
+   "end": 3.76,
+   "paragraph": 0
+  },
+  {
+   "text": "to",
+   "start": 3.84,
+   "end": 3.92,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 3.96,
+   "end": 4,
+   "paragraph": 0
+  },
+  {
+   "text": "mains.",
+   "start": 4.08,
+   "end": 4.8,
+   "paragraph": 0
+  },
+  {
+   "text": "The",
+   "start": 5.04,
+   "end": 5.12,
+   "paragraph": 0
+  },
+  {
+   "text": "second",
+   "start": 5.2,
+   "end": 5.6,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 5.76,
+   "end": 5.84,
+   "paragraph": 0
+  },
+  {
+   "text": "connected",
+   "start": 5.92,
+   "end": 6.32,
+   "paragraph": 0
+  },
+  {
+   "text": "to",
+   "start": 6.36,
+   "end": 6.4,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 6.48,
+   "end": 6.56,
+   "paragraph": 0
+  },
+  {
+   "text": "lamp.",
+   "start": 6.64,
+   "end": 7.28,
+   "paragraph": 0
+  },
+  {
+   "text": "Follow",
+   "start": 7.6,
+   "end": 7.84,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 7.88,
+   "end": 7.92,
+   "paragraph": 1
+  },
+  {
+   "text": "wire",
+   "start": 8,
+   "end": 8.32,
+   "paragraph": 1
+  },
+  {
+   "text": "as",
+   "start": 8.4,
+   "end": 8.64,
+   "paragraph": 1
+  },
+  {
+   "text": "carefully",
+   "start": 8.8,
+   "end": 9.2,
+   "paragraph": 1
+  },
+  {
+   "text": "as",
+   "start": 9.28,
+   "end": 9.36,
+   "paragraph": 1
+  },
+  {
+   "text": "you",
+   "start": 9.44,
+   "end": 9.52,
+   "paragraph": 1
+  },
+  {
+   "text": "like.",
+   "start": 9.68,
+   "end": 10.2,
+   "paragraph": 1
+  },
+  {
+   "text": "Nowhere",
+   "start": 10.56,
+   "end": 11.04,
+   "paragraph": 1
+  },
+  {
+   "text": "does",
+   "start": 11.12,
+   "end": 11.28,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 11.36,
+   "end": 11.44,
+   "paragraph": 1
+  },
+  {
+   "text": "first",
+   "start": 11.52,
+   "end": 11.76,
+   "paragraph": 1
+  },
+  {
+   "text": "coil",
+   "start": 11.84,
+   "end": 12.16,
+   "paragraph": 1
+  },
+  {
+   "text": "touch",
+   "start": 12.24,
+   "end": 12.4,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 12.48,
+   "end": 12.56,
+   "paragraph": 1
+  },
+  {
+   "text": "second.",
+   "start": 12.64,
+   "end": 13.12,
+   "paragraph": 1
+  },
+  {
+   "text": "There",
+   "start": 13.6,
+   "end": 13.68,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 13.76,
+   "end": 13.92,
+   "paragraph": 1
+  },
+  {
+   "text": "no",
+   "start": 14.08,
+   "end": 14.24,
+   "paragraph": 1
+  },
+  {
+   "text": "path",
+   "start": 14.32,
+   "end": 14.64,
+   "paragraph": 1
+  },
+  {
+   "text": "for",
+   "start": 14.72,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 14.84,
+   "end": 14.88,
+   "paragraph": 1
+  },
+  {
+   "text": "current",
+   "start": 15.04,
+   "end": 15.2,
+   "paragraph": 1
+  },
+  {
+   "text": "to",
+   "start": 15.28,
+   "end": 15.36,
+   "paragraph": 1
+  },
+  {
+   "text": "cross.",
+   "start": 15.6,
+   "end": 16.08,
+   "paragraph": 1
+  },
+  {
+   "text": "And",
+   "start": 16.32,
+   "end": 16.48,
+   "paragraph": 2
+  },
+  {
+   "text": "yet",
+   "start": 16.56,
+   "end": 16.88,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 17.12,
+   "end": 17.2,
+   "paragraph": 2
+  },
+  {
+   "text": "lamp",
+   "start": 17.28,
+   "end": 17.52,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 17.6,
+   "end": 17.68,
+   "paragraph": 2
+  },
+  {
+   "text": "lit.",
+   "start": 17.76,
+   "end": 18.4,
+   "paragraph": 2
+  },
+  {
+   "text": "Now",
+   "start": 18.8,
+   "end": 19.04,
+   "paragraph": 3
+  },
+  {
+   "text": "add",
+   "start": 19.12,
+   "end": 19.36,
+   "paragraph": 3
+  },
+  {
+   "text": "more",
+   "start": 19.52,
+   "end": 19.68,
+   "paragraph": 3
+  },
+  {
+   "text": "turns",
+   "start": 19.76,
+   "end": 20.08,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 20.12,
+   "end": 20.16,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 20.24,
+   "end": 20.32,
+   "paragraph": 3
+  },
+  {
+   "text": "second",
+   "start": 20.4,
+   "end": 20.64,
+   "paragraph": 3
+  },
+  {
+   "text": "coil.",
+   "start": 20.72,
+   "end": 21.36,
+   "paragraph": 3
+  },
+  {
+   "text": "The",
+   "start": 21.6,
+   "end": 21.68,
+   "paragraph": 3
+  },
+  {
+   "text": "lamp",
+   "start": 21.76,
+   "end": 22,
+   "paragraph": 3
+  },
+  {
+   "text": "grows",
+   "start": 22.08,
+   "end": 22.32,
+   "paragraph": 3
+  },
+  {
+   "text": "brighter.",
+   "start": 22.4,
+   "end": 23.16,
+   "paragraph": 3
+  },
+  {
+   "text": "Take",
+   "start": 23.44,
+   "end": 23.68,
+   "paragraph": 3
+  },
+  {
+   "text": "turns",
+   "start": 23.76,
+   "end": 24,
+   "paragraph": 3
+  },
+  {
+   "text": "away,",
+   "start": 24.2,
+   "end": 24.64,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 24.68,
+   "end": 24.72,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 24.8,
+   "end": 24.88,
+   "paragraph": 3
+  },
+  {
+   "text": "fades.",
+   "start": 25.04,
+   "end": 25.8,
+   "paragraph": 3
+  },
+  {
+   "text": "Nothing",
+   "start": 26.08,
+   "end": 26.48,
+   "paragraph": 3
+  },
+  {
+   "text": "else",
+   "start": 26.6,
+   "end": 26.72,
+   "paragraph": 3
+  },
+  {
+   "text": "has",
+   "start": 26.8,
+   "end": 26.96,
+   "paragraph": 3
+  },
+  {
+   "text": "changed.",
+   "start": 27.04,
+   "end": 27.88,
+   "paragraph": 3
+  },
+  {
+   "text": "This",
+   "start": 28.24,
+   "end": 28.56,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 28.72,
+   "end": 28.8,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 28.88,
+   "end": 28.92,
+   "paragraph": 4
+  },
+  {
+   "text": "transformer.",
+   "start": 28.96,
+   "end": 30,
+   "paragraph": 4
+  },
+  {
+   "text": "It",
+   "start": 30.24,
+   "end": 30.32,
+   "paragraph": 4
+  },
+  {
+   "text": "has",
+   "start": 30.4,
+   "end": 30.56,
+   "paragraph": 4
+  },
+  {
+   "text": "no",
+   "start": 30.72,
+   "end": 30.88,
+   "paragraph": 4
+  },
+  {
+   "text": "moving",
+   "start": 31.04,
+   "end": 31.2,
+   "paragraph": 4
+  },
+  {
+   "text": "parts,",
+   "start": 31.28,
+   "end": 31.72,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 31.76,
+   "end": 31.84,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 31.92,
+   "end": 32,
+   "paragraph": 4
+  },
+  {
+   "text": "can",
+   "start": 32.08,
+   "end": 32.16,
+   "paragraph": 4
+  },
+  {
+   "text": "work",
+   "start": 32.24,
+   "end": 32.48,
+   "paragraph": 4
+  },
+  {
+   "text": "for",
+   "start": 32.6,
+   "end": 32.72,
+   "paragraph": 4
+  },
+  {
+   "text": "forty",
+   "start": 32.8,
+   "end": 33.2,
+   "paragraph": 4
+  },
+  {
+   "text": "years",
+   "start": 33.36,
+   "end": 33.68,
+   "paragraph": 4
+  },
+  {
+   "text": "without",
+   "start": 33.76,
+   "end": 34,
+   "paragraph": 4
+  },
+  {
+   "text": "being",
+   "start": 34.08,
+   "end": 34.24,
+   "paragraph": 4
+  },
+  {
+   "text": "touched.",
+   "start": 34.32,
+   "end": 35,
+   "paragraph": 4
+  },
+  {
+   "text": "There",
+   "start": 35.28,
+   "end": 35.36,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 35.44,
+   "end": 35.52,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 35.6,
+   "end": 35.76,
+   "paragraph": 4
+  },
+  {
+   "text": "near",
+   "start": 35.84,
+   "end": 35.92,
+   "paragraph": 4
+  },
+  {
+   "text": "your",
+   "start": 36,
+   "end": 36.16,
+   "paragraph": 4
+  },
+  {
+   "text": "street,",
+   "start": 36.36,
+   "end": 36.64,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 36.96,
+   "end": 37.12,
+   "paragraph": 4
+  },
+  {
+   "text": "at",
+   "start": 37.2,
+   "end": 37.28,
+   "paragraph": 4
+  },
+  {
+   "text": "every",
+   "start": 37.36,
+   "end": 37.6,
+   "paragraph": 4
+  },
+  {
+   "text": "substation,",
+   "start": 37.68,
+   "end": 38.56,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 38.72,
+   "end": 38.88,
+   "paragraph": 4
+  },
+  {
+   "text": "very",
+   "start": 38.96,
+   "end": 39.2,
+   "paragraph": 4
+  },
+  {
+   "text": "probably",
+   "start": 39.28,
+   "end": 39.76,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 40,
+   "end": 40.16,
+   "paragraph": 4
+  },
+  {
+   "text": "in",
+   "start": 40.24,
+   "end": 40.32,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 40.4,
+   "end": 40.48,
+   "paragraph": 4
+  },
+  {
+   "text": "charger",
+   "start": 40.68,
+   "end": 40.88,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 40.92,
+   "end": 40.96,
+   "paragraph": 4
+  },
+  {
+   "text": "your",
+   "start": 41.04,
+   "end": 41.2,
+   "paragraph": 4
+  },
+  {
+   "text": "phone.",
+   "start": 41.28,
+   "end": 41.88,
+   "paragraph": 4
+  },
+  {
+   "text": "Without",
+   "start": 42.16,
+   "end": 42.48,
+   "paragraph": 5
+  },
+  {
+   "text": "it,",
+   "start": 42.56,
+   "end": 42.88,
+   "paragraph": 5
+  },
+  {
+   "text": "electricity",
+   "start": 43.04,
+   "end": 43.76,
+   "paragraph": 5
+  },
+  {
+   "text": "could",
+   "start": 43.84,
+   "end": 44,
+   "paragraph": 5
+  },
+  {
+   "text": "not",
+   "start": 44.08,
+   "end": 44.24,
+   "paragraph": 5
+  },
+  {
+   "text": "travel",
+   "start": 44.32,
+   "end": 44.64,
+   "paragraph": 5
+  },
+  {
+   "text": "further",
+   "start": 44.8,
+   "end": 45.12,
+   "paragraph": 5
+  },
+  {
+   "text": "than",
+   "start": 45.2,
+   "end": 45.28,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 45.36,
+   "end": 45.44,
+   "paragraph": 5
+  },
+  {
+   "text": "next",
+   "start": 45.6,
+   "end": 45.76,
+   "paragraph": 5
+  },
+  {
+   "text": "town.",
+   "start": 45.96,
+   "end": 46.44,
+   "paragraph": 5
+  },
+  {
+   "text": "So",
+   "start": 46.72,
+   "end": 46.96,
+   "paragraph": 5
+  },
+  {
+   "text": "let",
+   "start": 47.36,
+   "end": 47.44,
+   "paragraph": 5
+  },
+  {
+   "text": "us",
+   "start": 47.52,
+   "end": 47.6,
+   "paragraph": 5
+  },
+  {
+   "text": "open",
+   "start": 47.68,
+   "end": 47.92,
+   "paragraph": 5
+  },
+  {
+   "text": "one",
+   "start": 48,
+   "end": 48.08,
+   "paragraph": 5
+  },
+  {
+   "text": "up.",
+   "start": 48.16,
+   "end": 48.64,
+   "paragraph": 5
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Electrical Machines 1: The Transformer
 
-**Draft for approval. Not voiced.** First film of a new series, in the studio look, about ten minutes. Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken.
+**Approved 25 December 2026.** First film of a new series, in the studio look, about ten minutes. Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken.
 
 The series: 1 Transformer · 2 DC generator and motor · 3 Induction motor · 4 Synchronous generator · 5 Synchronous motor · 6 Small motors around the house
 
