@@ -50,7 +50,7 @@ export const Trf2 = () => {
       </Studio>
     }>
       {mode === 3 ? <Mark pose={pose} p={[-2.7, 3.6, 0]} dy={-6} size={42} color={P1} opacity={at(frame, 27.5) * op}>the primary</Mark> : null}
-      {mode === 4 ? <><Mark pose={pose} p={[2.7, 3.6, 0]} size={42} color={P2} opacity={at(frame, 46) * op}>the secondary</Mark><Mark pose={pose} p={[0, 0.5, 0]} size={42} color={FL} opacity={at(frame, 36.0) * (1 - at(frame, 47)) * op}>iron carries the field</Mark></> : null}
+      {mode === 4 ? <><Mark pose={pose} p={[2.7, 3.6, 0]} size={42} color={P2} opacity={at(frame, 46) * op}>the secondary</Mark><Mark pose={pose} p={[0, 0.5, 0]} size={42} color={FL} opacity={at(frame, 36.0) * (1 - at(frame, 47)) * op}>the field</Mark></> : null}
       {mode === 5 ? <><Mark pose={pose} p={[-5.6, 3.0, 0]} size={42} color={P1} opacity={inn * op}>electricity</Mark><Mark pose={pose} p={[0, 0.5, 0]} size={42} color={INK.b} opacity={mid * op}>magnetism</Mark><Mark pose={pose} p={[5.6, 3.0, 0]} size={42} color={P2} opacity={out * op}>electricity</Mark></> : null}
       <Cap opacity={span(frame, T(0.1), T(2.7))} kicker="No new ideas" title="You already have everything you need" />
       <Cap opacity={span(frame, T(3.1), T(10.4))} kicker={frame < T(5.5) ? 'First idea' : 'Second idea'} title={frame < T(5.5) ? 'A current makes a magnetic field' : 'A changing field makes a voltage in a coil'} />

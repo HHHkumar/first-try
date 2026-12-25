@@ -139,6 +139,7 @@ import { Trf6, TRF6_FRAMES } from './films/em1/Trf6';
 import { Trf7, TRF7_FRAMES } from './films/em1/Trf7';
 import { Trf8, TRF8_FRAMES } from './films/em1/Trf8';
 import { Trf9, TRF9_FRAMES } from './films/em1/Trf9';
+import { TrfThumb } from './films/em1/TrfThumb';
 import { TriThumb } from './films/ac6/TriThumb';
 import { PThumb } from './films/ac3/PThumb';
 import { S1, S1_FRAMES } from './films/shorts/S1';
@@ -353,6 +354,7 @@ export const Root = () => (
     <Composition id="LookC" component={LookC} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="PThumb" component={PThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="TriThumb" component={TriThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="TrfThumb" component={TrfThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="PowThumb" component={PowThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="ResThumb" component={ResThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="BThumb" component={BThumb} durationInFrames={1} fps={FPS} width={W} height={H} />

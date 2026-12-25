@@ -20,7 +20,7 @@ export const Trf5 = () => {
   const boxes = at(frame, 47.6, 1.2);
   const second = frame >= T(27.4);
   const pose = [
-    cam([-3 + t * 0.6, 1.4, 12], [0, 0.4, 0]), cam([track(t, [[4, -5], [27, 2], [44, 4]]), 2.6, track(t, [[4, 19], [27, 20.5], [44, 19.5]])], [0, 0.2, 0]), cam([track(t, [[44, 5], [50, -3], [58, 1]]), 2.4, 20], [track(t, [[44, 1.4], [49, -0.8], [53, 1.0], [58, 0]]), 0, 0]),
+    cam([-3 + t * 0.6, 1.4, 12], [0, 0.4, 0]), cam([track(t, [[4, -3], [27, 2], [44, 4]]), 2.4, track(t, [[4, 20.5], [27, 21], [44, 21]])], [0.2, -0.7, 0]), cam([track(t, [[44, 5], [50, -3], [58, 1]]), 2.4, 21], [track(t, [[44, 1.0], [49, -0.6], [53, 0.8], [58, 0]]), -0.8, 0]),
   ][Math.min(mode, 2)];
   return (
     <Film voice={VOICE(5)} frames={FRAMES} world={
@@ -30,7 +30,7 @@ export const Trf5 = () => {
         {mode === 2 ? <Grid t={t} hot={0} boxes={boxes} /> : null}
       </Studio>
     }>
-      {mode === 2 ? <><Mark pose={pose} p={[-5.9, 1.4, 1.4]} size={36} color={INK.v} opacity={at(frame, 48.7) * op}>step up</Mark><Mark pose={pose} p={[5.5, 1.4, 1.4]} size={36} color={INK.i} opacity={at(frame, 50.7) * op}>step down</Mark></> : null}
+      {mode === 2 ? <><Mark pose={pose} p={[-5.9, -1.95, 2.2]} dy={18} size={34} color="#fff" opacity={at(frame, 48.7) * op}>step up</Mark><Mark pose={pose} p={[5.5, -1.95, 2.2]} dy={18} size={34} color="#fff" opacity={at(frame, 50.7) * op}>step down</Mark></> : null}
       <Glass opacity={mode === 1 ? span(frame, T(10.8), T(43.6)) : 0}>
         <Num label="Sent at" value={second ? (frame < T(28.4) ? '…' : '100,000') : '10,000'} unit="V" color={INK.v} />
         <Num label="Current" value={second ? (frame < T(31.3) ? '…' : '10') : frame < T(13.3) ? '…' : '100'} unit="A" color={INK.i} />

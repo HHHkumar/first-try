@@ -24,7 +24,7 @@ export const Trf4 = () => {
   const more = at(frame, 58.1, 1.2);
   const w = t * 2.4;
   const pose = [
-    cam([3, 2, 18.5], [0, 0.3, 0]), cam([-2, 1.4, 17], [0, 0.3, 0]), cam([-2 + (t - 21) * 0.2, 1, 17.5], [0, 0.2, 0]), cam([2 - (t - 37) * 0.4, 1.6, 15], [0, 0, 0]), cam([track(t, [[46, 3], [58, -3], [68, 0]]), 1.8, 18.5], [track(t, [[46, 0.8], [58, -0.6], [68, 0]]), 0.3, 0]),
+    cam([3, 2, 18.5], [0, 0.3, 0]), cam([-2, 1.4, 19], [0, -0.4, 0]), cam([-2 + (t - 21) * 0.2, 1, 17.5], [0, 0.2, 0]), cam([2 - (t - 37) * 0.4, 1.6, 15], [0, 0, 0]), cam([track(t, [[46, 3], [58, -3], [68, 0]]), 1.8, 18.5], [track(t, [[46, 0.8], [58, -0.6], [68, 0]]), 0.3, 0]),
   ][Math.min(mode, 4)];
   return (
     <Film voice={VOICE(4)} frames={FRAMES} world={
@@ -37,7 +37,7 @@ export const Trf4 = () => {
       </Studio>
     }>
       {mode === 1 ? <><Mark pose={pose} p={seesawBall(-tilt, -1)} dy={8} size={46} opacity={op}>I</Mark><Mark pose={pose} p={seesawBall(-tilt, 1)} dy={8} size={46} opacity={op}>V</Mark></> : null}
-      {mode === 4 ? <><Mark pose={pose} p={[0, 0.9, 0]} size={36} color={INK.b} opacity={at(frame, 50.6) * op}>the first field</Mark><Mark pose={pose} p={[0, 0.1, 0]} size={36} color="#c9a8ff" opacity={at(frame, 54.6) * op}>the lamp’s field pushes back</Mark></> : null}
+      {mode === 4 ? <><Mark pose={pose} p={[0, 0.9, 0]} size={36} color={INK.b} opacity={at(frame, 50.6) * op}>first field</Mark><Mark pose={pose} p={[0, 0.1, 0]} size={36} color="#c9a8ff" opacity={at(frame, 54.6) * op}>pushes back</Mark></> : null}
       <Glass opacity={mode === 1 ? span(frame, T(13.0), T(21.0)) : 0}><Num label="Voltage" value={frame < T(17.4) ? '× 1' : '× 10'} color={P2} /><Num label="Current" value={frame < T(20.0) ? '× 1' : '÷ 10'} color={P1} /><Num label="Power" value="same" color={INK.p} show={at(frame, 13.5)} /></Glass>
       <Cap opacity={span(frame, T(0.2), T(7.9))} kicker={frame < T(5.8) ? 'More turns, more voltage' : 'No'} title={frame < T(3.5) ? 'Just by adding wire?' : frame < T(5.8) ? 'Have you made energy from nothing?' : 'Look at the current'} />
       <Cap opacity={span(frame, T(8.3), T(21.0))} kicker={frame < T(15.8) ? 'An ideal transformer' : 'Power = voltage × current'} title={frame < T(12.9) ? 'Gives out exactly the power it takes in' : frame < T(15.8) ? 'Power = voltage × current' : frame < T(18.4) ? 'Voltage up ten times' : 'Voltage up ten times, current down ten times'} />

@@ -14,7 +14,7 @@ export const STRIP: Entry[] = [
   { year: '1831', name: 'Faraday’s ring' },
   { year: '1884', name: 'Gaulard and Gibbs' },
   { year: '1885', name: 'Budapest' },
-  { year: '1886', name: 'Great Barrington' },
+  { year: '1886', name: 'Stanley' },
 ];
 export const P1 = '#ff4fa3'; // first coil
 export const P2 = '#35c9ff'; // second coil
@@ -117,7 +117,7 @@ export const Trafo = ({ t, w = t * 2.4, n1 = 9, n2 = 9, h1 = 2.4, h2 = 2.4, on =
       <Core lam={lam} gap={gap} warm={warm} stretch={stretch} />
       <Flux v={s * flux * on} run={c * 1.2} />
       <Winding x={-LX} n={n1} color={mix(P1, '#ff3b1f', hot)} h={h1} wire={wire1} glow={0.12 + 0.3 * Math.abs(s) * on + 0.5 * hot} />
-      {second ? <Winding x={LX} n={n2} color={P2} h={h2} side={1} wire={wire2} glow={0.12 + 0.3 * Math.abs(s) * load} /> : null}
+      {second ? <Winding x={LX} n={n2} color={mix(P2, '#ff5a2c', hot)} h={h2} side={1} wire={wire2} glow={0.12 + 0.3 * Math.abs(s) * load} /> : null}
       {supply ? (
         <>
           <Wire3D pts={[[X1, CY + h1 / 2, 0], [-7.4, CY + h1 / 2, 0], [-7.4, CY + 0.85, 0]]} beads={5} flow={-c * 0.8 * on * draw} color={P1} />
@@ -157,8 +157,8 @@ export const Ring = ({ v, run, close = 1, coils = 1, spin = 0 }: { v: number; ru
       {coils > 0.5 ? <Pipe f={wrap(0.62, 0.88, 11)} m={gloss({ color: P2, metal: 0.6, glow: step(0.12 + 0.3 * g, 20) })} r={0.085} n={300} sides={8} dep={`b${close.toFixed(4)}`} /> : null}
       {g > 0.03 ? Array.from({ length: 16 }, (_, k) => {
         const u = (((k / 16 + run * 0.05) % 1) + 1) % 1;
-        const a = pt(u, 0.46, PI / 2);
-        const b = pt(Math.min(0.9999, u + 0.004), 0.46, PI / 2);
+        const a = pt(u, 0.56, PI / 2);
+        const b = pt(Math.min(0.9999, u + 0.004), 0.56, PI / 2);
         const s = Math.sign(v);
         return <Tip key={k} p={a} d={[(b[0] - a[0]) * s, (b[1] - a[1]) * s, 0.0001]} r={0.12} m={gloss({ color: FL, glow: 0.75, opacity: Math.min(1, g * 1.6) })} />;
       }) : null}
@@ -212,12 +212,14 @@ export const PoleCan = ({ t }: { t: number }) => (
   <>
     <Rod a={[0, GROUND, 0]} b={[0, 4.4, 0]} r={0.17} m={gloss({ color: '#9a72d8' })} />
     <Rod a={[-1.6, 3.9, 0]} b={[1.6, 3.9, 0]} r={0.1} m={gloss({ color: '#9a72d8' })} />
+    <Rod a={[0, GROUND, -16]} b={[0, 4.4, -16]} r={0.17} m={gloss({ color: '#9a72d8' })} />
+    <Rod a={[-1.8, 4.05, -16]} b={[1.8, 4.05, -16]} r={0.1} m={gloss({ color: '#9a72d8' })} />
     <Cyl p={[0, 1.7, 0.85]} r={0.85} h={2.0} m={gloss({ color: '#5b46d8', soft: 0.1 })} />
     <Cyl p={[0, 2.75, 0.85]} r={0.9} h={0.16} m={gloss({ color: '#8f7bff' })} />
     {[-0.4, 0.4].map((x) => <object3D key={x}><Rod a={[x, 2.8, 0.85]} b={[x, 3.35, 0.85]} r={0.12} m={gloss({ color: '#5ff5e0' })} /><Rod a={[x, 3.35, 0.85]} b={[x * 3.4, 3.95, 0]} r={0.035} m={gold()} /></object3D>)}
-    {[-1.4, 1.4].map((x) => <Span key={x} a={[x, 4.05, -14]} b={[x, 4.05, 9]} color={INK.v} r={0.04} sag={0.5} />)}
+    {[-1.4, 1.4].map((x) => <object3D key={x}><Span a={[x, 4.05, -16]} b={[x, 3.98, 0]} color={INK.v} r={0.035} sag={0.7} spread={3} /><Span a={[x, 3.98, 0]} b={[x, 4.6, 24]} color={INK.v} r={0.035} sag={0.4} spread={3} /></object3D>)}
     {[-1, 1].map((s) => <object3D key={s}><House p={[s * 5.2, GROUND, 0.6]} s={1.5} roof={s < 0 ? '#ff7a5c' : '#5ff5e0'} /><Span a={[s * 0.8, 1.3, 0.9]} b={[s * 4.4, 0.4, 0.8]} color={P2} r={0.035} sag={0.4} /></object3D>)}
-    <Motes n={120} color={INK.p} put={(_, [a, b, c, d]) => { const u = (a + t * 0.15) % 1; return { p: [(b < 0.5 ? -1 : 1) * (0.8 + 3.6 * u), 1.3 - 0.9 * u - 0.4 * Math.sin(u * PI) + (c - 0.5) * 0.12, 0.9], size: 0.05 + 0.04 * d, a: 0.9 }; }} />
+    <Motes n={36} color={INK.p} put={(_, [a, b, c, d]) => { const u = (a + t * 0.15) % 1; return { p: [(b < 0.5 ? -1 : 1) * (0.8 + 3.6 * u), 1.3 - 0.9 * u - 0.4 * Math.sin(u * PI) + (c - 0.5) * 0.12, 0.9], size: 0.05 + 0.04 * d, a: 0.9 }; }} />
   </>
 );
 
@@ -270,7 +272,7 @@ export const Seesaw = ({ tilt }: { tilt: number }) => {
     </>
   );
 };
-export const seesawBall = (tilt: number, side: number): V3 => { const a = -0.34 * tilt; const x = side * 4.6; const y = 1.05; return [x * Math.cos(a) - y * Math.sin(a), -0.3 + x * Math.sin(a) + y * Math.cos(a), 0.9]; };
+export const seesawBall = (tilt: number, side: number): V3 => { const a = -0.34 * tilt; const x = side * 4.6; const y = 1.05; return [x * Math.cos(a) - y * Math.sin(a), -0.3 + x * Math.sin(a) + y * Math.cos(a), 0]; };
 
 /** Pedals, chain and back wheel. `front` is the chain wheel's size; a is how far the pedals have turned. */
 export const Gears = ({ a, front, wheel }: { a: number; front: number; wheel: number }) => {
@@ -313,7 +315,7 @@ export const Station = ({ p, t, s = 1 }: { p: V3; t: number; s?: number }) => (
     {[-0.9, 0.7].map((x, k) => (
       <object3D key={x}>
         <mesh geometry={CHIMNEY} material={gloss({ color: k ? '#ff9ac6' : '#e8327f', soft: 0.2 })} position={[x, 3.6, -0.5]} />
-        <Motes n={110} color="#c9bdf5" put={(_, [a, b, c, d]) => { const u = (a + t * 0.1) % 1; return { p: [x + u * 1.6 + (b - 0.5) * (0.5 + u), 5 + u * 2.4, -0.5 + (c - 0.5) * (0.5 + u)], size: 0.1 + 0.14 * d, a: 0.35 * (1 - u) }; }} />
+        <Motes n={320} color="#c9bdf5" put={(_, [a, b, c, d]) => { const u = (a + t * 0.1) % 1; return { p: [x + u * 1.6 + (b - 0.5) * (0.5 + u), 5 + u * 2.4, -0.5 + (c - 0.5) * (0.5 + u)], size: 0.04 + 0.05 * d, a: 0.4 * (1 - u) }; }} />
       </object3D>
     ))}
   </object3D>
@@ -323,12 +325,18 @@ const POSTS = [-4.2, -0.2, 3.8];
 export const Grid = ({ t, hot, boxes = 0, lit = 1 }: { t: number; hot: number; boxes?: number; lit?: number }) => {
   const c = mix(INK.i, '#ff5a2c', hot);
   const y = GROUND;
-  const pts: V3[] = [[-7.6, y - 0.4, 0], ...POSTS.map((x): V3 => [x, y, 0]), [7.4, y - 2.2, 0]];
+  // the ends of the line: the buildings at first, then the terminals of the two transformers
+  const ends = (k: number, j: number): V3 => {
+    const q: V3 = k ? [6.5, y + 1.75, 0.8 + (j - 1) * 0.3] : [-6.6, y + 2.3, (j - 1) * 0.6];
+    const b: V3 = [(k ? 5.5 : -5.9) + (j - 1) * 0.78, y + 2.76, 1.23];
+    return [0, 1, 2].map((n) => q[n] + (b[n] - q[n]) * boxes) as unknown as V3;
+  };
+  const rows: V3[][] = [[0, 1, 2].map((j) => ends(0, j)), ...POSTS.map((x) => hang([x, y, 0], 0.82).map((u, j): V3 => [u[0], u[1], (j - 1) * 0.5])), [0, 1, 2].map((j) => ends(1, j))];
   return (
     <>
       <Station p={[-8.2, y, 0]} t={t} s={0.95} />
       {POSTS.map((x) => <Pylon key={x} p={[x, y, 0]} s={0.82} />)}
-      {pts.slice(1).flatMap((q, k) => { const a = hang(pts[k], 0.82); const b = hang(q, 0.82); return a.map((u, j) => <Span key={`${k}${j}`} a={[u[0], u[1], (j - 1) * 0.5]} b={[b[j][0], b[j][1], (j - 1) * 0.5]} color={c} r={0.045} sag={0.45} spread={5 + 3 * step(hot)} />); })}
+      {rows.slice(1).flatMap((b, k) => rows[k].map((a, j) => <Span key={`${k}${j}`} a={a} b={b[j]} color={c} r={0.045} sag={k === 0 || k === 3 ? 0.25 : 0.45} spread={5 + 3 * step(hot)} />))}
       <House p={[7.2, y, 0.8]} s={1.0} lit={lit} />
       <House p={[9.2, y, -0.6]} s={1.0} lit={lit} color="#5a48c0" roof="#5ff5e0" />
       {boxes > 0.02 ? [-5.9, 5.5].map((x, k) => <object3D key={x} position={[x, y + 0.98 * boxes, 1.4]} scale={0.34 * boxes}><Big t={t} s={1} /><Neon f={(u) => [4.9 * Math.cos(u * TAU), -2.6, 3.6 * Math.sin(u * TAU)]} color={k ? P2 : P1} r={0.09} n={60} closed dep={0} /></object3D>) : null}
@@ -464,12 +472,12 @@ export const OnBattery = ({ t, join, field, hot, flash }: { t: number; join: num
       <Winding x={-LX} n={9} color={mix(P1, '#ff3b1f', hot)} glow={0.12 + 0.7 * hot} />
       <Winding x={LX} n={9} color={P2} side={1} />
       <Wire3D pts={[[X1, CY + 1.2, 0], [-7.4 + (1 - join) * 1.2, CY + 1.2 + (1 - join) * 0.9, 0]]} beads={join > 0.98 ? 3 : 0} flow={t * (0.4 + hot * 3)} color={mix(P1, '#ff3b1f', hot)} />
-      <Wire3D pts={[[-7.4, CY - 1.45, 0], [X1, CY - 1.2, 0]]} beads={join > 0.98 ? 3 : 0} flow={t * (0.4 + hot * 3)} color={mix(P1, '#ff3b1f', hot)} />
-      <Battery p={[-7.4, CY - 0.1, 0]} />
+      <Wire3D pts={[[-7.4, CY - 1.2, 0], [X1, CY - 1.2, 0]]} beads={join > 0.98 ? 3 : 0} flow={t * (0.4 + hot * 3)} color={mix(P1, '#ff3b1f', hot)} />
+      <Battery p={[-7.4, CY, 0]} s={0.86} />
       <Wire3D pts={[[LX + 1.58, CY + 1.2, 0], [7.6, CY + 1.2, 0], [7.6, CY + 0.55, 0]]} />
       <Wire3D pts={[[7.2, CY - 0.45, 0], [6.8, CY - 0.45, 0], [6.8, CY - 1.2, 0], [LX + 1.58, CY - 1.2, 0]]} />
       <Bulb p={[7.6, CY + 0.35, 0]} on={step(flash, 24)} s={1.15} />
-      {hot > 0.05 ? <Motes n={700} color={hot > 0.7 ? '#ffb27c' : '#ff8a4c'} put={(_, [a, b, c, d]) => { const u = (a + t * 0.3) % 1; const q = b * TAU; return { p: [-LX + 1.1 * Math.cos(q) * (1 + u * 0.6), CY - 1.2 + c * 2.4 + u * 3, 1.1 * Math.sin(q) * (1 + u * 0.6)], size: 0.05 + 0.08 * d, a: hot * 0.8 * (1 - u) }; }} /> : null}
+      {hot > 0.05 ? <Motes n={700} color={hot > 0.7 ? '#ffb27c' : '#ff8a4c'} put={(_, [a, b, c, d]) => { const u = (a + t * 0.3) % 1; const q = b * TAU; return { p: [-LX + 1.1 * Math.cos(q) * (1 + u * 0.6), CY - 1.2 + c * 2.4 + u * 3, 1.1 * Math.sin(q) * (1 + u * 0.6)], size: 0.03 + 0.045 * d, a: hot * 0.8 * (1 - u) }; }} /> : null}
     </>
   );
 };
@@ -493,6 +501,6 @@ export const DcMotor = ({ a, g }: { a: number; g: number[] }) => (
         {[-1, 1].map((s) => <Rod key={`c${s}`} a={[s * 0.35, 0, 1.6]} b={[s * 0.35, 0, 2.8]} r={0.24} m={gold()} />)}
       </object3D>
     </object3D>
-    {g[2] > 0.02 ? <><Battery p={[0, -1.9, 4.2]} s={0.6 * g[2]} />{[-1, 1].map((s) => <Rod key={s} a={[s * 0.3, -1.7, 3.8]} b={[s * 0.62, 0.0, 3.0]} r={0.05 * g[2]} m={steel()} />)}</> : null}
+    {g[2] > 0.02 ? <><Battery p={[0, -1.75, 3.2]} s={0.5 * g[2]} />{[-1, 1].map((s) => <Rod key={s} a={[s * 0.3, -1.2, 3.1]} b={[s * 0.64, 0.05, 2.4]} r={0.05 * g[2]} m={steel()} />)}</> : null}
   </>
 );

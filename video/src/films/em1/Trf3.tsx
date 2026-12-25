@@ -26,8 +26,8 @@ export const Trf3 = () => {
   const volts = ramp(frame, T(39.4), T(41.8));
   const share = at(frame, 11.0);
   const pose = [
-    cam([-4, 2.2, 18.5], [0, 0.3, 0]), cam([track(t, [[4, -7], [13, -3], [23, 3]]), 2, track(t, [[4, 12], [13, 14], [23, 15]])], [track(t, [[4, -2], [13, 0]]), 0.5, 0]), cam([3, 2.4, 16], [0, 0.4, 0]),
-    cam([-4, 1.6, 15.5], [-2.2, 0.4, 0]), cam([3.5, 1.8, 17], [1.2, 0.4, 0]), cam([0, 2, 20], [0, 0.3, 0]), cam([-1, 2, 18.5], [0, 0.3, 0]),
+    cam([-4, 2.2, 18.5], [0, 0.3, 0]), cam([track(t, [[4, -7], [13, -3], [23, 3]]), 2, track(t, [[4, 14], [13, 16], [23, 17]])], [track(t, [[4, -2], [13, 0]]), 0.1, 0]), cam([3, 2.4, 16.5], [-0.6, 0.1, 0]),
+    cam([-4, 1.6, 16.5], [-2.0, 0.2, 0]), cam([3.5, 1.8, 17], [1.2, 0.4, 0]), cam([0, 2, 20], [0, 0.3, 0]), cam([-1, 2, 18.5], [0, 0.3, 0]),
   ][Math.min(mode, 6)];
   return (
     <Film voice={VOICE(3)} frames={FRAMES} dim={mode === 5 ? op : 0} world={
@@ -42,7 +42,7 @@ export const Trf3 = () => {
           </>
         ) : null}
         {mode === 2 ? <Coins n={coins} /> : null}
-        {mode === 3 ? <Trafo t={t} n1={14} lamp={0.7} /> : null}
+        {mode === 3 ? <Trafo t={t} n1={14} second={false} /> : null}
         {mode === 4 || mode === 6 ? <Trafo t={t} n1={9} n2={n2} h2={0.9 + (n2 - 3) * 0.14} lamp={0.25 + (n2 - 3) * 0.068} /> : null}
       </Studio>
     }>

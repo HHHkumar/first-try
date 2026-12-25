@@ -25,7 +25,7 @@ export const Trf8 = () => {
   const f = span(frame, T(3.2), T(21.9));
   const g = (s: number) => at(frame, s, 0.5);
   const pose = [
-    cam([-3 + t * 0.25, 2, 18.5], [0, -0.7, 0]), cam([3, 1.8, 17.5], [0, 0.3, 0]), cam([1, 1.2, 15], [0, 0.4, 0]), cam([2, 1.8, 16], [0, 0.2, 0]), cam([track(t, [[42, -5], [50, -1], [55, 3], [60, -5], [67, -6]]), 2, track(t, [[42, 16], [50, 18.5], [60, 15], [67, 13]])], [track(t, [[42, -2.4], [50, 0], [55, 1.0], [60, -2.4]]), 0.4, 0]), cam([1, 1.6, 17.5], [0, 0.3, 0]),
+    cam([-3 + t * 0.25, 2, 24], [0, 0.4, 0]), cam([3, 1.8, 17.5], [0, 0.3, 0]), cam([1, 1.2, 15], [0, 0.4, 0]), cam([2, 1.8, 16], [0, 0.2, 0]), cam([track(t, [[42, -5], [50, -1], [55, 3], [60, -5], [67, -6]]), 2, track(t, [[42, 16], [50, 18.5], [60, 15], [67, 13]])], [track(t, [[42, -2.4], [50, 0], [55, 1.0], [60, -2.4]]), 0.4, 0]), cam([1, 1.6, 17.5], [0, 0.3, 0]),
   ][Math.min(mode, 5)];
   return (
     <Film voice={VOICE(8)} frames={FRAMES} dim={mode === 0 ? 0.35 * f : 0} world={
@@ -38,9 +38,9 @@ export const Trf8 = () => {
       </Studio>
     }>
       {mode === 0 ? (
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 90, textAlign: 'center', fontFamily: 'Sora', fontSize: 104, fontWeight: 300, letterSpacing: -2, opacity: op, textShadow: '0 0 60px rgba(8,4,26,0.9)' }}>
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 66, textAlign: 'center', color: '#fff', fontFamily: 'Sora', fontSize: 104, fontWeight: 300, letterSpacing: -2, opacity: op, textShadow: '0 0 60px rgba(8,4,26,0.9)' }}>
           <span style={{ opacity: g(3.1), color: INK.p }}>E</span><span style={{ opacity: g(4.4) }}> = 4.44</span><span style={{ opacity: g(7.0), color: INK.i }}> × f</span><span style={{ opacity: g(8.2), color: P1 }}> × N</span><span style={{ opacity: g(10.0), color: FL }}> × Φ</span><span style={{ opacity: g(10.0), color: FL, fontSize: 52 }}>max</span>
-          <div style={{ fontSize: 58, marginTop: 14 }}><span style={{ opacity: g(13.0) }}>4.44</span><span style={{ opacity: g(13.0), color: INK.i }}> × 50</span><span style={{ opacity: g(15.0), color: P1 }}> × 100</span><span style={{ opacity: g(17.0), color: FL }}> × 0.01</span><span style={{ opacity: g(19.8), color: INK.p }}> = 222 V</span></div>
+          <div style={{ fontSize: 58, marginTop: 6 }}><span style={{ opacity: g(13.0) }}>4.44</span><span style={{ opacity: g(13.0), color: INK.i }}> × 50</span><span style={{ opacity: g(15.0), color: P1 }}> × 100</span><span style={{ opacity: g(17.0), color: FL }}> × 0.01</span><span style={{ opacity: g(19.8), color: INK.p }}> = 222 V</span></div>
         </div>
       ) : null}
       <Glass opacity={mode === 1 ? op : 0}><Num label="Frequency" value={fast > 0.5 ? 'higher' : '50 Hz'} color={INK.i} /><Num label="Volts from each turn" value={frame < T(26.6) ? '…' : 'more'} color={INK.p} /></Glass>
