@@ -695,6 +695,48 @@ CHAPTERS
 
 ---
 
+## 14. The Transformer (Electrical Machines 1)
+
+**Files:** `release/em1/thumbnail.png` · `release/em1/the-transformer.srt` · length LENGTH
+
+**Title:** Transformer Explained in 3D: Working, Losses, EMF | KPTCL, KPCL AE/JE
+
+**Title to test against it:** Two Coils That Never Touch: How a Transformer Really Works
+
+**Description:**
+```
+How a transformer works, explained in 3D: two coils that never touch, and a lamp that lights anyway.
+
+A transformer has no moving parts, yet without it electricity could not reach the next town. This video builds one from ideas you already have, shows where its losses hide, and ends with the mistake that burns it out.
+
+You will learn:
+• How power crosses from the primary to the secondary
+• Why the voltages follow the turns
+• Why the current comes down when the voltage goes up
+• Why power is sent at high voltage: 100 kW lost, or only 1 kW
+• Copper loss, hysteresis loss and eddy current loss
+• Why the core is built from thin sheets
+• When the efficiency is greatest
+• The EMF equation: E = 4.44 f N Φmax
+• Why a transformer must never be connected to DC
+• Faraday, Gaulard and Gibbs, the Budapest team, and Stanley
+
+📝 Practise MCQs: https://electricalmcqs.in/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+CHAPTERTIMES
+
+#transformer #electricalmachines #electricalengineering
+```
+
+**Tags:**
+`transformer, transformer working principle, how transformer works, transformer explained, step up transformer, step down transformer, turns ratio, emf equation of transformer, 4.44 f n phi, transformer losses, copper loss, iron loss, hysteresis loss, eddy current loss, laminated core, maximum efficiency of transformer, transformer on dc supply, electrical machines, KPTCL AE, KPCL AE, transformer mcq`
+
+---
+
 ## Notes on search optimisation
 
 - **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
@@ -704,5 +746,5 @@ CHAPTERS
 - **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
 - **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
 - **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
-- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, so "Up next" follows the series.
+- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14 into a new playlist, "Electrical Machines", so "Up next" follows the series.
 - Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.

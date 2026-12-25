@@ -1,6 +1,6 @@
 # Electrical Machines 2: The DC Generator and Motor
 
-**Draft for approval. Not voiced.** Second film of the series, in the studio look, about ten and a half minutes. Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken.
+**Draft for approval. Not voiced.** Second film of the series, in the studio look, about nine minutes. Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken.
 
 The series: 1 Transformer · **2 DC generator and motor** · 3 Induction motor · 4 Synchronous generator · 5 Synchronous motor · 6 Small motors around the house
 
@@ -94,7 +94,7 @@ Then came the Vienna exhibition of eighteen seventy-three. Zénobe Gramme had bu
 
 One generator was making electricity. The other was using it, as a motor. Power had travelled along a wire.
 
-In eighteen eighty-eight, Frank Sprague put such motors under the trams of Richmond, in America. About a hundred cities soon followed.
+In eighteen eighty-eight, Frank Sprague put such motors under the trams of Richmond, in America. Many other cities soon followed.
 
 And on the third of February, nineteen twenty-five, India's first electric train ran in Bombay, from Victoria Terminus to Kurla. It too ran on direct current.
 
