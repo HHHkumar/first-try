@@ -185,3 +185,123 @@ Here is the trick to remember it: the word CIVIL. In a capacitor, C, current com
 And this timing gap has a strange side effect. A coil or a capacitor can hold back the current without getting warm. It borrows energy for its field, then hands it straight back. Engineers call that reactance, and it is why loudspeakers can send the bass to one speaker and the treble to another.
 
 The full video is Out of Step, on our channel. Follow for more.
+
+---
+
+## 10. 60 + 80 = 100?
+
+**On screen:** A resistor and a coil in series. 60 V, then 80 V, then the digits spin and land on 100 V.
+
+Sixty volts plus eighty volts equals one hundred volts. And the meter is not broken.
+
+Here is a resistor and a coil on an alternating supply. Sixty volts across one. Eighty across the other. So across both, you expect a hundred and forty. You get one hundred.
+
+**On screen:** The two waves, then a turning arrow drawing each one.
+
+Because these voltages are waves, and the coil's wave is out of step. When one is at its peak, the other is at zero.
+
+So turn each wave into an arrow. Its length is the size of the wave. Its angle is the timing.
+
+**On screen:** The arrows added tip to tail; the gold arrow closes the triangle.
+
+The resistor's arrow points to the right. Sixty long. The coil's is a quarter turn ahead, so it points straight up. Eighty long.
+
+Now join them, tip to tail. It is a right-angled triangle. Sixty squared, plus eighty squared, is ten thousand. And its square root is one hundred.
+
+**On screen:** The triangle relabelled: resistance, reactance, impedance.
+
+Divide that triangle by the current, and you get the most useful idea in AC: impedance. Resistance along the bottom, reactance up the side, impedance across.
+
+These arrows are called phasors, and they turned pages of calculus into one triangle.
+
+The full video is The Turning Arrow, on our channel. Follow for more.
+
+---
+
+## 11. Ten volts in, 158 volts out
+
+**On screen:** A small 10 V supply. A voltmeter swings onto the coil and races up to 158 V.
+
+I put ten volts into this circuit. And the coil shows a hundred and fifty-eight.
+
+I have not broken any law. Watch.
+
+Next to the coil is a capacitor. It also shows a hundred and fifty-eight volts. But measure across the two together, and you get almost nothing.
+
+**On screen:** Two tall arrows, one up and one down, the same length.
+
+Because one is pushing up exactly when the other is pushing down. Both voltages are real. They just cancel, so the supply never feels them.
+
+So where did the big voltage come from?
+
+**On screen:** A child on a swing, going higher with every small push.
+
+Think of a child on a swing. Push at random, and not much happens. Push once each time the swing comes back, and tiny pushes build into a huge swing.
+
+The coil and the capacitor do the same. They pass energy back and forth, at a rhythm of their own. Match that rhythm, and small pushes add up.
+
+That is resonance, and it happens at only one frequency.
+
+**On screen:** A sharp golden peak slides along a row of radio stations, lighting one at a time.
+
+It is how a radio picks one station out of hundreds. Turn the knob, and you move the peak.
+
+The full video is Resonance, on our channel. Follow for more.
+
+---
+
+## 12. Where did 460 watts go?
+
+**On screen:** A motor with a voltmeter at 230 V and an ammeter at 10 A. The sum 2 300 appears, then the wattmeter stops at 1 840.
+
+Two hundred and thirty volts. Ten amperes. That should be two thousand three hundred watts. The meter says one thousand eight hundred and forty.
+
+So where did four hundred and sixty watts go?
+
+Nowhere. They were never used.
+
+**On screen:** Gold beads flow into the motor. Violet beads slide in and straight back out.
+
+Part of the current does real work, turning the shaft. The rest only builds the motor's magnetic field, then hands that energy straight back. In and out, a hundred times a second.
+
+**On screen:** A tall glass of lassi: the drink labelled real power, the froth labelled reactive power.
+
+Think of a tall glass of lassi. The drink is the real power, the part you wanted. The froth is the reactive power. And you still need a glass big enough for both.
+
+Divide the real power by volts times amperes, and you get the power factor. Here, zero point eight.
+
+It matters, because the wires must carry all of that current, and they heat up. That is why many factories pay extra for a poor power factor.
+
+**On screen:** A capacitor drops in beside the motor. The supply current falls from 10 A to 8 A.
+
+The fix? Put a capacitor beside the motor. It supplies the froth on the spot, and the current from the supply drops from ten amperes to eight.
+
+The full video is Power in AC, on our channel. Follow for more.
+
+---
+
+## 13. Why do power lines have three wires?
+
+**On screen:** A pylon against the aurora. The thick wires light up one by one: red, yellow, blue.
+
+Next time you pass a power line, count the thick wires. Three. Or six. Or twelve. Almost always a multiple of three.
+
+But a lamp needs only two. So why three?
+
+**On screen:** Three separate circuits, six wires. The three return wires slide together into one.
+
+Start with three separate circuits. That is six wires. Now time them so each one runs a third of a cycle behind the last, and join their three return wires into one.
+
+**On screen:** Three arrows, tip to tail, close into a triangle. "Total 0."
+
+If the three loads match, add up the currents in that shared wire, and they cancel. Not on average. At every single instant.
+
+A wire that carries nothing can be taken away. So six wires become three. The same power, with half the metal.
+
+**On screen:** Three rows of hills stack into one flat line. Then three coils in a ring, and one white arrow turning smoothly.
+
+And there is more. Each phase pulses, but the three together give perfectly steady power.
+
+Put three coils in a ring, and they make a magnetic field that turns by itself, with nothing moving. Drop a metal cage inside, and it spins. That is the motor behind pumps, lifts and factories.
+
+The full video is Three Phase, on our channel. Follow for more.
