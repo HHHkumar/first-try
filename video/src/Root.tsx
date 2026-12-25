@@ -130,6 +130,15 @@ import { Tri6, TRI6_FRAMES } from './films/ac6/Tri6';
 import { Tri7, TRI7_FRAMES } from './films/ac6/Tri7';
 import { Tri8, TRI8_FRAMES } from './films/ac6/Tri8';
 import { Tri9, TRI9_FRAMES } from './films/ac6/Tri9';
+import { Trf1, TRF1_FRAMES } from './films/em1/Trf1';
+import { Trf2, TRF2_FRAMES } from './films/em1/Trf2';
+import { Trf3, TRF3_FRAMES } from './films/em1/Trf3';
+import { Trf4, TRF4_FRAMES } from './films/em1/Trf4';
+import { Trf5, TRF5_FRAMES } from './films/em1/Trf5';
+import { Trf6, TRF6_FRAMES } from './films/em1/Trf6';
+import { Trf7, TRF7_FRAMES } from './films/em1/Trf7';
+import { Trf8, TRF8_FRAMES } from './films/em1/Trf8';
+import { Trf9, TRF9_FRAMES } from './films/em1/Trf9';
 import { TriThumb } from './films/ac6/TriThumb';
 import { PThumb } from './films/ac3/PThumb';
 import { S1, S1_FRAMES } from './films/shorts/S1';
@@ -244,6 +253,15 @@ const ac6 = [
   { id: 'Tri7', component: Tri7, frames: TRI7_FRAMES },
   { id: 'Tri8', component: Tri8, frames: TRI8_FRAMES },
   { id: 'Tri9', component: Tri9, frames: TRI9_FRAMES },
+  { id: 'Trf1', component: Trf1, frames: TRF1_FRAMES },
+  { id: 'Trf2', component: Trf2, frames: TRF2_FRAMES },
+  { id: 'Trf3', component: Trf3, frames: TRF3_FRAMES },
+  { id: 'Trf4', component: Trf4, frames: TRF4_FRAMES },
+  { id: 'Trf5', component: Trf5, frames: TRF5_FRAMES },
+  { id: 'Trf6', component: Trf6, frames: TRF6_FRAMES },
+  { id: 'Trf7', component: Trf7, frames: TRF7_FRAMES },
+  { id: 'Trf8', component: Trf8, frames: TRF8_FRAMES },
+  { id: 'Trf9', component: Trf9, frames: TRF9_FRAMES },
 ];
 const ac3 = [
   { id: 'P1', component: P1, frames: P1_FRAMES },
