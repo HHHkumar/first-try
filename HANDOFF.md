@@ -34,7 +34,7 @@ Last updated: 25 December 2026.
 
 **Film 2, DC generator and motor** (`em2`, compositions `Dcm1`–`Dcm9`, scenes in `src/films/em2/`): script approved, narration recorded (**never regenerate it**), built, audited, and the audit fixes done. Rebuild with `scripts/render-film.sh Dcm em2 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em2`. Upload text is entry 15. In `scenes.tsx`, `turn(t, points)` gives the angle for a speed that changes with time; use it instead of time × speed.
 
-**Delivered on 25 December 2026:** Shorts 10–13 and The Transformer (10:13).
+**Delivered on 25 December 2026:** Shorts 10–13, The Transformer (10:13), and DC Generator and Motor (9:14).
 
 **Next:** Electrical Machines 3 once its script is approved; Lab experiments for AC videos 4–6.
 

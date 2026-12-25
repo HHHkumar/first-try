@@ -747,7 +747,7 @@ CHAPTERS
 
 ## 15. DC Generator and Motor (Electrical Machines 2)
 
-**Files:** `release/em2/thumbnail.png` · `release/em2/dc-generator-and-motor.srt` · length LENGTH2
+**Files:** `release/em2/thumbnail.png` · `release/em2/dc-generator-and-motor.srt` · length 9:14
 
 **Title:** DC Motor and Generator in 3D: Commutator, Back EMF, Starter | KPTCL, KPCL AE/JE
 
@@ -777,7 +777,15 @@ You will learn:
 Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
-CHAPTERTIMES2
+0:00 One machine, two jobs
+0:44 The push on a wire
+1:47 The loop that gets stuck
+2:34 A ring cut in two
+3:40 Turn it by hand
+4:42 An accident in Vienna
+5:37 The motor that pushes back
+6:54 Shunt, series, and one warning
+8:08 Recap
 
 #dcmotor #electricalmachines #electricalengineering
 ```
