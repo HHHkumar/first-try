@@ -20,7 +20,7 @@ Last updated: 25 December 2026.
 
 **Waiting on the owner:**
 
-1. **Script approval:** Electrical Machines 4, synchronous generator (`script/machines-4-synchronous-generator.md`). Not voiced.
+1. **Script approval:** Electrical Machines 5, synchronous motor (`script/machines-5-synchronous-motor.md`). Not voiced.
 2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. The owner said yes on 25 December, but Netlify rejects the saved token (401), so it needs a new one (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
@@ -38,7 +38,9 @@ Last updated: 25 December 2026.
 
 **Film 3, The induction motor** (`em3`, compositions `Imo1`–`Imo9`, scenes in `src/films/em3/`): script approved, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (8:51). Rebuild with `scripts/render-film.sh Imo em3 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em3`. Upload text is entry 16. Slip is drawn as a gap that keeps growing; a fixed gap would be a synchronous motor.
 
-**Next:** Electrical Machines 4 once its script is approved; Lab experiments for AC videos 4–6.
+**Film 4, The synchronous generator** (`em4`, compositions `Sgn1`–`Sgn9`, scenes in `src/films/em4/`): script approved, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (9:25). Rebuild with `scripts/render-film.sh Sgn em4 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em4`. Upload text is entry 17. `Field`, `Salient`, `SteamSet`, `Sync` and `Tied` in its `scenes.tsx` are meant for reuse in film 5.
+
+**Next:** Electrical Machines 5 once its script is approved; Lab experiments for AC videos 4–6.
 
 **Separate project:** the Tipu Sultan film for "Hemanth Explains" has its own handoff, `HANDOFF-tipu-sultan.md`.
 
@@ -242,7 +244,7 @@ Conventions in a Short:
 
 ## 11. Next actions
 
-1. Get approval for `script/machines-3-induction.md`, then voice, build, audit, render and deliver it.
+1. Get approval for `script/machines-5-synchronous-motor.md`, then voice, build, audit, render and deliver it.
 2. Deploy Lab experiment 10 once the owner agrees (draft deploy first, section 9).
 3. Lab experiments for AC videos 4–6, if the owner wants them.
 4. If the owner asks, make stacked 9:16 versions of the long films for Instagram or Facebook.

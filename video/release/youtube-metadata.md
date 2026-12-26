@@ -845,6 +845,54 @@ CHAPTERS
 
 ---
 
+## 17. The Synchronous Generator (Electrical Machines 4)
+
+**Files:** `release/em4/thumbnail.png` · `release/em4/the-synchronous-generator.srt` · length 9:25
+
+**Title:** Synchronous Generator (Alternator) Explained in 3D: Voltage Regulation, Synchronising | KPTCL AE/JE
+
+**Title to test against it:** One Machine Lights a Whole City. How?
+
+**Description:**
+```
+Synchronous generator (alternator) explained in 3D: press a switch, follow the wire backwards, and it almost always ends at this machine.
+
+This video opens the machine that makes nearly all our electricity, and shows how hundreds of them keep step across a whole country.
+
+You will learn:
+• Why the magnet turns and the coil stands still
+• Excitation, slip rings, and the two "handles" of the machine
+• Synchronous speed: Ns = 120 × f ÷ P (3000, 1500 and 150 rpm at 50 Hz)
+• Cylindrical rotors for steam, salient poles for water
+• Armature reaction: what lagging and leading loads do to the voltage
+• Voltage regulation, with a worked example (480 V, 400 V, 20 %), and when it is negative
+• Synchronising: the four things that must match, and the dark lamp method
+• Lauffen 1891, Sivasamudram 1902, and one Indian grid since 31 December 2013
+• What happens when the steam is shut off
+
+📝 Practise MCQs: https://electricalmcqs.in/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+0:00 The machine behind every switch
+0:47 Turn the magnet, not the coil
+1:41 Inside the machine
+2:42 Why fifty hertz means three thousand
+3:50 What happens when you use it
+4:49 One number for the examination
+5:39 Joining the dance
+6:53 One grid, one heartbeat
+8:11 Recap
+
+#synchronousgenerator #alternator #electricalmachines
+```
+
+**Tags:** synchronous generator, alternator, alternator working principle, synchronous generator working, voltage regulation of alternator, armature reaction in alternator, synchronization of alternators, dark lamp method, salient pole rotor, cylindrical rotor, synchronous speed, excitation, slip rings, parallel operation of alternators, alternator 3d animation, electrical machines, KPTCL AE, KPTCL JE, KPCL, ESCOM, electrical mcqs
+
+---
+
 ## Notes on search optimisation
 
 - **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
@@ -854,5 +902,5 @@ CHAPTERS
 - **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
 - **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
 - **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
-- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–16 into a new playlist, "Electrical Machines", so "Up next" follows the series.
+- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–17 into a new playlist, "Electrical Machines", so "Up next" follows the series.
 - Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
