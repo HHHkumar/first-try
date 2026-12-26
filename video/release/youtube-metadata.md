@@ -893,6 +893,55 @@ CHAPTERS
 
 ---
 
+## 18. The Synchronous Motor (Electrical Machines 5)
+
+**Files:** `release/em5/thumbnail.png` · `release/em5/the-synchronous-motor.srt` · length 9:10
+
+**Title:** Synchronous Motor Explained in 3D: Starting, Load Angle, V Curves, Condenser | KPTCL AE/JE
+
+**Title to test against it:** This Motor Always Knows the Time. How?
+
+**Description:**
+```
+Synchronous motor explained in 3D: it runs at exactly one speed, at any load it can carry, and yet it cannot start by itself.
+
+This video begins with an old electric clock and ends with the V curve that every examiner loves.
+
+You will learn:
+• Why there is no slip: Ns = 120 × f ÷ P (1500 rpm with 4 poles at 50 Hz)
+• Why a synchronous motor is not self-starting
+• Three ways to start it: damper bars, a small motor on the shaft, an electronic drive
+• Hunting, and what damper windings do
+• Load angle and pull-out torque, with a rubber band
+• Excitation and V curves: under-excited lags, over-excited leads
+• Power factor correction and the synchronous condenser
+• Hopkinson 1884, Telluride 1891, and the clock of 1916
+
+Remember for the examination: for a generator it is the other way round. An over-excited generator works at a lagging power factor.
+
+📝 Practise MCQs: https://electricalmcqs.in/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+0:00 The motor that knows the time
+0:50 Two magnets, holding hands
+1:40 Why it will not start
+2:24 The cage comes back
+3:30 The rubber band
+4:31 The strange letter V
+5:39 The motor that does no work
+6:33 The twin machines, and the clock
+7:55 Recap
+
+#synchronousmotor #electricalmachines #vcurve
+```
+
+**Tags:** synchronous motor, synchronous motor working principle, why synchronous motor is not self starting, v curves of synchronous motor, synchronous condenser, load angle, pull out torque, hunting in synchronous motor, damper winding, over excited synchronous motor, power factor correction, synchronous speed, starting methods of synchronous motor, synchronous motor 3d animation, electrical machines, KPTCL AE, KPTCL JE, KPCL, ESCOM, electrical mcqs
+
+---
+
 ## Notes on search optimisation
 
 - **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
@@ -902,5 +951,5 @@ CHAPTERS
 - **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
 - **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
 - **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
-- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–17 into a new playlist, "Electrical Machines", so "Up next" follows the series.
+- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–18 into a new playlist, "Electrical Machines", so "Up next" follows the series.
 - Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
