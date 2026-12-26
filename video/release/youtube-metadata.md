@@ -977,7 +977,7 @@ CHAPTERS
 0:39 One phase can only push and pull
 1:50 Two pedals
 2:36 The part the size of a matchbox
-3:31 A strong start
+3:32 A strong start
 4:37 The smallest trick
 5:25 The motor that screams
 6:29 The people behind the fan

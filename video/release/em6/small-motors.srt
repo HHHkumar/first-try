@@ -1,0 +1,755 @@
+1
+00:00:00,667 --> 00:00:02,337
+It is a hot afternoon.
+
+2
+00:00:02,667 --> 00:00:05,457
+You switch on the fan, and it does not turn.
+
+3
+00:00:05,627 --> 00:00:07,137
+It only hums.
+
+4
+00:00:07,307 --> 00:00:09,607
+Now somebody takes a long stick,
+
+5
+00:00:09,627 --> 00:00:12,097
+and gives one blade a small push.
+
+6
+00:00:12,427 --> 00:00:14,617
+The fan starts, and runs.
+
+7
+00:00:14,747 --> 00:00:16,897
+Stop it, and push it the other way.
+
+8
+00:00:17,147 --> 00:00:18,417
+It runs the other way.
+
+9
+00:00:18,827 --> 00:00:20,497
+This is very strange.
+
+10
+00:00:20,747 --> 00:00:23,577
+The motor can run, but it cannot start.
+
+11
+00:00:23,627 --> 00:00:25,697
+And it does not know which way to go.
+
+12
+00:00:26,107 --> 00:00:29,457
+Every healthy fan in your house has this problem hidden
+
+13
+00:00:29,507 --> 00:00:33,207
+inside it, and a small part, the size of a matchbox,
+
+14
+00:00:33,227 --> 00:00:34,377
+that solves it.
+
+15
+00:00:34,507 --> 00:00:35,937
+Let's find that part.
+
+16
+00:00:40,067 --> 00:00:42,777
+A big motor gets three phases.
+
+17
+00:00:42,867 --> 00:00:46,817
+Its three coils take turns, and the field goes round.
+
+18
+00:00:47,027 --> 00:00:49,417
+Your house gets only one phase.
+
+19
+00:00:49,507 --> 00:00:52,777
+One coil, one current, going back and forth.
+
+20
+00:00:53,107 --> 00:00:55,337
+So the field does not go round.
+
+21
+00:00:55,427 --> 00:00:58,847
+It only grows, shrinks, and points the other way,
+
+22
+00:00:58,867 --> 00:01:00,457
+again and again.
+
+23
+00:01:00,627 --> 00:01:03,647
+Think of a child on a swing that you push from the front
+
+24
+00:01:03,667 --> 00:01:05,977
+and from the back with equal strength.
+
+25
+00:01:06,307 --> 00:01:08,137
+The child goes nowhere.
+
+26
+00:01:08,307 --> 00:01:10,297
+But here is a beautiful idea.
+
+27
+00:01:10,707 --> 00:01:13,327
+This one field, going back and forth,
+
+28
+00:01:13,347 --> 00:01:16,007
+is the same as two smaller fields,
+
+29
+00:01:16,027 --> 00:01:19,097
+turning in opposite directions at the same speed.
+
+30
+00:01:19,267 --> 00:01:21,367
+Add the two arrows at any moment,
+
+31
+00:01:21,387 --> 00:01:23,457
+and you get back the one arrow.
+
+32
+00:01:23,587 --> 00:01:26,687
+When the rotor stands still, one field pulls it to the
+
+33
+00:01:26,707 --> 00:01:29,207
+left, and the other pulls it to the right,
+
+34
+00:01:29,227 --> 00:01:30,457
+with equal strength.
+
+35
+00:01:30,707 --> 00:01:32,657
+So it only hums.
+
+36
+00:01:32,787 --> 00:01:35,767
+Give it a push to one side, and it moves along with one
+
+37
+00:01:35,787 --> 00:01:36,457
+of the two.
+
+38
+00:01:36,867 --> 00:01:40,047
+That one now holds it better, and the other one holds
+
+39
+00:01:40,067 --> 00:01:40,777
+it less.
+
+40
+00:01:41,107 --> 00:01:43,737
+The motor picks up speed, and runs.
+
+41
+00:01:44,067 --> 00:01:47,087
+It is called the double revolving field theory,
+
+42
+00:01:47,107 --> 00:01:49,977
+and it is a favourite question in examinations.
+
+43
+00:01:51,333 --> 00:01:53,963
+We cannot push every fan with a stick.
+
+44
+00:01:54,293 --> 00:01:57,243
+So how can we make it start by itself?
+
+45
+00:01:57,413 --> 00:02:00,123
+Think of a bicycle with only one pedal.
+
+46
+00:02:00,453 --> 00:02:02,593
+When the pedal is at the very top,
+
+47
+00:02:02,613 --> 00:02:05,123
+you can press down as hard as you like.
+
+48
+00:02:05,173 --> 00:02:06,523
+It does not turn.
+
+49
+00:02:06,693 --> 00:02:10,243
+Now add a second pedal, a quarter of a turn away.
+
+50
+00:02:10,373 --> 00:02:13,123
+When one is stuck, the other one works.
+
+51
+00:02:13,253 --> 00:02:14,923
+Do the same in the motor.
+
+52
+00:02:15,013 --> 00:02:17,873
+Beside the first coil, put a second coil,
+
+53
+00:02:17,893 --> 00:02:19,483
+a quarter of a turn away.
+
+54
+00:02:19,573 --> 00:02:23,083
+And its current must come a quarter of a cycle earlier.
+
+55
+00:02:23,173 --> 00:02:24,993
+When the first current is zero,
+
+56
+00:02:25,013 --> 00:02:27,233
+the second is at its highest.
+
+57
+00:02:27,253 --> 00:02:30,673
+The two take turns, and the field goes round.
+
+58
+00:02:30,693 --> 00:02:33,473
+But both coils are joined to the same supply.
+
+59
+00:02:33,493 --> 00:02:35,643
+How can the second current come early?
+
+60
+00:02:37,000 --> 00:02:40,700
+You already know a part that makes the current come early.
+
+61
+00:02:40,720 --> 00:02:42,020
+The capacitor.
+
+62
+00:02:42,040 --> 00:02:44,500
+In the film about coils and capacitors,
+
+63
+00:02:44,520 --> 00:02:48,380
+we saw that the current into a capacitor leads the voltage.
+
+64
+00:02:48,400 --> 00:02:51,620
+So we put a small capacitor in series with the second
+
+65
+00:02:51,640 --> 00:02:52,500
+coil.
+
+66
+00:02:52,520 --> 00:02:55,780
+One current comes late, the other comes early,
+
+67
+00:02:55,800 --> 00:02:59,300
+and between them there is nearly a quarter of a cycle.
+
+68
+00:02:59,320 --> 00:03:01,940
+That is the small part inside your fan.
+
+69
+00:03:01,960 --> 00:03:04,940
+In an ordinary ceiling fan it is only about two and a
+
+70
+00:03:04,960 --> 00:03:08,580
+half microfarads, and it stays connected all the time.
+
+71
+00:03:08,600 --> 00:03:11,620
+We call this a permanent capacitor motor.
+
+72
+00:03:11,640 --> 00:03:14,020
+When the capacitor grows old and weak,
+
+73
+00:03:14,040 --> 00:03:17,660
+the fan starts slowly, or it only hums.
+
+74
+00:03:17,680 --> 00:03:21,100
+Now you know why the electrician changes one small box,
+
+75
+00:03:21,120 --> 00:03:22,980
+and the fan is young again.
+
+76
+00:03:23,000 --> 00:03:25,460
+And if you want the fan to turn the other way,
+
+77
+00:03:25,480 --> 00:03:27,700
+turn one of the two coils around.
+
+78
+00:03:27,720 --> 00:03:28,740
+Only one.
+
+79
+00:03:28,760 --> 00:03:31,310
+If you turn both, nothing changes.
+
+80
+00:03:32,667 --> 00:03:37,527
+A fan is easy to start, because still air does not resist.
+
+81
+00:03:37,547 --> 00:03:40,127
+But a water pump, or a compressor,
+
+82
+00:03:40,147 --> 00:03:42,407
+is heavy from the first moment.
+
+83
+00:03:42,427 --> 00:03:44,647
+It needs a strong start.
+
+84
+00:03:44,667 --> 00:03:47,647
+So we use a much larger capacitor,
+
+85
+00:03:47,667 --> 00:03:49,847
+but only for a second or two.
+
+86
+00:03:49,867 --> 00:03:53,127
+When the motor reaches about three quarters of its speed,
+
+87
+00:03:53,147 --> 00:03:56,167
+two small weights on the shaft fly outwards,
+
+88
+00:03:56,187 --> 00:03:57,727
+and open a switch.
+
+89
+00:03:57,747 --> 00:03:59,847
+The second coil is disconnected,
+
+90
+00:03:59,867 --> 00:04:02,887
+and the motor runs on the first coil alone.
+
+91
+00:04:02,907 --> 00:04:06,407
+Because once it is moving, it does not need help.
+
+92
+00:04:06,427 --> 00:04:09,087
+That click you hear when some pumps start,
+
+93
+00:04:09,107 --> 00:04:12,127
+and again when they stop, is this switch.
+
+94
+00:04:12,147 --> 00:04:14,567
+It is called the centrifugal switch,
+
+95
+00:04:14,587 --> 00:04:17,847
+and the motor is a capacitor start motor.
+
+96
+00:04:17,867 --> 00:04:21,447
+If we want it cheaper still, we leave out the capacitor,
+
+97
+00:04:21,467 --> 00:04:24,487
+and wind the second coil with thin wire.
+
+98
+00:04:24,507 --> 00:04:28,407
+Thin wire has more resistance, so its current is a little
+
+99
+00:04:28,427 --> 00:04:30,087
+less late than the other.
+
+100
+00:04:30,107 --> 00:04:33,247
+It is only a small difference, but it is enough for a
+
+101
+00:04:33,267 --> 00:04:34,407
+light start.
+
+102
+00:04:34,427 --> 00:04:36,497
+That is the split phase motor.
+
+103
+00:04:37,867 --> 00:04:40,697
+There is a motor even simpler than this.
+
+104
+00:04:40,827 --> 00:04:44,817
+No capacitor, no switch, no second supply coil.
+
+105
+00:04:44,987 --> 00:04:48,967
+Only one thick ring of copper, around one corner of each
+
+106
+00:04:48,987 --> 00:04:49,777
+pole.
+
+107
+00:04:49,947 --> 00:04:53,057
+When the field grows, it makes a current in the ring.
+
+108
+00:04:53,387 --> 00:04:56,897
+And by Lenz's law, that current fights the change.
+
+109
+00:04:57,307 --> 00:04:59,697
+So the field under the ring comes late.
+
+110
+00:05:00,027 --> 00:05:02,007
+First the open side of the pole,
+
+111
+00:05:02,027 --> 00:05:03,537
+then the side with the ring.
+
+112
+00:05:04,027 --> 00:05:07,567
+The field sweeps across, always from the open side to
+
+113
+00:05:07,587 --> 00:05:10,497
+the ringed side, and the rotor follows it.
+
+114
+00:05:10,667 --> 00:05:12,977
+It is called the shaded pole motor.
+
+115
+00:05:13,387 --> 00:05:16,567
+It is weak, and it wastes most of its power,
+
+116
+00:05:16,587 --> 00:05:20,257
+but it is cheap, and it almost never fails.
+
+117
+00:05:20,427 --> 00:05:23,607
+You will find it in small fans and toys that must only
+
+118
+00:05:23,627 --> 00:05:24,737
+turn a little.
+
+119
+00:05:26,100 --> 00:05:27,850
+Now switch on the mixer.
+
+120
+00:05:27,940 --> 00:05:29,210
+It does not hum.
+
+121
+00:05:29,380 --> 00:05:30,650
+It screams.
+
+122
+00:05:31,060 --> 00:05:34,480
+At fifty hertz, an induction motor can never go faster
+
+123
+00:05:34,500 --> 00:05:36,410
+than three thousand turns a minute.
+
+124
+00:05:36,820 --> 00:05:39,760
+Your mixer runs at about eighteen thousand.
+
+125
+00:05:39,780 --> 00:05:42,410
+So it must be a different kind of motor.
+
+126
+00:05:42,820 --> 00:05:45,760
+Open it, and you will meet an old friend from the second
+
+127
+00:05:45,780 --> 00:05:46,250
+film.
+
+128
+00:05:46,580 --> 00:05:48,730
+Brushes, and a commutator.
+
+129
+00:05:49,140 --> 00:05:51,130
+It is a D C series motor.
+
+130
+00:05:51,220 --> 00:05:53,490
+But how can it run on A C?
+
+131
+00:05:53,620 --> 00:05:56,800
+When the supply reverses, the current in the field coils
+
+132
+00:05:56,820 --> 00:06:00,160
+reverses, and the current in the rotor reverses too,
+
+133
+00:06:00,180 --> 00:06:01,450
+at the same moment.
+
+134
+00:06:01,860 --> 00:06:05,530
+Turn both around, and the force does not change its direction.
+
+135
+00:06:05,860 --> 00:06:08,040
+It is the same rule as in the fan:
+
+136
+00:06:08,060 --> 00:06:10,610
+if you turn both, nothing changes.
+
+137
+00:06:10,740 --> 00:06:15,680
+So it runs on D C and on A C, and it is called the universal
+
+138
+00:06:15,700 --> 00:06:16,250
+motor.
+
+139
+00:06:16,580 --> 00:06:19,690
+It is small, strong and very fast.
+
+140
+00:06:20,020 --> 00:06:21,800
+That is why it is in the mixer,
+
+141
+00:06:21,820 --> 00:06:23,850
+the drill and the vacuum cleaner.
+
+142
+00:06:24,180 --> 00:06:28,490
+The price is noise, sparks, and brushes that wear out.
+
+143
+00:06:29,833 --> 00:06:31,973
+In eighteen eighty-eight, in Turin,
+
+144
+00:06:31,993 --> 00:06:35,393
+Galileo Ferraris showed a field that turns,
+
+145
+00:06:35,413 --> 00:06:37,360
+made with only two coils.
+
+146
+00:06:37,380 --> 00:06:42,053
+And in the same paper he suggested how to take one supply,
+
+147
+00:06:42,073 --> 00:06:46,013
+and split it into two currents that do not come together.
+
+148
+00:06:46,033 --> 00:06:49,173
+That idea is still turning above your head.
+
+149
+00:06:49,193 --> 00:06:52,773
+Around the same time, Philip Diehl was making motors for
+
+150
+00:06:52,793 --> 00:06:54,773
+sewing machines in America.
+
+151
+00:06:54,793 --> 00:06:56,933
+He put fan blades on such a motor,
+
+152
+00:06:56,953 --> 00:06:58,733
+and hung it from the ceiling.
+
+153
+00:06:58,753 --> 00:07:01,493
+His patent came in eighteen eighty-nine.
+
+154
+00:07:01,513 --> 00:07:04,853
+One year later, Elihu Thomson received a patent for a
+
+155
+00:07:04,873 --> 00:07:06,903
+motor with a shaded pole.
+
+156
+00:07:07,033 --> 00:07:09,943
+And today the fan is changing again.
+
+157
+00:07:10,073 --> 00:07:11,343
+Look inside a new one.
+
+158
+00:07:11,673 --> 00:07:15,223
+There are magnets in it, and a small electronic circuit.
+
+159
+00:07:15,353 --> 00:07:18,053
+The circuit makes a turning field of its own,
+
+160
+00:07:18,073 --> 00:07:21,333
+and the magnets hold on to it, and go round without any
+
+161
+00:07:21,353 --> 00:07:22,143
+slip.
+
+162
+00:07:22,313 --> 00:07:23,423
+You know this machine.
+
+163
+00:07:23,593 --> 00:07:26,413
+It is the synchronous motor, from the last film,
+
+164
+00:07:26,433 --> 00:07:27,663
+hanging in your bedroom.
+
+165
+00:07:27,993 --> 00:07:30,823
+It is sold as a B L D C fan.
+
+166
+00:07:30,953 --> 00:07:33,623
+The old fan takes about seventy-five watts.
+
+167
+00:07:33,673 --> 00:07:35,503
+This one takes about thirty.
+
+168
+00:07:36,867 --> 00:07:38,457
+So let's put it together.
+
+169
+00:07:38,947 --> 00:07:42,697
+One phase makes a field that only goes back and forth.
+
+170
+00:07:42,787 --> 00:07:45,727
+It is like two fields, turning opposite ways,
+
+171
+00:07:45,747 --> 00:07:48,257
+and so the motor cannot start.
+
+172
+00:07:48,387 --> 00:07:51,407
+A second coil, with a current that comes at a different
+
+173
+00:07:51,427 --> 00:07:53,737
+time, makes the field turn.
+
+174
+00:07:53,827 --> 00:07:55,817
+A capacitor does it best.
+
+175
+00:07:55,907 --> 00:07:57,897
+Thin wire does it a little.
+
+176
+00:07:57,987 --> 00:08:00,657
+A copper ring on the pole does it cheaply.
+
+177
+00:08:00,707 --> 00:08:04,847
+And when we need great speed, we use brushes and a commutator,
+
+178
+00:08:04,867 --> 00:08:06,057
+on A C.
+
+179
+00:08:06,147 --> 00:08:09,217
+And that is the end of our family of machines.
+
+180
+00:08:09,267 --> 00:08:11,697
+The transformer changes the voltage.
+
+181
+00:08:11,747 --> 00:08:13,657
+The generator makes the power.
+
+182
+00:08:13,907 --> 00:08:16,697
+The induction motor does the work of the world.
+
+183
+00:08:16,867 --> 00:08:19,217
+The synchronous motor keeps the time.
+
+184
+00:08:19,267 --> 00:08:21,977
+And the little ones turn the air above your bed.
+
+185
+00:08:22,387 --> 00:08:23,647
+Six machines.
+
+186
+00:08:23,667 --> 00:08:26,807
+And in every one of them there is the same secret:
+
+187
+00:08:26,827 --> 00:08:30,697
+a field that changes, or a field that moves.
+
+188
+00:08:30,867 --> 00:08:34,287
+If this helped you see it, and not just calculate it,
+
+189
+00:08:34,307 --> 00:08:37,417
+please like, share, and subscribe to this channel.

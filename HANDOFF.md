@@ -42,7 +42,7 @@ Last updated: 25 December 2026.
 
 **Film 5, The synchronous motor** (`em5`, compositions `Syn1`–`Syn9`, scenes in `src/films/em5/`): script approved 26 December 2026, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (9:10). Upload text is entry 18. Rebuild with `scripts/render-film.sh Syn em5 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em5`.
 
-**Film 6, Small motors around the house** (`em6`, compositions `Sml1`–`Sml9`, scenes in `src/films/em6/`): script approved 26 December 2026, narration recorded (**never regenerate it**), built, audited and fixed; final render in progress. Rebuild with `scripts/render-film.sh Sml em6 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em6`. Upload text is entry 19.
+**Film 6, Small motors around the house** (`em6`, compositions `Sml1`–`Sml9`, scenes in `src/films/em6/`): script approved 26 December 2026, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (8:43). `scripts/finish-film.sh em6 small-motors` joins, limits the sound and prints the checks. Rebuild with `scripts/render-film.sh Sml em6 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em6`. Upload text is entry 19.
 
 **Next:** Shorts for the machine films, once approved; Lab experiments for AC videos 4–6.
 
