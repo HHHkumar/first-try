@@ -149,6 +149,16 @@ import { Dcm7, DCM7_FRAMES } from './films/em2/Dcm7';
 import { Dcm8, DCM8_FRAMES } from './films/em2/Dcm8';
 import { Dcm9, DCM9_FRAMES } from './films/em2/Dcm9';
 import { DcmThumb } from './films/em2/DcmThumb';
+import { Imo1, IMO1_FRAMES } from './films/em3/Imo1';
+import { Imo2, IMO2_FRAMES } from './films/em3/Imo2';
+import { Imo3, IMO3_FRAMES } from './films/em3/Imo3';
+import { Imo4, IMO4_FRAMES } from './films/em3/Imo4';
+import { Imo5, IMO5_FRAMES } from './films/em3/Imo5';
+import { Imo6, IMO6_FRAMES } from './films/em3/Imo6';
+import { Imo7, IMO7_FRAMES } from './films/em3/Imo7';
+import { Imo8, IMO8_FRAMES } from './films/em3/Imo8';
+import { Imo9, IMO9_FRAMES } from './films/em3/Imo9';
+import { ImoThumb } from './films/em3/ImoThumb';
 import { TrfThumb } from './films/em1/TrfThumb';
 import { TriThumb } from './films/ac6/TriThumb';
 import { PThumb } from './films/ac3/PThumb';
@@ -282,6 +292,15 @@ const ac6 = [
   { id: 'Dcm7', component: Dcm7, frames: DCM7_FRAMES },
   { id: 'Dcm8', component: Dcm8, frames: DCM8_FRAMES },
   { id: 'Dcm9', component: Dcm9, frames: DCM9_FRAMES },
+  { id: 'Imo1', component: Imo1, frames: IMO1_FRAMES },
+  { id: 'Imo2', component: Imo2, frames: IMO2_FRAMES },
+  { id: 'Imo3', component: Imo3, frames: IMO3_FRAMES },
+  { id: 'Imo4', component: Imo4, frames: IMO4_FRAMES },
+  { id: 'Imo5', component: Imo5, frames: IMO5_FRAMES },
+  { id: 'Imo6', component: Imo6, frames: IMO6_FRAMES },
+  { id: 'Imo7', component: Imo7, frames: IMO7_FRAMES },
+  { id: 'Imo8', component: Imo8, frames: IMO8_FRAMES },
+  { id: 'Imo9', component: Imo9, frames: IMO9_FRAMES },
 ];
 const ac3 = [
   { id: 'P1', component: P1, frames: P1_FRAMES },
@@ -375,6 +394,7 @@ export const Root = () => (
     <Composition id="TriThumb" component={TriThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="TrfThumb" component={TrfThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="DcmThumb" component={DcmThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="ImoThumb" component={ImoThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="PowThumb" component={PowThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="ResThumb" component={ResThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="BThumb" component={BThumb} durationInFrames={1} fps={FPS} width={W} height={H} />

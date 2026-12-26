@@ -806,3 +806,45 @@ CHAPTERS
 - **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
 - **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–15 into a new playlist, "Electrical Machines", so "Up next" follows the series.
 - Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
+
+---
+
+## 16. The Induction Motor (Electrical Machines 3)
+
+**Files:** `release/em3/thumbnail.png` · `release/em3/the-induction-motor.srt` · length LENGTH3
+
+**Title:** Induction Motor Explained in 3D: Slip, Squirrel Cage, Star-Delta | KPTCL, KPCL AE/JE
+
+**Title to test against it:** No Wire, No Brushes, No Magnet: Why Does It Turn?
+
+**Description:**
+```
+Induction motor explained in 3D: the part that turns has no wire, no brushes and no magnet. So why does it turn?
+
+This video builds the three phase induction motor from one simple experiment, a copper disc that follows a magnet, up to the formulas you need in the exam.
+
+You will learn:
+• Why a copper disc follows a moving magnet (Arago, 1824)
+• How three coils make a rotating magnetic field while nothing moves
+• The squirrel cage rotor, and why the motor is really a transformer
+• Slip: why the cage can never catch the field
+• Synchronous speed: Ns = 120 × f ÷ P, with a worked example (1500 and 1440 rpm)
+• Rotor frequency: slip × supply frequency
+• Why the starting current is 5 to 7 times too large
+• The torque and speed curve
+• Star-delta starting: current and torque both fall to one third
+• How to reverse the motor: exchange any two wires
+• Ferraris, Tesla, Westinghouse and Dolivo-Dobrovolsky
+
+📝 Practise MCQs: https://electricalmcqs.in/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
+
+CHAPTERS
+CHAPTERTIMES3
+
+#inductionmotor #electricalmachines #electricalengineering
+```
+
+**Tags:** induction motor, induction motor working principle, three phase induction motor, squirrel cage induction motor, slip in induction motor, synchronous speed, rotating magnetic field, star delta starter, rotor frequency, torque slip characteristics, induction motor animation, induction motor 3d, electrical machines, electrical engineering, KPTCL AE, KPTCL JE, KPCL, ESCOM, electrical mcqs
