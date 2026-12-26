@@ -20,7 +20,7 @@ export const Syn3 = () => {
   const h = h0 - gap; // a handle meets the runner's hand
   const q = 0.35 + run;
   // the field over a magnet that cannot move: 2.6 s forward, 2.6 s back, then faster
-  const w = (Math.PI / 2.6) * (Math.min(t, 28.2) - 23.0) + (t > 28.2 ? turn(t, [[28.2, 1.2], [29.2, 4.2], [99, 4.2]]) : 0);
+  const w = (t < 23 ? turn(t, [[20.6, 6], [22.2, 5], [23, 1.2]]) - turn(23, [[20.6, 6], [22.2, 5], [23, 1.2]]) : 0) + (Math.PI / 2.6) * Math.max(0, Math.min(t, 28.2) - 23.0) + (t > 28.2 ? turn(t, [[28.2, 1.2], [29.2, 4.2], [99, 4.2]]) : 0);
   const p = Math.sin(w) * at(frame, 21.6, 0.5);
   const still = 0.07 * Math.sin(w * (t > 28.2 ? 2 : 1)) * at(frame, 21.6);
   // helped: the magnet is brought up to speed and is caught at 41
@@ -38,11 +38,11 @@ export const Syn3 = () => {
       <Studio pose={pose} tint={mode + 2} opacity={op}>
         {mode === 0 ? <Machine w={2.6 * t} a={0.5 + 0.07 * Math.sin(26 * t)} yaw={0.2}><Dir q={2.6 * t} color={WF} /></Machine> : null}
         {mode === 1 ? <Roundabout h={h} q={q} walk={t > 10.9 ? t * 11 : 0} hold={t < 10.9 ? 0.9 * Math.max(0, Math.sin((t - 5.4) * 2.6)) * at(frame, 5.4) * (1 - at(frame, 9.8)) : at(frame, 13.6, 0.5)} /> : null}
-        {mode === 2 ? <Machine w={w} a={still}><Dir q={w} color={WF} />{t > 22.8 ? <Pull a={still} g={Math.abs(p) < 0.15 ? 0 : p} /> : null}</Machine> : null}
+        {mode === 2 ? <Machine w={w} a={still}><Dir q={w} color={WF} />{t > 31.6 ? <><Pull a={still} g={0.85} /><Pull a={still} g={-0.85} /></> : t > 23 ? <Pull a={still} g={Math.abs(p) < 0.15 ? 0 : p} /> : null}</Machine> : null}
         {mode === 3 ? <Machine w={W} a={a2}><Dir q={W} color={WF} z={2.8} r={0.13} len={2.7} />{t > 41.2 ? <Dir q={a2} color={FF} z={2.4} r={0.24} len={2.0 * at(frame, 41.2, 0.3)} /> : null}</Machine> : null}
       </Studio>
     }>
-      {mode === 2 ? <>{t > 23 && t < 28.2 ? <Mark pose={pose} p={[3.8, 1.2, 0]} align="left" size={50} color={p > 0 ? FL : '#ff9a80'} opacity={at(frame, 23.2) * Math.min(1, Math.abs(p) * 3) * op}>{p > 0 ? 'forward' : 'back'}</Mark> : null}<Mark pose={pose} p={[3.8, 1.9, 0]} align="left" size={44} opacity={at(frame, 29.4) * op}>forward and back</Mark><Mark pose={pose} p={[3.8, 1.0, 0]} align="left" size={44} color={PUSH} opacity={at(frame, 29.8) * op}>100 times a second</Mark></> : null}
+      {mode === 2 ? <>{t > 23 && t < 28.2 ? <Mark pose={pose} p={[3.8, 1.2, 0]} align="left" size={50} color={p > 0 ? FL : '#ff9a80'} opacity={at(frame, 23.2) * Math.min(1, Math.abs(p) * 3) * op}>{p > 0 ? 'forward' : 'back'}</Mark> : null}<Mark pose={pose} p={[3.8, 1.9, 0]} align="left" size={44} opacity={at(frame, 29.4) * op}>forward and back</Mark><Mark pose={pose} p={[3.8, 1.0, 0]} align="left" size={44} color={PUSH} opacity={at(frame, 29.8) * op}>100 times a second</Mark><Mark pose={pose} p={[3.8, -0.1, 0]} align="left" size={48} color={FL} opacity={at(frame, 32.2) * op}>they cancel</Mark></> : null}
       {mode === 3 ? <Mark pose={pose} p={[3.8, 1.2, 0]} align="left" size={46} color={FL} opacity={at(frame, 41.4, 0.3) * op}>in step</Mark> : null}
       <Talk frame={frame} cuts={cuts} lines={[
         [0, 'Then why', 'Will it not start?'], [2.1, 'A fast roundabout', 'In a playground'], [5.0, 'You stand beside it', 'And try to catch a handle'], [8.2, 'It is gone', 'Before your hand can close'], [10.9, 'But run beside it', 'At the same speed'], [13.2, 'Run at the same speed', 'And you can take the handle easily'],

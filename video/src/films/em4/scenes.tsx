@@ -63,7 +63,7 @@ export const Sheets = ({ sheets, slots }: { sheets: number; slots: number }) => 
   </>
 );
 /** Voltage and current drawn one over the other; the current is moved by `phi`. */
-export const Pair = ({ x0, x1, y, phi }: { x0: number; x1: number; y: number; phi: number }) => <>{[INK.v, '#ffd646'].map((c, k) => <Wave3D key={c} x0={x0} x1={x1} axis={y} color={c} y={(x) => y + 0.62 * Math.sin((x - x0) * 2.4 - k * phi)} fill={0} r={0.05} n={120} z={0.1 * k} dep={`${phi}`} />)}</>;
+export const Pair = ({ x0, x1, y, phi, cur = '#ffd646' }: { x0: number; x1: number; y: number; phi: number; cur?: string }) => <>{[INK.v, cur].map((c, k) => <Wave3D key={c} x0={x0} x1={x1} axis={y} color={c} y={(x) => y + 0.62 * Math.sin((x - x0) * 2.4 - k * phi)} fill={0} r={0.05} n={120} z={0.1 * k} dep={`${phi}`} />)}</>;
 /** A plain still ring round a rotor of radius R (drawn for R = 2.9). */
 export const Yoke = () => <Hoop p={[0, 0, 0]} r={3.55} m={gloss({ color: '#6a55e6', metal: 0.45, soft: 0.1 })} fat={4} />;
 

@@ -39,7 +39,9 @@ export const Syn1 = () => {
       </Studio>
     }>
       {mode === 1 ? <><Mark pose={pose} p={[-7.2, 3.3, 0]} dy={-20} size={36} color="#ff9a80" opacity={at(frame, 21.0) * op}>steam: off</Mark><Mark pose={pose} p={[-1.6, 3.6, 0]} dy={-30} size={46} color={PUSH} opacity={at(frame, 24.4) * op}>motor</Mark><Mark pose={pose} p={[3.4, 3.4, 0]} dy={-20} size={40} color={PUSH} opacity={at(frame, 24.4) * op}>← power</Mark></> : null}
-      {mode === 2 && t > 31.6 ? <><Mark pose={pose} p={colTop(4.4, load, 0, 4.6)} dy={-34} size={38} color={PUSH} opacity={at(frame, 32.0) * op}>load</Mark><Mark pose={pose} p={colTop(7.4, 0.6, 0, 4.6)} dy={-34} size={38} color={INK.i} opacity={at(frame, 34.6) * op}>speed</Mark></> : null}
+      {mode === 0 ? <Mark pose={pose} p={[-3.4, 3.4, 0]} align="right" size={38} opacity={at(frame, 7.4) * op}>a small motor</Mark> : null}
+      {mode === 2 ? <><Mark pose={pose} p={[-6.0, 3.7, 0]} size={36} opacity={at(frame, 28.6) * op}>big machine</Mark><Mark pose={pose} p={[-0.6, 3.7, 0]} size={36} opacity={at(frame, 29.2) * op}>little clock</Mark></> : null}
+      {mode === 2 && t > 31.6 ? <><Mark pose={pose} p={colTop(4.4, load, 0, 4.6)} dy={-34} size={38} color={PUSH} opacity={at(frame, 32.0) * op}>load</Mark><Mark pose={pose} p={colTop(7.4, 0.6, 0, 4.6)} dy={-34} size={38} color={INK.i} opacity={at(frame, 33.6) * op}>speed</Mark></> : null}
       {mode === 3 ? <Mark pose={pose} p={[3.7, 1.2, 0]} align="left" size={44} color="#ff9a80" opacity={at(frame, 44.9) * op}>it will not start</Mark> : null}
       <Card opacity={title} over="ELECTRICAL MACHINES · 5" title="The synchronous motor" />
       <Talk frame={frame} cuts={cuts} lines={[

@@ -31,11 +31,11 @@ export const Bars = ({ a, g = 1, rings = 1, glow = 0.1 }: { a: number; g?: numbe
 /** An arrow of field through the shaft, pointing at angle q (0 = up). */
 export const Dir = ({ q, len = 2.45, color, r = 0.17, z = 2.7 }: { q: number; len?: number; color: string; r?: number; z?: number }) => <Arrow3D a={[0, 0, z]} b={[-len * Math.sin(q), len * Math.cos(q), z]} color={color} r={r} />;
 /** A springy band from the field at angle w to the magnet at angle a. */
-export const Band = ({ w, a, R = 2.72, z = 2.75 }: { w: number; a: number; R?: number; z?: number }) => {
+export const Band = ({ w, a, R = 2.6, z = 2.8 }: { w: number; a: number; R?: number; z?: number }) => {
   const d = w - a;
   const heat = on01(Math.abs(d) / 1.6);
   const c = `#${new THREE.Color('#5dffb0').lerp(new THREE.Color('#ff6a4c'), step(heat)).getHexString()}`;
-  return Math.abs(d) < 0.12 ? null : <Pipe f={(u) => { const b = a + d * u; const r = R + 0.17 * Math.sin(u * TAU * 7) * Math.sin(u * PI) ** 0.3; return [-r * Math.sin(b), r * Math.cos(b), z]; }} m={gloss({ color: c, glow: 0.45 })} r={0.1} n={120} dep={`${w}${a}`} />;
+  return Math.abs(d) < 0.12 ? null : <Pipe f={(u) => { const b = a + d * u; const r = R + 0.17 * Math.sin(u * TAU * 7) * Math.sin(u * PI) ** 0.3; return [-r * Math.sin(b), r * Math.cos(b), z]; }} m={gloss({ color: c, glow: 0.45 })} r={0.13} n={120} dep={`${w}${a}`} />;
 };
 /** Which way the magnet is being pulled: an arc of length g (forward if positive). */
 export const Pull = ({ a, g }: { a: number; g: number }) => {
@@ -125,7 +125,7 @@ export const Hand = ({ p, side, color }: { p: V3; side: number; color: string })
 /** Two hands holding a loop of rubber; `gap` is how far they are apart. */
 export const Hands = ({ gap, sway }: { gap: number; sway: number }) => (
   <object3D position={[0, 0.9, 0]} rotation={[0, 0, sway]}>
-    <Hand p={[-gap / 2, 0, 0]} side={1} color="#7d5bff" /><Hand p={[gap / 2, 0, 0]} side={-1} color="#ff4fa3" />
+    <Hand p={[-gap / 2, 0, 0]} side={1} color="#f1edff" /><Hand p={[gap / 2, 0, 0]} side={-1} color="#ffd646" />
     <Pipe f={(u) => { const q = u * TAU; const c = Math.cos(q); const L = gap / 2 + 0.35 - 0.35; return [L * Math.sign(c) * Math.abs(c) ** 0.35 + 0.42 * c, (0.55 - 0.05 * gap) * Math.sin(q), 0.25]; }} m={gloss({ color: '#5dffb0', soft: 0.12, glow: 0.3 })} r={0.15 - 0.012 * gap} n={160} dep={gap} />
   </object3D>
 );
@@ -151,7 +151,7 @@ export const Need = ({ x, e, need = 0.6, h = 4.8 }: { x: number; e: number; need
       <Cyl p={[x, GROUND + 0.25, 0]} r={0.95} h={0.5} m={gloss({ color: '#5b46d8' })} />
       <Cyl p={[x, y0 + h / 2, 0]} r={0.72} h={h} m={gloss({ color: '#c9d4ff', opacity: 0.12, soft: 0.05 })} />
       <Cyl p={[x, y0 + own / 2, 0]} r={0.6} h={Math.max(0.01, own)} m={gloss({ color: FF, glow: 0.25 })} />
-      {rest > 0.04 ? <Cyl p={[x, y0 + own + rest / 2, 0]} r={0.6} h={rest} m={gloss({ color: e < 1 ? AF : '#5dffb0', glow: 0.35 })} /> : null}
+      {rest > 0.04 ? <Cyl p={[x, y0 + own + rest / 2, 0]} r={0.6} h={rest} m={gloss({ color: e < 1 ? '#ff9a5c' : '#5dffb0', glow: 0.35 })} /> : null}
       <Hoop p={[x, y0 + need * h, 0]} r={0.82} rot={[PI / 2, 0, 0]} m={gloss({ color: '#ffffff', glow: 0.6 })} fat={0.5} />
     </>
   );
@@ -190,7 +190,7 @@ export const LOW: V3 = [-6.0, -1.0, 1.6];
 export const HIGH: V3 = [6.0, 2.0, 0.6];
 const MESA = new THREE.CylinderGeometry(0.72, 1, 1, 9);
 /** An old alternator: a ring, and a wheel of six magnets. One phase only. */
-const Old = ({ p, a, s = 0.42 }: { p: V3; a: number; s?: number }) => <object3D position={p} scale={s}><Yoke /><Salient a={a} n={6} />{[-1, 1].map((k) => <Box key={k} p={[k * 2.2, -3.35, 0]} s={[1.3, 1.0, 2.2]} color="#2a1c70" />)}<Box p={[0, 3.75, 0]} s={[0.9, 0.5, 0.9]} color="#ffc94d" /></object3D>;
+export const Old = ({ p, a, s = 0.42 }: { p: V3; a: number; s?: number }) => <object3D position={p} scale={s}><Yoke /><Salient a={a} n={6} />{[-1, 1].map((k) => <Box key={k} p={[k * 2.2, -3.35, 0]} s={[1.3, 1.0, 2.2]} color="#2a1c70" />)}<Box p={[0, 3.75, 0]} s={[0.9, 0.5, 0.9]} color="#ffc94d" /></object3D>;
 /** Telluride: a generator by the river, two wires up the mountain, the same machine at the top. */
 export const Telluride = ({ t, a, water, wire, top, mill, start, run }: { run: number; t: number; a: number; water: number; wire: number; top: number; mill: number; start: number }) => {
   const lift = (k: number) => 0.45 * Math.max(0, Math.sin(t * 3.4 + k * 2.1)) * run;
@@ -201,10 +201,10 @@ export const Telluride = ({ t, a, water, wire, top, mill, start, run }: { run: n
       <Falls x={-9.4} h={5.0} t={t} w={1.8} gain={water} />
       <Old p={LOW} a={a} />
       {top > 0.03 ? <Old p={[HIGH[0], HIGH[1] + 5 * (1 - top), HIGH[2]]} a={a - 0.1} /> : null}
-      {[[-3.4, 0], [-0.2, 0]].map(([x]) => <object3D key={x}><Rod a={[x, GROUND, 0.6]} b={[x, x < -2 ? 0.6 : 1.9, 0.6]} r={0.09} m={gloss({ color: '#9a72d8' })} /><Rod a={[x, x < -2 ? 0.4 : 1.7, 0.1]} b={[x, x < -2 ? 0.4 : 1.7, 1.1]} r={0.06} m={steel()} /></object3D>)}
-      {[-0.45, 0.45].map((z, k) => { const pts: V3[] = [[LOW[0] + 0.2, LOW[1] + 1.7, LOW[2] + z], [-3.4, 0.5, 0.6 + z], [-0.2, 1.8, 0.6 + z], [HIGH[0], HIGH[1] + 1.7, HIGH[2] + z]]; return pts.slice(1).map((b, i) => { const u = on01(wire * 3 - i); const q = pts[i]; return u < 0.04 ? null : <Neon key={`${k}${i}`} f={(v) => [q[0] + (b[0] - q[0]) * v * u, q[1] + (b[1] - q[1]) * v * u - 0.3 * Math.sin(v * PI), q[2] + (b[2] - q[2]) * v * u]} color={k ? '#ffd646' : '#ff8ab8'} r={0.045} n={30} closed dep={u} />; }); })}
+      {[[-3.4, 0], [-0.2, 0]].map(([x]) => <object3D key={x}><Rod a={[x, GROUND, 0.6]} b={[x, x < -2 ? 0.6 : 1.9, 0.6]} r={0.09} m={gloss({ color: '#9a72d8' })} />{[0.55, 0.13].map((y) => <Ball key={y} p={[x, y + (x < -2 ? 0 : 1.3), 0.68]} r={0.1} m={steel()} />)}</object3D>)}
+      {[-0.45, 0.45].map((z, k) => { const d = k ? 0.42 : 0; const pts: V3[] = [[LOW[0] + 0.2 + z * 0.4, LOW[1] + 1.7, LOW[2]], [-3.4, 0.55 - d, 0.7], [-0.2, 1.85 - d, 0.7], [HIGH[0] + (k ? -0.75 : 0), HIGH[1] + (k ? 1.38 : 1.7), HIGH[2]]]; return pts.slice(1).map((b, i) => { const u = on01(wire * 3 - i); const q = pts[i]; return u < 0.04 ? null : <Neon key={`${k}${i}`} f={(v) => [q[0] + (b[0] - q[0]) * v * u, q[1] + (b[1] - q[1]) * v * u - 0.3 * Math.sin(v * PI), q[2] + (b[2] - q[2]) * v * u]} color={k ? '#ffd646' : '#ff4fa3'} r={0.04} n={30} closed dep={u} />; }); })}
       {mill > 0.02 ? <object3D position={[9.3, HIGH[1] - 1.6, 0.8]} scale={0.9 * mill}><Box p={[0, 0.1, 0]} s={[2.8, 0.25, 1.4]} color="#3a2a9a" />{[-1.2, 1.2].map((x) => <Rod key={x} a={[x, 0, 0]} b={[x, 3.3, 0]} r={0.12} m={gloss({ color: '#b07aec' })} />)}<Rod a={[-1.3, 3.2, 0]} b={[1.3, 3.2, 0]} r={0.12} m={gloss({ color: '#b07aec' })} />{[-0.65, 0, 0.65].map((x, k) => <object3D key={x} position={[x, lift(k), 0]}><Rod a={[x * 0, 0.9, 0]} b={[0, 3.2, 0]} r={0.09} m={steel()} /><Cyl p={[0, 0.65, 0]} r={0.26} h={0.55} m={steel()} /></object3D>)}{[[-0.5, 0.3], [0.1, 0.35], [0.6, 0.28], [-0.1, 0.62]].map(([x, z], k) => <Ball key={k} p={[x, 0.32, z]} r={0.15} m={gold()} />)}</object3D> : null}
-      {start > 0.03 ? <object3D position={[HIGH[0] - 2.55, HIGH[1] - 1.05, HIGH[2] + 1.0]} scale={start * 0.62}><Cyl p={[0, 0.4, 0]} r={0.9} h={1.5} rot={[PI / 2, 0, 0]} m={gloss({ color: '#2a8fd8', soft: 0.1 })} /><object3D position={[0, 0.4, 0.8]} rotation={[0, 0, t * 6]}><Box p={[0, 0, 0]} s={[1.3, 0.16, 0.1]} color="#ffd646" /></object3D><Box p={[0, -0.7, 0]} s={[1.3, 0.35, 1.3]} color="#2a1c70" /></object3D> : null}
+      {start > 0.03 ? <object3D position={[HIGH[0] - 2.55, HIGH[1] - 1.05, HIGH[2] + 1.0]} scale={start * 0.62}><Cyl p={[0, 0.4, 0]} r={0.9} h={1.5} rot={[PI / 2, 0, 0]} m={gloss({ color: '#2a8fd8', soft: 0.1 })} /><object3D position={[0, 0.4, 0.85]} rotation={[0, 0, t * 4]}><Cyl p={[0, 0, 0]} r={0.42} h={0.2} rot={[PI / 2, 0, 0]} m={gold()} /><Ball p={[0, 0.27, 0.12]} r={0.08} m={gloss({ color: '#ff4fa3', glow: 0.5 })} /></object3D>{[0.42, -0.42].map((y) => <Rod key={y} a={[0, 0.4 + y, 0.9]} b={[4.1, 1.7 + y * 2, 0.4]} r={0.05} m={gloss({ color: '#20124e' })} />)}<Box p={[0, -0.7, 0]} s={[1.3, 0.35, 1.3]} color="#2a1c70" /></object3D> : null}
     </>
   );
 };
