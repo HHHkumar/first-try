@@ -32,7 +32,7 @@ export const Imo1 = () => {
         {mode === 0 ? <Place p={[-0.6 * e, 0.7, 0]} s={0.62} yaw={0.75 + 0.25 * e}><Whole a={turn(t, [[-1, 2], [0.8, 2], [1.6, 0]])} e={e} w={t * 2} /></Place> : null}
         {mode === 1 ? <><Place p={[-0.6, 0.9, 0]} s={1.25} yaw={0.9 + (t - 3) * 0.45}><Rotor a={0.3} /></Place><Missing t={t} g={[shot(frame, 5.0, 8.5), shot(frame, 8.5, 11.4), shot(frame, 11.4, 14.4)]} /></> : null}
         {mode === 2 ? <Place p={[0, 0.95, 0]} s={0.86} yaw={0.6}><Rotor a={0.3 + spin} w={turn(t, [[18.6, 0], [18.8, 2.6], [99, 2.6]])} iron={at(frame, 17.2, 0.6)} rings={at(frame, 16.2, 0.7)} shaft={at(frame, 17.0, 0.6)} amp={0.7 * at(frame, 18.8)} run={t} />{t > 17.4 ? <Stator3 w={turn(t, [[18.6, 0], [18.8, 2.6], [99, 2.6]])} coils={at(frame, 17.5, 0.9)} ring={at(frame, 17.5, 0.6)} live={at(frame, 18.6, 0.2)} /> : null}</Place> : null}
-        {mode === 3 ? <Uses t={t} g={[at(frame, 23.1, 0.5), at(frame, 25.3, 0.5), at(frame, 26.6, 0.4), at(frame, 27.3, 0.4)]} /> : null}
+        {mode === 3 ? <Uses t={t} g={[at(frame, 23.1, 0.5), at(frame, 25.3, 0.5), at(frame, 26.6, 0.4), at(frame, 26.95, 0.35)]} /> : null}
         {mode === 4 ? <Share u={at(frame, 28.7, 1.6)} a={t * 2.2} /> : null}
         {mode >= 5 ? <Place p={[0, 1.0, 0]} s={1.15} yaw={0.55}><Rotor a={turn(t, [[35, 2.2], [99, 2.2]])} /></Place> : null}
       </Studio>

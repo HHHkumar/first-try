@@ -20,8 +20,8 @@ export const Imo5 = () => {
   const w = t * W;
   // chapter-long story of the angle between field and cage
   const v = turn(t, [[9.4, 0], [10.8, -W], [99, -W]]); // the camera's own turn, once we ride on the cage
-  const gone = (k: number) => 1 - at(frame, [12.9, 15.7, 18.5, 21.2][k], 0.6);
-  const gap = track(t, [[22.4, 0], [25.4, 0.85], [29.5, 0.95], [30.8, 0]]);
+  const gone = (k: number) => 1 - at(frame, [12.9, 15.7, 18.5, 20.9][k], 0.6);
+  const gap = turn(t, [[22.4, 0.28], [30.0, 0.28], [30.4, 0], [99, 0]]) - turn(22.4, [[22.4, 0.28], [30.0, 0.28], [30.4, 0], [99, 0]]) // slip: the cage really does lose ground, then stops losing it;
   const dead = at(frame, 30.2, 0.7);
   const slow = at(frame, 35.0, 1.2);
   const more = at(frame, 39.6, 1.0);
@@ -35,11 +35,11 @@ export const Imo5 = () => {
   return (
     <Film voice={VOICE(5)} frames={FRAMES} world={
       <Studio pose={pose} tint={mode + 1} opacity={op}>
-        {mode === 0 ? <Place p={[0, 1.25, 0]} s={0.8}><Stator3 w={w} sum={1} z={1.9} /><Rotor a={0.6 + t * 1.55} w={w} amp={0.7} run={t} /></Place> : null}
-        {mode === 1 ? <><Place p={P} s={0.8} roll={v}><Stator3 w={w} sum={1} z={1.9} tail={0} live={0.7} /><Rotor a={w + 0.6} w={w} amp={gone(2)} push={gone(3) * at(frame, 5.4)} run={t} /></Place>{X.map((x, k) => <Column key={x} x={x} u={0.8 * gone(k)} color={[FL, INK.v, INK.i, PUSH][k]} h={4.6} />)}</> : null}
-        {mode === 2 ? <Place p={[0, 1.25, 0]} s={0.8}><Stator3 w={w} sum={0.0} live={1 - dead} /><Rotor a={w - gap + Math.PI / 2} w={w} amp={0.75 * (1 - dead)} run={t} mark={0} />
+        {mode === 0 ? <Place p={[0, 1.15, 0]} s={0.75}><Stator3 w={w} sum={1} z={1.9} /><Rotor a={0.6 + t * 1.55} w={w} amp={0.7} run={t} /></Place> : null}
+        {mode === 1 ? <><Place p={P} s={0.8} roll={v}><Stator3 w={w} sum={1} z={1.9} tail={0} live={0.7} /><Rotor a={w + 0.6} w={w} amp={gone(2) * (1 - 0.6 * at(frame, 9.4, 1.4))} push={gone(3) * (1 - 0.6 * at(frame, 9.4, 1.4)) * at(frame, 5.4)} run={t} /></Place>{X.map((x, k) => <Column key={x} x={x} u={0.8 * gone(k)} color={[FL, INK.v, INK.i, PUSH][k]} h={4.6} />)}</> : null}
+        {mode === 2 ? <Place p={[0, 1.15, 0]} s={0.75}><Stator3 w={w} sum={0.0} live={1} /><Rotor a={w - gap + Math.PI / 2} w={w} amp={0.75 * (1 - dead)} run={t} mark={0} />
           <Arrow3D a={[0, 0, 1.9]} b={[2.05 * Math.cos(q), 2.05 * Math.sin(q), 1.9]} color="#ffffff" r={0.13} /><Arrow3D a={[0, 0, 1.75]} b={[1.75 * Math.cos(q - gap), 1.75 * Math.sin(q - gap), 1.75]} color={CU} r={0.13} />
-          {gap > 0.05 ? <Neon f={(u) => [2.05 * Math.cos(q - gap * u), 2.05 * Math.sin(q - gap * u), 1.95]} color={PUSH} r={0.075} n={40} closed dep={t} /> : null}</Place> : null}
+          {gap > 0.05 && t < 30.2 ? <Neon f={(u) => [2.05 * Math.cos(q - gap * u), 2.05 * Math.sin(q - gap * u), 1.95]} color={PUSH} r={0.075} n={40} closed dep={t} /> : null}</Place> : null}
         {mode === 3 ? <><Place p={P} s={0.8} yaw={YAW}><Stator3 w={w} live={0.8} /><Rotor a={turn(t, [[32, 1.8], [35, 1.8], [36.4, 1.35], [99, 1.35]])} w={w} amp={0.3 + 0.7 * more} push={0.35 + 0.65 * push} run={t} /><Cyl p={[0, 0, 3.0]} r={0.75} h={0.7} rot={[Math.PI / 2, 0, 0]} m={gold()} /></Place>
           <Hoist top={mw([0.75, 0, 3.0], P, 0.8, YAW)} y={-1.35 + 0.03 * (t - 33)} g={at(frame, 33.3)} />
           {[0.12 + 0.24 * slow, 0.2 + 0.5 * more, 0.24 + 0.5 * push].map((u, k) => <Column key={k} x={2.9 + k * 2.6} u={u} color={[FL, INK.i, PUSH][k]} h={4.6} />)}
@@ -47,8 +47,8 @@ export const Imo5 = () => {
         {mode === 4 ? <><Hundred g={at(frame, 48.0, 1.8)} pick={at(frame, 52.2)} />{t > 52.4 ? <Ball p={[20, 20, -20]} r={0.01} m={gold()} /> : null}</> : null}
       </Studio>
     }>
-      {mode === 1 ? ['change', 'voltage', 'current', 'push'].map((s, k) => <Mark key={s} pose={pose} p={colTop(X[k], 0.8, 0, 4.6)} dy={-34} size={34} color={[FL, INK.v, INK.i, PUSH][k]} opacity={op * (0.4 + 0.6 * gone(k))}>{gone(k) < 0.4 ? `no ${s}` : s}</Mark>) : null}
-      {mode === 1 ? <Mark pose={pose} p={[P[0], 4.1, 0]} dy={-30} size={34} opacity={at(frame, 11.0) * op}>standing still</Mark> : null}
+      {mode === 1 ? ['change', 'voltage', 'current', 'push'].map((s, k) => <Mark key={s} pose={pose} p={colTop(X[k], 0.8, 0, 4.6)} dy={-34} size={34} color={[FL, INK.v, INK.i, PUSH][k]} opacity={op * (0.75 + 0.25 * gone(k))}>{gone(k) < 0.4 ? `no ${s}` : s}</Mark>) : null}
+      {mode === 1 ? <Mark pose={pose} p={[P[0], 4.1, 0]} dy={-30} size={34} opacity={at(frame, 11.5) * op}>standing still</Mark> : null}
       {mode === 2 ? <><Mark pose={pose} p={[3.6, 2.9, 0]} align="left" size={42} opacity={at(frame, 23.0) * op}>field</Mark><Mark pose={pose} p={[3.6, 2.1, 0]} align="left" size={42} color={CU} opacity={at(frame, 23.0) * op}>cage</Mark><Mark pose={pose} p={[3.6, 1.1, 0]} align="left" size={58} color={PUSH} opacity={at(frame, 28.6) * op}>{t < 30.2 ? 'slip' : 'no slip'}</Mark></> : null}
       {mode === 3 ? <>{['slip', 'current', 'push'].map((s, k) => <Mark key={s} pose={pose} p={colTop(2.9 + k * 2.6, [0.12 + 0.24 * slow, 0.2 + 0.5 * more, 0.24 + 0.5 * push][k], 0, 4.6)} dy={k === 2 && push > 0.9 ? -44 : -28} size={34} color={[FL, INK.i, PUSH][k]} opacity={op}>{s}</Mark>)}<Mark pose={pose} p={[8.9, GROUND + 0.75 + 4.6 * 0.74, 0]} align="left" dx={14} size={30} color="#ff9a80" opacity={at(frame, 33.6) * op}>load</Mark></> : null}
       {mode === 4 ? <Mark pose={pose} p={[7.2, -1.7, 0.6]} dy={6} size={40} color="#ff8ab8" opacity={at(frame, 52.6) * op}>the slip</Mark> : null}

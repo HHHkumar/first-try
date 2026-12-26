@@ -185,7 +185,7 @@ const Pump = ({ t, g }: { t: number; g: number }) => (
   <object3D position={[-7.6, GROUND, 0]} scale={0.95 * g}>
     <House p={[0.6, 0, 0]} s={1.35} lit={0.7} roof="#5ff5e0" />
     <Cyl p={[0.6, 4.15, 0]} r={0.85} h={1.3} m={gloss({ color: '#cfd6ff', opacity: 0.3, soft: 0.05 })} />
-    <Cyl p={[0.6, 3.55 + 0.45 * ((t * 0.12) % 1), 0]} r={0.8} h={0.1 + 0.9 * ((t * 0.12) % 1)} m={gloss({ color: '#35c9ff', glow: 0.35 })} />
+    <Cyl p={[0.6, 3.55 + 0.45 * Math.min(1, Math.max(0, (t - 23) / 5.4)), 0]} r={0.8} h={0.1 + 0.9 * Math.min(1, Math.max(0, (t - 23) / 5.4))} m={gloss({ color: '#35c9ff', glow: 0.35 })} />
     <Motor p={[-1.7, 0.55, 0.9]} turn={t * 3} s={0.33} load={false} />
     <Rod a={[-1.0, 0.6, 0.9]} b={[-1.0, 5.1, 0.4]} r={0.09} m={steel()} />
     <Rod a={[-1.0, 5.1, 0.4]} b={[0.5, 5.1, 0]} r={0.09} m={steel()} />
@@ -335,7 +335,7 @@ export const Arago = ({ d, needle, m, eddy = 0, push = 0, run = 0, person = 0, f
     </object3D>
     {needle !== undefined ? (
       <>
-        <Rod a={[-4.1, GROUND, -0.6]} b={[-4.1, 3.9, -0.6]} r={0.13} m={gold()} /><Rod a={[-4.1, 3.9, -0.6]} b={[0, 3.9, 0]} r={0.11} m={gold()} />
+        <Rod a={[-5.6, GROUND, -0.6]} b={[-5.6, 3.9, -0.6]} r={0.13} m={gold()} /><Rod a={[-5.6, 3.9, -0.6]} b={[0, 3.9, 0]} r={0.11} m={gold()} />
         <Rod a={[0, 3.9, 0]} b={[0, 1.15, 0]} r={0.03} m={gloss({ color: '#e9e4ff' })} />
         <object3D position={[0, 1.0, 0]} rotation={[0, needle, 0]}><Tip p={[1.05, 0, 0]} d={[1, 0, 0]} r={0.42} m={gloss({ color: MAG[0], glow: 0.15 })} /><Tip p={[-1.05, 0, 0]} d={[-1, 0, 0]} r={0.42} m={gloss({ color: MAG[1], glow: 0.15 })} /><Rod a={[-0.7, 0, 0]} b={[0.7, 0, 0]} r={0.36} m={steel()} /></object3D>
       </>
@@ -462,7 +462,6 @@ export const Lecture = ({ w, a, papers, buyer }: { w: number; a: number; papers:
     <Person p={[-0.9, GROUND + 1.3, -1.4]} yaw={-0.7} s={1.15} color="#2f3a9a" hair="#1a1030" reach={0.7} />
     {buyer > 0.02 ? <Person p={[4.6 + 5 * (1 - buyer), GROUND + 1.3, -1.4]} yaw={PI + 0.5} s={1.2} color="#e8327f" hair="#e9e4ff" reach={0.6 * buyer} walk={buyer < 0.99 ? buyer * 14 : 0} /> : null}
     {[0, 1, 2].map((k) => { const u = on01(papers * 3 - k); return u < 0.02 ? null : <Box key={k} p={[-4.6 + k * 0.35, GROUND + 2.2 + k * 0.55 + 0.8 * u, -1.2 + k * 0.12]} s={[1.5 * u, 1.9 * u, 0.05]} rot={[0, 0.2, 0.12 - k * 0.12]} color={['#fff3d0', '#ffe7b0', '#fff8e4'][k]} glow={0.15} />; })}
-    {[0].flatMap((r) => Array.from({ length: 9 }, (_, k) => <object3D key={`${r}${k}`} position={[(k - 4) * 1.55 + (r ? 0.7 : 0), GROUND - 0.1, 2.2 + r * 1.5]}><Ball p={[0, 1.05, 0]} r={0.3} m={gloss({ color: ['#3a1f5c', '#5a2f3c', '#c9a8ff'][(k + r) % 3], soft: 0.3 })} /><Cyl p={[0, 0.35, 0]} r={0.42} h={0.9} m={gloss({ color: SHIRTS[(k * 5 + r) % 6], soft: 0.25 })} /></object3D>))}
   </>
 );
 /** A factory floor of motors, in dust and rain. */
@@ -480,11 +479,11 @@ export const Reverse = ({ t, a, steam, water, lamp }: { t: number; a: number; st
   return (
     <>
       <object3D position={[0.4, 1.1, 0]} scale={0.78}><Stator3 w={a} live={0.4 + 0.6 * lamp} /><MagRotor a={a} /><Cyl p={[0, 0, 2.45]} r={0.7} h={0.35} rot={[PI / 2, 0, 0]} m={gold()} /></object3D>
-      <object3D position={W} rotation={[0, 0, a * 0.55]}><Hoop p={[0, 0, 0]} r={1.5} m={gold()} fat={3} />{[0, 1, 2, 3, 4, 5, 6, 7].map((k) => <object3D key={k} rotation={[0, 0, (k * TAU) / 8]}><Rod a={[0, 0, 0]} b={[1.4, 0, 0]} r={0.07} m={gold()} /><Box p={[1.8, 0, 0]} s={[0.65, 0.1, 0.9]} color={k ? '#7d5bff' : '#ff4fa3'} /></object3D>)}<Ball p={[0, 0, 0.2]} r={0.25} m={steel()} /></object3D>
+      <object3D position={W} rotation={[0, 0, a * 0.55]}><Hoop p={[0, 0, 0]} r={1.5} m={gold()} fat={3} />{[0, 1, 2, 3, 4, 5, 6, 7].map((k) => <object3D key={k} rotation={[0, 0, (k * TAU) / 8]}><Rod a={[0, 0, 0]} b={[1.4, 0, 0]} r={0.07} m={gold()} /><Box p={[1.8, 0, 0]} s={[0.65, 0.1, 0.9]} color={k ? '#7d5bff' : '#ff4fa3'} /></object3D>)}<Cyl p={[0, 0, 0.25]} r={0.95} h={0.3} rot={[PI / 2, 0, 0]} m={gold()} /><Ball p={[0, 0, 0.45]} r={0.25} m={steel()} /></object3D>
       <Rod a={[W[0], W[1], 1.9]} b={[W[0], W[1], 0]} r={0.14} m={steel()} /><Rod a={[W[0], W[1], 0.1]} b={[W[0], GROUND, 0.1]} r={0.2} m={gloss({ color: '#7d5bff' })} />
-      {[1, -1].map((s) => <Rod key={s} a={[W[0], W[1] + s * 0.95, 2.15]} b={[c[0], c[1] + s * 0.55, 1.95]} r={0.06} m={gloss({ color: '#3a2a80' })} />)}
+      {[1, -1].map((s) => <Rod key={s} a={[W[0], W[1] + s * 0.95, 2.15]} b={[c[0], c[1] + s * 0.55, 1.95]} r={0.09} m={gloss({ color: '#c9c0f0' })} />)}
       {steam > 0.02 ? <Motes n={900} color="#e9e4ff" put={(_, [p, q, r, k]) => { const u = (p + t * 0.7) % 1; return { p: [-10.6 + 3.7 * u, -0.6 + (q - 0.5) * (0.3 + 1.6 * u), 1.9 + (r - 0.5) * (0.3 + 1.2 * u)], size: 0.05 + 0.1 * k * u, a: 0.6 * steam * (1 - u) }; }} /> : null}
-      {water > 0.02 ? <Motes n={1800} color="#7fd8ff" put={(_, [p, q, r, k]) => { const u = (p + t * 0.8) % 1; return { p: [-7.75 + (q - 0.5) * 0.9 + 0.2 * u, 5.2 - 7.8 * u * u, 1.9 + (r - 0.5) * 1.1], size: 0.05 + 0.06 * k, a: 0.8 * water }; }} /> : null}
+      {water > 0.02 ? <Motes n={1800} color="#7fd8ff" put={(_, [p, q, r, k]) => { const u = (p + t * 0.8) % 1; return { p: [-7.75 + (q - 0.5) * 0.9 + 0.2 * u, 5.2 - 6.4 * u * u, 1.9 + (r - 0.5) * 1.1], size: 0.05 + 0.06 * k, a: 0.8 * water }; }} /> : null}
       {[0, 1, 2].map((k) => { const y = 3.3 - k * 1.9; const from: V3 = [0.4 + 2.92 * Math.cos(0.75 - k * 0.65), 1.1 + 2.92 * Math.sin(0.75 - k * 0.65), 0.3]; return <object3D key={k}><Span a={from} b={[7.0, y - 0.6, 0]} color={PH[k]} r={0.06} sag={0} gain={0.4 + 0.6 * lamp} spread={3} /><Bulb p={[7.0, y, 0]} on={step(lamp * (0.65 + 0.35 * Math.abs(ph(a, k))), 24)} s={1.0} /></object3D>; })}
     </>
   );

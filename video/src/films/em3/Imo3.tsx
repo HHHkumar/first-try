@@ -36,7 +36,7 @@ export const Imo3 = () => {
         {mode === 1 ? <BarMagnet a={turn(t, [[4.4, 0], [6.2, 2.4], [99, 2.4]])} g={0.85} p={[0, 1.1, 0]} s={1.05} /> : null}
         {mode === 2 ? <><Place p={[-4.6, 1.0, 0]} s={0.86}><Stator3 w={w1(t)} coils={at(frame, 8.2, 2.0)} ring={at(frame, 10.4, 0.7)} each={at(frame, 14.0)} live={lit} /></Place>{t > 14 ? [0, 1, 2].map((k) => <Wave3D key={k} x0={X(14)} x1={X(Math.max(14.15, Math.min(20.4, t)))} axis={1.1} z={-k * 0.02} color={PH[k]} y={(p) => 1.1 + 2.0 * ph(w1(14 + ((p - 1.3) / 7.8) * 6.4), k)} fill={0.25} r={0.06} n={200} dep={t} />) : null}</> : null}
         {mode === 3 ? <Stadium q={turn(t, [[20, 1.5], [99, 1.5]]) - 1.2} only={at(frame, 23.6) * (1 - at(frame, 28.2))} /> : null}
-        {mode === 4 ? <Place p={[0, 1.25, 0]} s={0.8}><Stator3 w={t * 2} sum={at(frame, 33.6)} each={1 - at(frame, 33.6)} circle={at(frame, 38.0)} /></Place> : null}
+        {mode === 4 ? <Place p={[0, 1.15, 0]} s={0.75}><Stator3 w={t * 2} sum={at(frame, 33.6)} each={1 - at(frame, 33.6)} circle={at(frame, 38.0)} /></Place> : null}
         {mode === 5 ? <><Wires x={x} run={t} /><Place p={[1.8, 1.0, 0]} s={0.82}><Stator3 w={w4} cols={cols} sum={1} tail={t < 45.4 ? 1 : t > 47.7 ? -1 : 0} z={1.9} /><Rotor a={a4} w={w4} /></Place></> : null}
       </Studio>
     }>
