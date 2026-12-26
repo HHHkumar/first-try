@@ -797,7 +797,7 @@ CHAPTERS
 
 ## 16. The Induction Motor (Electrical Machines 3)
 
-**Files:** `release/em3/thumbnail.png` · `release/em3/the-induction-motor.srt` · length LENGTH3
+**Files:** `release/em3/thumbnail.png` · `release/em3/the-induction-motor.srt` · length 8:51
 
 **Title:** Induction Motor Explained in 3D: Slip, Squirrel Cage, Star-Delta | KPTCL, KPCL AE/JE
 
@@ -828,7 +828,15 @@ You will learn:
 Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers.
 
 CHAPTERS
-CHAPTERTIMES3
+0:00 The motor with nothing connected
+0:42 The disc that followed a magnet
+1:39 A magnet that turns without moving
+2:34 The cage
+3:31 Why it can never catch up
+4:27 The numbers on the plate
+5:28 The difficult first second
+6:38 Two men with one idea
+7:38 Recap
 
 #inductionmotor #electricalmachines #electricalengineering
 ```

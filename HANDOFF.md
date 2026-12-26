@@ -20,7 +20,7 @@ Last updated: 25 December 2026.
 
 **Waiting on the owner:**
 
-1. **Script approval:** Electrical Machines 3, induction motor (`script/machines-3-induction.md`). Not voiced.
+1. **Script approval:** Electrical Machines 4, synchronous generator (`script/machines-4-synchronous-generator.md`). Not voiced.
 2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. The owner said yes on 25 December, but Netlify rejects the saved token (401), so it needs a new one (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
@@ -36,7 +36,9 @@ Last updated: 25 December 2026.
 
 **Delivered on 25 December 2026:** Shorts 10–13, The Transformer (10:13), and DC Generator and Motor (9:14).
 
-**Next:** Electrical Machines 3 once its script is approved; Lab experiments for AC videos 4–6.
+**Film 3, The induction motor** (`em3`, compositions `Imo1`–`Imo9`, scenes in `src/films/em3/`): script approved, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (8:51). Rebuild with `scripts/render-film.sh Imo em3 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em3`. Upload text is entry 16. Slip is drawn as a gap that keeps growing; a fixed gap would be a synchronous motor.
+
+**Next:** Electrical Machines 4 once its script is approved; Lab experiments for AC videos 4–6.
 
 **Separate project:** the Tipu Sultan film for "Hemanth Explains" has its own handoff, `HANDOFF-tipu-sultan.md`.
 
