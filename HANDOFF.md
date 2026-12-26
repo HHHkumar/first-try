@@ -38,7 +38,7 @@ Last updated: 25 December 2026.
 
 **Film 3, The induction motor** (`em3`, compositions `Imo1`–`Imo9`, scenes in `src/films/em3/`): script approved, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (8:51). Rebuild with `scripts/render-film.sh Imo em3 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em3`. Upload text is entry 16. Slip is drawn as a gap that keeps growing; a fixed gap would be a synchronous motor.
 
-**Film 4, The synchronous generator** (`em4`, compositions `Sgn1`–`Sgn9`, scenes in `src/films/em4/`): script approved, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (9:25). Rebuild with `scripts/render-film.sh Sgn em4 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em4`. Upload text is entry 17. `Field`, `Salient`, `SteamSet`, `Sync` and `Tied` in its `scenes.tsx` are meant for reuse in film 5.
+**Film 4, The synchronous generator** (`em4`, compositions `Sgn1`–`Sgn9`, scenes in `src/films/em4/`): script approved, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (9:26). Rebuild with `scripts/render-film.sh Sgn em4 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em4`. Upload text is entry 17. `Field`, `Salient`, `SteamSet`, `Sync` and `Tied` in its `scenes.tsx` are meant for reuse in film 5.
 
 **Film 5, The synchronous motor** (`em5`, compositions `Syn1`–`Syn9`, scenes in `src/films/em5/`): script approved 26 December 2026, narration recorded (**never regenerate it**), chapters built, picture audit and render in progress. Rebuild with `scripts/render-film.sh Syn em5 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em5`.
 

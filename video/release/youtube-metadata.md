@@ -847,7 +847,7 @@ CHAPTERS
 
 ## 17. The Synchronous Generator (Electrical Machines 4)
 
-**Files:** `release/em4/thumbnail.png` · `release/em4/the-synchronous-generator.srt` · length 9:25
+**Files:** `release/em4/thumbnail.png` · `release/em4/the-synchronous-generator.srt` · length 9:26
 
 **Title:** Synchronous Generator (Alternator) Explained in 3D: Voltage Regulation, Synchronising | KPTCL AE/JE
 
