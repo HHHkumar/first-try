@@ -1,0 +1,812 @@
+{
+ "chapter": 1,
+ "title": "The motor that knows the time",
+ "characters": 653,
+ "duration": 46.367347,
+ "words": [
+  {
+   "text": "Here",
+   "start": 0,
+   "end": 0.21,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 0.24,
+   "end": 0.36,
+   "paragraph": 0
+  },
+  {
+   "text": "an",
+   "start": 0.4,
+   "end": 0.58,
+   "paragraph": 0
+  },
+  {
+   "text": "old",
+   "start": 0.64,
+   "end": 0.88,
+   "paragraph": 0
+  },
+  {
+   "text": "electric",
+   "start": 0.96,
+   "end": 1.52,
+   "paragraph": 0
+  },
+  {
+   "text": "clock.",
+   "start": 1.72,
+   "end": 2,
+   "paragraph": 0
+  },
+  {
+   "text": "Open",
+   "start": 2.4,
+   "end": 2.64,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 2.68,
+   "end": 2.72,
+   "paragraph": 0
+  },
+  {
+   "text": "back.",
+   "start": 2.8,
+   "end": 3.2,
+   "paragraph": 0
+  },
+  {
+   "text": "There",
+   "start": 3.76,
+   "end": 3.84,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 3.92,
+   "end": 4,
+   "paragraph": 0
+  },
+  {
+   "text": "no",
+   "start": 4.08,
+   "end": 4.16,
+   "paragraph": 0
+  },
+  {
+   "text": "spring,",
+   "start": 4.32,
+   "end": 4.88,
+   "paragraph": 0
+  },
+  {
+   "text": "and",
+   "start": 5,
+   "end": 5.12,
+   "paragraph": 0
+  },
+  {
+   "text": "no",
+   "start": 5.2,
+   "end": 5.28,
+   "paragraph": 0
+  },
+  {
+   "text": "pendulum.",
+   "start": 5.44,
+   "end": 6,
+   "paragraph": 0
+  },
+  {
+   "text": "There",
+   "start": 6.48,
+   "end": 6.56,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 6.64,
+   "end": 6.72,
+   "paragraph": 0
+  },
+  {
+   "text": "only",
+   "start": 6.8,
+   "end": 7.04,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 7.12,
+   "end": 7.2,
+   "paragraph": 0
+  },
+  {
+   "text": "small",
+   "start": 7.28,
+   "end": 7.6,
+   "paragraph": 0
+  },
+  {
+   "text": "motor,",
+   "start": 7.76,
+   "end": 8.4,
+   "paragraph": 0
+  },
+  {
+   "text": "joined",
+   "start": 8.48,
+   "end": 8.8,
+   "paragraph": 0
+  },
+  {
+   "text": "to",
+   "start": 8.88,
+   "end": 8.96,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 9,
+   "end": 9.04,
+   "paragraph": 0
+  },
+  {
+   "text": "supply.",
+   "start": 9.12,
+   "end": 9.68,
+   "paragraph": 0
+  },
+  {
+   "text": "And",
+   "start": 10.16,
+   "end": 10.32,
+   "paragraph": 0
+  },
+  {
+   "text": "yet",
+   "start": 10.4,
+   "end": 10.64,
+   "paragraph": 0
+  },
+  {
+   "text": "it",
+   "start": 10.8,
+   "end": 10.88,
+   "paragraph": 0
+  },
+  {
+   "text": "keeps",
+   "start": 10.96,
+   "end": 11.2,
+   "paragraph": 0
+  },
+  {
+   "text": "good",
+   "start": 11.36,
+   "end": 11.6,
+   "paragraph": 0
+  },
+  {
+   "text": "time,",
+   "start": 11.8,
+   "end": 12.24,
+   "paragraph": 0
+  },
+  {
+   "text": "day",
+   "start": 12.36,
+   "end": 12.48,
+   "paragraph": 0
+  },
+  {
+   "text": "after",
+   "start": 12.56,
+   "end": 12.88,
+   "paragraph": 0
+  },
+  {
+   "text": "day.",
+   "start": 12.96,
+   "end": 13.48,
+   "paragraph": 0
+  },
+  {
+   "text": "How",
+   "start": 13.76,
+   "end": 13.92,
+   "paragraph": 1
+  },
+  {
+   "text": "does",
+   "start": 14,
+   "end": 14.08,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 14.16,
+   "end": 14.24,
+   "paragraph": 1
+  },
+  {
+   "text": "motor",
+   "start": 14.32,
+   "end": 14.64,
+   "paragraph": 1
+  },
+  {
+   "text": "know",
+   "start": 14.72,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 14.88,
+   "end": 14.96,
+   "paragraph": 1
+  },
+  {
+   "text": "time?",
+   "start": 15.04,
+   "end": 15.44,
+   "paragraph": 1
+  },
+  {
+   "text": "In",
+   "start": 15.92,
+   "end": 16.08,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 16.12,
+   "end": 16.16,
+   "paragraph": 2
+  },
+  {
+   "text": "last",
+   "start": 16.24,
+   "end": 16.48,
+   "paragraph": 2
+  },
+  {
+   "text": "film,",
+   "start": 16.56,
+   "end": 17.04,
+   "paragraph": 2
+  },
+  {
+   "text": "we",
+   "start": 17.12,
+   "end": 17.28,
+   "paragraph": 2
+  },
+  {
+   "text": "left",
+   "start": 17.4,
+   "end": 17.52,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 17.6,
+   "end": 17.72,
+   "paragraph": 2
+  },
+  {
+   "text": "big",
+   "start": 17.84,
+   "end": 18,
+   "paragraph": 2
+  },
+  {
+   "text": "generator",
+   "start": 18.08,
+   "end": 18.64,
+   "paragraph": 2
+  },
+  {
+   "text": "running",
+   "start": 18.72,
+   "end": 19.04,
+   "paragraph": 2
+  },
+  {
+   "text": "with",
+   "start": 19.12,
+   "end": 19.2,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 19.24,
+   "end": 19.28,
+   "paragraph": 2
+  },
+  {
+   "text": "grid,",
+   "start": 19.36,
+   "end": 20,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 20.08,
+   "end": 20.16,
+   "paragraph": 2
+  },
+  {
+   "text": "somebody",
+   "start": 20.24,
+   "end": 20.72,
+   "paragraph": 2
+  },
+  {
+   "text": "shut",
+   "start": 20.8,
+   "end": 21.04,
+   "paragraph": 2
+  },
+  {
+   "text": "off",
+   "start": 21.12,
+   "end": 21.2,
+   "paragraph": 2
+  },
+  {
+   "text": "its",
+   "start": 21.28,
+   "end": 21.36,
+   "paragraph": 2
+  },
+  {
+   "text": "steam.",
+   "start": 21.44,
+   "end": 21.92,
+   "paragraph": 2
+  },
+  {
+   "text": "It",
+   "start": 22.4,
+   "end": 22.48,
+   "paragraph": 2
+  },
+  {
+   "text": "did",
+   "start": 22.56,
+   "end": 22.72,
+   "paragraph": 2
+  },
+  {
+   "text": "not",
+   "start": 22.8,
+   "end": 22.96,
+   "paragraph": 2
+  },
+  {
+   "text": "stop.",
+   "start": 23.04,
+   "end": 23.52,
+   "paragraph": 2
+  },
+  {
+   "text": "It",
+   "start": 24,
+   "end": 24.08,
+   "paragraph": 2
+  },
+  {
+   "text": "became",
+   "start": 24.16,
+   "end": 24.48,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 24.52,
+   "end": 24.56,
+   "paragraph": 2
+  },
+  {
+   "text": "motor,",
+   "start": 24.72,
+   "end": 25.36,
+   "paragraph": 2
+  },
+  {
+   "text": "turning",
+   "start": 25.48,
+   "end": 25.76,
+   "paragraph": 2
+  },
+  {
+   "text": "at",
+   "start": 25.84,
+   "end": 26,
+   "paragraph": 2
+  },
+  {
+   "text": "exactly",
+   "start": 26.16,
+   "end": 26.72,
+   "paragraph": 2
+  },
+  {
+   "text": "one",
+   "start": 26.88,
+   "end": 27.04,
+   "paragraph": 2
+  },
+  {
+   "text": "speed.",
+   "start": 27.12,
+   "end": 27.8,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 28.08,
+   "end": 28.16,
+   "paragraph": 3
+  },
+  {
+   "text": "big",
+   "start": 28.24,
+   "end": 28.4,
+   "paragraph": 3
+  },
+  {
+   "text": "machine",
+   "start": 28.48,
+   "end": 28.96,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 29.04,
+   "end": 29.12,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 29.2,
+   "end": 29.28,
+   "paragraph": 3
+  },
+  {
+   "text": "little",
+   "start": 29.36,
+   "end": 29.6,
+   "paragraph": 3
+  },
+  {
+   "text": "clock",
+   "start": 29.68,
+   "end": 30,
+   "paragraph": 3
+  },
+  {
+   "text": "are",
+   "start": 30.16,
+   "end": 30.24,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 30.32,
+   "end": 30.48,
+   "paragraph": 3
+  },
+  {
+   "text": "same",
+   "start": 30.6,
+   "end": 30.72,
+   "paragraph": 3
+  },
+  {
+   "text": "kind",
+   "start": 30.88,
+   "end": 31.04,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 31.12,
+   "end": 31.2,
+   "paragraph": 3
+  },
+  {
+   "text": "motor.",
+   "start": 31.28,
+   "end": 31.68,
+   "paragraph": 3
+  },
+  {
+   "text": "Put",
+   "start": 32.16,
+   "end": 32.24,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 32.32,
+   "end": 32.4,
+   "paragraph": 3
+  },
+  {
+   "text": "small",
+   "start": 32.6,
+   "end": 32.8,
+   "paragraph": 3
+  },
+  {
+   "text": "load",
+   "start": 32.88,
+   "end": 33.12,
+   "paragraph": 3
+  },
+  {
+   "text": "on",
+   "start": 33.16,
+   "end": 33.2,
+   "paragraph": 3
+  },
+  {
+   "text": "it,",
+   "start": 33.28,
+   "end": 33.68,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 33.72,
+   "end": 33.76,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 33.84,
+   "end": 33.92,
+   "paragraph": 3
+  },
+  {
+   "text": "runs",
+   "start": 34,
+   "end": 34.32,
+   "paragraph": 3
+  },
+  {
+   "text": "at",
+   "start": 34.44,
+   "end": 34.56,
+   "paragraph": 3
+  },
+  {
+   "text": "that",
+   "start": 34.68,
+   "end": 34.8,
+   "paragraph": 3
+  },
+  {
+   "text": "speed.",
+   "start": 34.88,
+   "end": 35.28,
+   "paragraph": 3
+  },
+  {
+   "text": "Put",
+   "start": 35.68,
+   "end": 35.76,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 35.84,
+   "end": 35.92,
+   "paragraph": 3
+  },
+  {
+   "text": "bigger",
+   "start": 36,
+   "end": 36.24,
+   "paragraph": 3
+  },
+  {
+   "text": "load",
+   "start": 36.32,
+   "end": 36.48,
+   "paragraph": 3
+  },
+  {
+   "text": "on",
+   "start": 36.56,
+   "end": 36.64,
+   "paragraph": 3
+  },
+  {
+   "text": "it,",
+   "start": 36.72,
+   "end": 37.12,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 37.2,
+   "end": 37.28,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 37.36,
+   "end": 37.44,
+   "paragraph": 3
+  },
+  {
+   "text": "still",
+   "start": 37.52,
+   "end": 37.84,
+   "paragraph": 3
+  },
+  {
+   "text": "runs",
+   "start": 37.92,
+   "end": 38.16,
+   "paragraph": 3
+  },
+  {
+   "text": "at",
+   "start": 38.2,
+   "end": 38.24,
+   "paragraph": 3
+  },
+  {
+   "text": "that",
+   "start": 38.32,
+   "end": 38.48,
+   "paragraph": 3
+  },
+  {
+   "text": "speed.",
+   "start": 38.68,
+   "end": 39.16,
+   "paragraph": 3
+  },
+  {
+   "text": "But",
+   "start": 39.44,
+   "end": 39.76,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 39.92,
+   "end": 40.08,
+   "paragraph": 4
+  },
+  {
+   "text": "has",
+   "start": 40.16,
+   "end": 40.32,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 40.4,
+   "end": 40.48,
+   "paragraph": 4
+  },
+  {
+   "text": "secret.",
+   "start": 40.56,
+   "end": 41.28,
+   "paragraph": 4
+  },
+  {
+   "text": "Connect",
+   "start": 41.52,
+   "end": 41.84,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 41.88,
+   "end": 41.92,
+   "paragraph": 4
+  },
+  {
+   "text": "to",
+   "start": 42,
+   "end": 42.08,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 42.12,
+   "end": 42.16,
+   "paragraph": 4
+  },
+  {
+   "text": "supply",
+   "start": 42.24,
+   "end": 42.72,
+   "paragraph": 4
+  },
+  {
+   "text": "when",
+   "start": 42.8,
+   "end": 42.88,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 42.92,
+   "end": 42.96,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 43.04,
+   "end": 43.12,
+   "paragraph": 4
+  },
+  {
+   "text": "standing",
+   "start": 43.36,
+   "end": 43.6,
+   "paragraph": 4
+  },
+  {
+   "text": "still,",
+   "start": 43.68,
+   "end": 44.48,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 44.56,
+   "end": 44.64,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 44.68,
+   "end": 44.72,
+   "paragraph": 4
+  },
+  {
+   "text": "will",
+   "start": 44.8,
+   "end": 44.96,
+   "paragraph": 4
+  },
+  {
+   "text": "not",
+   "start": 45.12,
+   "end": 45.28,
+   "paragraph": 4
+  },
+  {
+   "text": "start",
+   "start": 45.36,
+   "end": 45.6,
+   "paragraph": 4
+  },
+  {
+   "text": "at",
+   "start": 45.68,
+   "end": 45.76,
+   "paragraph": 4
+  },
+  {
+   "text": "all.",
+   "start": 45.84,
+   "end": 46.4,
+   "paragraph": 4
+  }
+ ]
+}

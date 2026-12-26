@@ -30,6 +30,7 @@ const FILMS = {
   em2: { script: 'machines-2-dc.md', out: ['em2'] },
   em3: { script: 'machines-3-induction.md', out: ['em3'] },
   em4: { script: 'machines-4-synchronous-generator.md', out: ['em4'] },
+  em5: { script: 'machines-5-synchronous-motor.md', out: ['em5'] },
   shorts: { script: 'shorts.md', out: ['shorts'] },
 };
 const film = FILMS[process.argv[2]];

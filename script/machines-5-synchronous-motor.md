@@ -1,6 +1,6 @@
 # Electrical Machines 5: The Synchronous Motor
 
-**Draft, 26 December 2026. Not approved, not voiced.** Fifth film of the series, in the studio look, about nine to ten minutes. Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken.
+**Approved 26 December 2026.** Fifth film of the series, in the studio look, about nine to ten minutes. Lines in plain text are spoken. Lines marked **On screen** describe the picture and are not spoken.
 
 The series: 1 Transformer · 2 DC generator and motor · 3 Induction motor · 4 Synchronous generator · **5 Synchronous motor** · 6 Small motors around the house
 
