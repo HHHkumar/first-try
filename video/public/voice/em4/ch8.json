@@ -1,0 +1,1160 @@
+{
+ "chapter": 8,
+ "title": "One grid, one heartbeat",
+ "characters": 1102,
+ "duration": 76.199184,
+ "words": [
+  {
+   "text": "Who",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "first",
+   "start": 0.32,
+   "end": 0.64,
+   "paragraph": 0
+  },
+  {
+   "text": "sent",
+   "start": 0.72,
+   "end": 0.96,
+   "paragraph": 0
+  },
+  {
+   "text": "this",
+   "start": 1.04,
+   "end": 1.12,
+   "paragraph": 0
+  },
+  {
+   "text": "power",
+   "start": 1.2,
+   "end": 1.52,
+   "paragraph": 0
+  },
+  {
+   "text": "across",
+   "start": 1.6,
+   "end": 1.92,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 1.96,
+   "end": 2,
+   "paragraph": 0
+  },
+  {
+   "text": "country?",
+   "start": 2.08,
+   "end": 2.56,
+   "paragraph": 0
+  },
+  {
+   "text": "In",
+   "start": 3.12,
+   "end": 3.28,
+   "paragraph": 1
+  },
+  {
+   "text": "eighteen",
+   "start": 3.36,
+   "end": 3.6,
+   "paragraph": 1
+  },
+  {
+   "text": "ninety-one,",
+   "start": 3.76,
+   "end": 4.72,
+   "paragraph": 1
+  },
+  {
+   "text": "at",
+   "start": 4.8,
+   "end": 4.88,
+   "paragraph": 1
+  },
+  {
+   "text": "Lauffen",
+   "start": 5.04,
+   "end": 5.6,
+   "paragraph": 1
+  },
+  {
+   "text": "in",
+   "start": 5.64,
+   "end": 5.68,
+   "paragraph": 1
+  },
+  {
+   "text": "Germany,",
+   "start": 5.84,
+   "end": 6.72,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 6.8,
+   "end": 6.84,
+   "paragraph": 1
+  },
+  {
+   "text": "river",
+   "start": 6.88,
+   "end": 7.2,
+   "paragraph": 1
+  },
+  {
+   "text": "turned",
+   "start": 7.28,
+   "end": 7.6,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 7.68,
+   "end": 7.76,
+   "paragraph": 1
+  },
+  {
+   "text": "three",
+   "start": 7.92,
+   "end": 8.08,
+   "paragraph": 1
+  },
+  {
+   "text": "phase",
+   "start": 8.24,
+   "end": 8.48,
+   "paragraph": 1
+  },
+  {
+   "text": "generator.",
+   "start": 8.56,
+   "end": 9.2,
+   "paragraph": 1
+  },
+  {
+   "text": "Its",
+   "start": 9.76,
+   "end": 9.92,
+   "paragraph": 1
+  },
+  {
+   "text": "power",
+   "start": 10,
+   "end": 10.32,
+   "paragraph": 1
+  },
+  {
+   "text": "travelled",
+   "start": 10.4,
+   "end": 10.96,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 11.04,
+   "end": 11.2,
+   "paragraph": 1
+  },
+  {
+   "text": "hundred",
+   "start": 11.28,
+   "end": 11.6,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 11.72,
+   "end": 11.84,
+   "paragraph": 1
+  },
+  {
+   "text": "seventy-five",
+   "start": 11.88,
+   "end": 12.56,
+   "paragraph": 1
+  },
+  {
+   "text": "kilometres,",
+   "start": 12.72,
+   "end": 13.68,
+   "paragraph": 1
+  },
+  {
+   "text": "to",
+   "start": 13.72,
+   "end": 13.76,
+   "paragraph": 1
+  },
+  {
+   "text": "an",
+   "start": 13.84,
+   "end": 13.92,
+   "paragraph": 1
+  },
+  {
+   "text": "exhibition",
+   "start": 14,
+   "end": 14.56,
+   "paragraph": 1
+  },
+  {
+   "text": "in",
+   "start": 14.64,
+   "end": 14.72,
+   "paragraph": 1
+  },
+  {
+   "text": "Frankfurt,",
+   "start": 14.8,
+   "end": 15.68,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 15.76,
+   "end": 15.84,
+   "paragraph": 1
+  },
+  {
+   "text": "lit",
+   "start": 15.92,
+   "end": 16.16,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 16.2,
+   "end": 16.24,
+   "paragraph": 1
+  },
+  {
+   "text": "lamps",
+   "start": 16.32,
+   "end": 16.64,
+   "paragraph": 1
+  },
+  {
+   "text": "there.",
+   "start": 16.72,
+   "end": 17.28,
+   "paragraph": 1
+  },
+  {
+   "text": "Three",
+   "start": 17.6,
+   "end": 17.76,
+   "paragraph": 1
+  },
+  {
+   "text": "quarters",
+   "start": 17.92,
+   "end": 18.32,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 18.36,
+   "end": 18.4,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 18.48,
+   "end": 18.56,
+   "paragraph": 1
+  },
+  {
+   "text": "power",
+   "start": 18.64,
+   "end": 18.88,
+   "paragraph": 1
+  },
+  {
+   "text": "arrived.",
+   "start": 18.96,
+   "end": 19.72,
+   "paragraph": 1
+  },
+  {
+   "text": "After",
+   "start": 20,
+   "end": 20.24,
+   "paragraph": 1
+  },
+  {
+   "text": "that,",
+   "start": 20.32,
+   "end": 20.96,
+   "paragraph": 1
+  },
+  {
+   "text": "nobody",
+   "start": 21.12,
+   "end": 21.52,
+   "paragraph": 1
+  },
+  {
+   "text": "doubted",
+   "start": 21.56,
+   "end": 21.92,
+   "paragraph": 1
+  },
+  {
+   "text": "three",
+   "start": 22,
+   "end": 22.16,
+   "paragraph": 1
+  },
+  {
+   "text": "phase.",
+   "start": 22.24,
+   "end": 22.64,
+   "paragraph": 1
+  },
+  {
+   "text": "And",
+   "start": 23.2,
+   "end": 23.28,
+   "paragraph": 2
+  },
+  {
+   "text": "in",
+   "start": 23.36,
+   "end": 23.44,
+   "paragraph": 2
+  },
+  {
+   "text": "nineteen",
+   "start": 23.52,
+   "end": 23.84,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 23.92,
+   "end": 24.16,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 24.2,
+   "end": 24.24,
+   "paragraph": 2
+  },
+  {
+   "text": "two,",
+   "start": 24.4,
+   "end": 24.96,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 25.04,
+   "end": 25.12,
+   "paragraph": 2
+  },
+  {
+   "text": "came",
+   "start": 25.2,
+   "end": 25.36,
+   "paragraph": 2
+  },
+  {
+   "text": "to",
+   "start": 25.44,
+   "end": 25.48,
+   "paragraph": 2
+  },
+  {
+   "text": "Karnataka.",
+   "start": 25.52,
+   "end": 26.16,
+   "paragraph": 2
+  },
+  {
+   "text": "At",
+   "start": 26.72,
+   "end": 26.88,
+   "paragraph": 2
+  },
+  {
+   "text": "Sivasamudram,",
+   "start": 26.96,
+   "end": 28.08,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 28.16,
+   "end": 28.24,
+   "paragraph": 2
+  },
+  {
+   "text": "falls",
+   "start": 28.32,
+   "end": 28.64,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 28.68,
+   "end": 28.72,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 28.8,
+   "end": 28.88,
+   "paragraph": 2
+  },
+  {
+   "text": "Kaveri",
+   "start": 28.96,
+   "end": 29.52,
+   "paragraph": 2
+  },
+  {
+   "text": "turned",
+   "start": 29.68,
+   "end": 29.84,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 29.92,
+   "end": 29.96,
+   "paragraph": 2
+  },
+  {
+   "text": "generators,",
+   "start": 30,
+   "end": 30.96,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 31.04,
+   "end": 31.12,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 31.173,
+   "end": 31.227,
+   "paragraph": 2
+  },
+  {
+   "text": "power",
+   "start": 31.28,
+   "end": 31.52,
+   "paragraph": 2
+  },
+  {
+   "text": "crossed",
+   "start": 31.6,
+   "end": 32.08,
+   "paragraph": 2
+  },
+  {
+   "text": "more",
+   "start": 32.16,
+   "end": 32.24,
+   "paragraph": 2
+  },
+  {
+   "text": "than",
+   "start": 32.32,
+   "end": 32.4,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 32.48,
+   "end": 32.56,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 32.64,
+   "end": 32.96,
+   "paragraph": 2
+  },
+  {
+   "text": "kilometres,",
+   "start": 33.12,
+   "end": 33.92,
+   "paragraph": 2
+  },
+  {
+   "text": "to",
+   "start": 33.96,
+   "end": 34,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 34.04,
+   "end": 34.08,
+   "paragraph": 2
+  },
+  {
+   "text": "gold",
+   "start": 34.16,
+   "end": 34.4,
+   "paragraph": 2
+  },
+  {
+   "text": "mines",
+   "start": 34.48,
+   "end": 34.8,
+   "paragraph": 2
+  },
+  {
+   "text": "at",
+   "start": 34.88,
+   "end": 34.96,
+   "paragraph": 2
+  },
+  {
+   "text": "Kolar.",
+   "start": 35.04,
+   "end": 35.52,
+   "paragraph": 2
+  },
+  {
+   "text": "Bengaluru",
+   "start": 36.16,
+   "end": 36.72,
+   "paragraph": 2
+  },
+  {
+   "text": "had",
+   "start": 36.8,
+   "end": 36.96,
+   "paragraph": 2
+  },
+  {
+   "text": "electric",
+   "start": 37.04,
+   "end": 37.44,
+   "paragraph": 2
+  },
+  {
+   "text": "lamps",
+   "start": 37.52,
+   "end": 37.92,
+   "paragraph": 2
+  },
+  {
+   "text": "soon",
+   "start": 38,
+   "end": 38.16,
+   "paragraph": 2
+  },
+  {
+   "text": "after.",
+   "start": 38.24,
+   "end": 39.2,
+   "paragraph": 2
+  },
+  {
+   "text": "For",
+   "start": 39.28,
+   "end": 39.36,
+   "paragraph": 3
+  },
+  {
+   "text": "many",
+   "start": 39.48,
+   "end": 39.6,
+   "paragraph": 3
+  },
+  {
+   "text": "years,",
+   "start": 39.68,
+   "end": 40.32,
+   "paragraph": 3
+  },
+  {
+   "text": "India",
+   "start": 40.4,
+   "end": 40.72,
+   "paragraph": 3
+  },
+  {
+   "text": "had",
+   "start": 40.88,
+   "end": 41.04,
+   "paragraph": 3
+  },
+  {
+   "text": "separate",
+   "start": 41.12,
+   "end": 41.44,
+   "paragraph": 3
+  },
+  {
+   "text": "grids,",
+   "start": 41.52,
+   "end": 42.16,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 42.24,
+   "end": 42.32,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 42.4,
+   "end": 42.48,
+   "paragraph": 3
+  },
+  {
+   "text": "south",
+   "start": 42.72,
+   "end": 42.96,
+   "paragraph": 3
+  },
+  {
+   "text": "kept",
+   "start": 43.08,
+   "end": 43.2,
+   "paragraph": 3
+  },
+  {
+   "text": "its",
+   "start": 43.32,
+   "end": 43.44,
+   "paragraph": 3
+  },
+  {
+   "text": "own",
+   "start": 43.52,
+   "end": 43.68,
+   "paragraph": 3
+  },
+  {
+   "text": "rhythm.",
+   "start": 43.72,
+   "end": 44.56,
+   "paragraph": 3
+  },
+  {
+   "text": "Then,",
+   "start": 44.64,
+   "end": 45.253,
+   "paragraph": 3
+  },
+  {
+   "text": "on",
+   "start": 45.307,
+   "end": 45.36,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 45.44,
+   "end": 45.52,
+   "paragraph": 3
+  },
+  {
+   "text": "last",
+   "start": 45.68,
+   "end": 45.84,
+   "paragraph": 3
+  },
+  {
+   "text": "day",
+   "start": 45.92,
+   "end": 46.08,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 46.16,
+   "end": 46.24,
+   "paragraph": 3
+  },
+  {
+   "text": "twenty",
+   "start": 46.32,
+   "end": 46.56,
+   "paragraph": 3
+  },
+  {
+   "text": "thirteen,",
+   "start": 46.64,
+   "end": 47.52,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 47.6,
+   "end": 47.68,
+   "paragraph": 3
+  },
+  {
+   "text": "line",
+   "start": 47.76,
+   "end": 48,
+   "paragraph": 3
+  },
+  {
+   "text": "from",
+   "start": 48.08,
+   "end": 48.24,
+   "paragraph": 3
+  },
+  {
+   "text": "Raichur,",
+   "start": 48.32,
+   "end": 48.92,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 48.96,
+   "end": 49.04,
+   "paragraph": 3
+  },
+  {
+   "text": "Karnataka,",
+   "start": 49.12,
+   "end": 49.92,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 49.96,
+   "end": 50,
+   "paragraph": 3
+  },
+  {
+   "text": "Solapur",
+   "start": 50.16,
+   "end": 50.72,
+   "paragraph": 3
+  },
+  {
+   "text": "joined",
+   "start": 51.04,
+   "end": 51.36,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 51.44,
+   "end": 51.52,
+   "paragraph": 3
+  },
+  {
+   "text": "south",
+   "start": 51.72,
+   "end": 51.92,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 52,
+   "end": 52.08,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 52.107,
+   "end": 52.133,
+   "paragraph": 3
+  },
+  {
+   "text": "rest.",
+   "start": 52.16,
+   "end": 53.12,
+   "paragraph": 3
+  },
+  {
+   "text": "Since",
+   "start": 53.24,
+   "end": 53.36,
+   "paragraph": 3
+  },
+  {
+   "text": "then,",
+   "start": 53.44,
+   "end": 54,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 54.08,
+   "end": 54.16,
+   "paragraph": 3
+  },
+  {
+   "text": "country",
+   "start": 54.36,
+   "end": 54.56,
+   "paragraph": 3
+  },
+  {
+   "text": "has",
+   "start": 54.64,
+   "end": 54.8,
+   "paragraph": 3
+  },
+  {
+   "text": "been",
+   "start": 54.96,
+   "end": 55.12,
+   "paragraph": 3
+  },
+  {
+   "text": "one",
+   "start": 55.2,
+   "end": 55.36,
+   "paragraph": 3
+  },
+  {
+   "text": "grid,",
+   "start": 55.44,
+   "end": 55.92,
+   "paragraph": 3
+  },
+  {
+   "text": "with",
+   "start": 56,
+   "end": 56.24,
+   "paragraph": 3
+  },
+  {
+   "text": "one",
+   "start": 56.32,
+   "end": 56.48,
+   "paragraph": 3
+  },
+  {
+   "text": "frequency.",
+   "start": 56.56,
+   "end": 57.56,
+   "paragraph": 3
+  },
+  {
+   "text": "When",
+   "start": 57.92,
+   "end": 58.08,
+   "paragraph": 4
+  },
+  {
+   "text": "people",
+   "start": 58.16,
+   "end": 58.4,
+   "paragraph": 4
+  },
+  {
+   "text": "use",
+   "start": 58.56,
+   "end": 58.8,
+   "paragraph": 4
+  },
+  {
+   "text": "more",
+   "start": 58.96,
+   "end": 59.12,
+   "paragraph": 4
+  },
+  {
+   "text": "than",
+   "start": 59.2,
+   "end": 59.28,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 59.36,
+   "end": 59.4,
+   "paragraph": 4
+  },
+  {
+   "text": "turbines",
+   "start": 59.44,
+   "end": 59.92,
+   "paragraph": 4
+  },
+  {
+   "text": "give,",
+   "start": 60,
+   "end": 60.72,
+   "paragraph": 4
+  },
+  {
+   "text": "every",
+   "start": 60.8,
+   "end": 61.12,
+   "paragraph": 4
+  },
+  {
+   "text": "machine",
+   "start": 61.2,
+   "end": 61.52,
+   "paragraph": 4
+  },
+  {
+   "text": "in",
+   "start": 61.56,
+   "end": 61.6,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 61.68,
+   "end": 61.76,
+   "paragraph": 4
+  },
+  {
+   "text": "country",
+   "start": 61.96,
+   "end": 62.16,
+   "paragraph": 4
+  },
+  {
+   "text": "slows",
+   "start": 62.24,
+   "end": 62.72,
+   "paragraph": 4
+  },
+  {
+   "text": "down",
+   "start": 62.84,
+   "end": 62.96,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 62.987,
+   "end": 63.013,
+   "paragraph": 4
+  },
+  {
+   "text": "little,",
+   "start": 63.04,
+   "end": 63.6,
+   "paragraph": 4
+  },
+  {
+   "text": "together.",
+   "start": 63.68,
+   "end": 64.36,
+   "paragraph": 4
+  },
+  {
+   "text": "When",
+   "start": 64.64,
+   "end": 64.72,
+   "paragraph": 4
+  },
+  {
+   "text": "they",
+   "start": 64.8,
+   "end": 64.88,
+   "paragraph": 4
+  },
+  {
+   "text": "use",
+   "start": 64.96,
+   "end": 65.12,
+   "paragraph": 4
+  },
+  {
+   "text": "less,",
+   "start": 65.28,
+   "end": 66,
+   "paragraph": 4
+  },
+  {
+   "text": "all",
+   "start": 66.08,
+   "end": 66.24,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 66.32,
+   "end": 66.4,
+   "paragraph": 4
+  },
+  {
+   "text": "them",
+   "start": 66.48,
+   "end": 66.56,
+   "paragraph": 4
+  },
+  {
+   "text": "speed",
+   "start": 66.64,
+   "end": 66.96,
+   "paragraph": 4
+  },
+  {
+   "text": "up.",
+   "start": 67.04,
+   "end": 67.76,
+   "paragraph": 4
+  },
+  {
+   "text": "So",
+   "start": 67.8,
+   "end": 67.84,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 67.92,
+   "end": 68,
+   "paragraph": 4
+  },
+  {
+   "text": "operators",
+   "start": 68.08,
+   "end": 68.64,
+   "paragraph": 4
+  },
+  {
+   "text": "watch",
+   "start": 68.72,
+   "end": 69.04,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 69.12,
+   "end": 69.28,
+   "paragraph": 4
+  },
+  {
+   "text": "number",
+   "start": 69.36,
+   "end": 69.76,
+   "paragraph": 4
+  },
+  {
+   "text": "all",
+   "start": 70,
+   "end": 70.16,
+   "paragraph": 4
+  },
+  {
+   "text": "day",
+   "start": 70.32,
+   "end": 70.56,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 70.64,
+   "end": 70.72,
+   "paragraph": 4
+  },
+  {
+   "text": "all",
+   "start": 70.8,
+   "end": 71.04,
+   "paragraph": 4
+  },
+  {
+   "text": "night,",
+   "start": 71.12,
+   "end": 71.68,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 71.76,
+   "end": 71.84,
+   "paragraph": 4
+  },
+  {
+   "text": "hold",
+   "start": 71.92,
+   "end": 72.08,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 72.16,
+   "end": 72.32,
+   "paragraph": 4
+  },
+  {
+   "text": "very",
+   "start": 72.48,
+   "end": 72.72,
+   "paragraph": 4
+  },
+  {
+   "text": "close",
+   "start": 72.8,
+   "end": 73.04,
+   "paragraph": 4
+  },
+  {
+   "text": "to",
+   "start": 73.12,
+   "end": 73.2,
+   "paragraph": 4
+  },
+  {
+   "text": "fifty.",
+   "start": 73.28,
+   "end": 74.16,
+   "paragraph": 4
+  },
+  {
+   "text": "It",
+   "start": 74.24,
+   "end": 74.32,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 74.4,
+   "end": 74.48,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 74.56,
+   "end": 74.72,
+   "paragraph": 5
+  },
+  {
+   "text": "heartbeat",
+   "start": 75,
+   "end": 75.28,
+   "paragraph": 5
+  },
+  {
+   "text": "of",
+   "start": 75.32,
+   "end": 75.36,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 75.44,
+   "end": 75.48,
+   "paragraph": 5
+  },
+  {
+   "text": "country.",
+   "start": 75.52,
+   "end": 76.24,
+   "paragraph": 5
+  }
+ ]
+}

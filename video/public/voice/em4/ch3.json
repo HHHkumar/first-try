@@ -1,0 +1,872 @@
+{
+ "chapter": 3,
+ "title": "Inside the machine",
+ "characters": 812,
+ "duration": 59.08898,
+ "words": [
+  {
+   "text": "Let",
+   "start": 0,
+   "end": 0.16,
+   "paragraph": 0
+  },
+  {
+   "text": "us",
+   "start": 0.24,
+   "end": 0.32,
+   "paragraph": 0
+  },
+  {
+   "text": "open",
+   "start": 0.4,
+   "end": 0.64,
+   "paragraph": 0
+  },
+  {
+   "text": "one.",
+   "start": 0.72,
+   "end": 0.96,
+   "paragraph": 0
+  },
+  {
+   "text": "The",
+   "start": 1.52,
+   "end": 1.6,
+   "paragraph": 1
+  },
+  {
+   "text": "outer",
+   "start": 1.68,
+   "end": 2,
+   "paragraph": 1
+  },
+  {
+   "text": "part",
+   "start": 2.16,
+   "end": 2.32,
+   "paragraph": 1
+  },
+  {
+   "text": "stands",
+   "start": 2.4,
+   "end": 2.8,
+   "paragraph": 1
+  },
+  {
+   "text": "still.",
+   "start": 3,
+   "end": 3.28,
+   "paragraph": 1
+  },
+  {
+   "text": "It",
+   "start": 3.76,
+   "end": 3.84,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 3.92,
+   "end": 4,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 4.04,
+   "end": 4.08,
+   "paragraph": 1
+  },
+  {
+   "text": "ring",
+   "start": 4.16,
+   "end": 4.4,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 4.48,
+   "end": 4.64,
+   "paragraph": 1
+  },
+  {
+   "text": "thin",
+   "start": 4.8,
+   "end": 5.04,
+   "paragraph": 1
+  },
+  {
+   "text": "steel",
+   "start": 5.12,
+   "end": 5.44,
+   "paragraph": 1
+  },
+  {
+   "text": "sheets,",
+   "start": 5.52,
+   "end": 6.32,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 6.4,
+   "end": 6.64,
+   "paragraph": 1
+  },
+  {
+   "text": "in",
+   "start": 6.72,
+   "end": 6.8,
+   "paragraph": 1
+  },
+  {
+   "text": "its",
+   "start": 6.92,
+   "end": 7.04,
+   "paragraph": 1
+  },
+  {
+   "text": "slots",
+   "start": 7.28,
+   "end": 7.52,
+   "paragraph": 1
+  },
+  {
+   "text": "lie",
+   "start": 7.68,
+   "end": 7.92,
+   "paragraph": 1
+  },
+  {
+   "text": "three",
+   "start": 8,
+   "end": 8.24,
+   "paragraph": 1
+  },
+  {
+   "text": "sets",
+   "start": 8.32,
+   "end": 8.56,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 8.64,
+   "end": 8.72,
+   "paragraph": 1
+  },
+  {
+   "text": "coils,",
+   "start": 8.8,
+   "end": 9.52,
+   "paragraph": 1
+  },
+  {
+   "text": "set",
+   "start": 9.6,
+   "end": 9.84,
+   "paragraph": 1
+  },
+  {
+   "text": "evenly",
+   "start": 10,
+   "end": 10.48,
+   "paragraph": 1
+  },
+  {
+   "text": "round",
+   "start": 10.6,
+   "end": 10.72,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 10.8,
+   "end": 10.84,
+   "paragraph": 1
+  },
+  {
+   "text": "ring.",
+   "start": 10.88,
+   "end": 11.2,
+   "paragraph": 1
+  },
+  {
+   "text": "The",
+   "start": 11.76,
+   "end": 11.84,
+   "paragraph": 1
+  },
+  {
+   "text": "magnet",
+   "start": 11.92,
+   "end": 12.32,
+   "paragraph": 1
+  },
+  {
+   "text": "passes",
+   "start": 12.4,
+   "end": 12.72,
+   "paragraph": 1
+  },
+  {
+   "text": "red,",
+   "start": 12.8,
+   "end": 13.44,
+   "paragraph": 1
+  },
+  {
+   "text": "then",
+   "start": 13.56,
+   "end": 13.68,
+   "paragraph": 1
+  },
+  {
+   "text": "yellow,",
+   "start": 13.76,
+   "end": 14.4,
+   "paragraph": 1
+  },
+  {
+   "text": "then",
+   "start": 14.48,
+   "end": 14.56,
+   "paragraph": 1
+  },
+  {
+   "text": "blue.",
+   "start": 14.64,
+   "end": 15.04,
+   "paragraph": 1
+  },
+  {
+   "text": "So",
+   "start": 15.52,
+   "end": 15.76,
+   "paragraph": 1
+  },
+  {
+   "text": "we",
+   "start": 15.92,
+   "end": 16,
+   "paragraph": 1
+  },
+  {
+   "text": "get",
+   "start": 16.08,
+   "end": 16.24,
+   "paragraph": 1
+  },
+  {
+   "text": "three",
+   "start": 16.32,
+   "end": 16.56,
+   "paragraph": 1
+  },
+  {
+   "text": "voltages,",
+   "start": 16.68,
+   "end": 17.44,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 17.52,
+   "end": 17.76,
+   "paragraph": 1
+  },
+  {
+   "text": "after",
+   "start": 17.84,
+   "end": 18.08,
+   "paragraph": 1
+  },
+  {
+   "text": "another.",
+   "start": 18.16,
+   "end": 18.8,
+   "paragraph": 1
+  },
+  {
+   "text": "That",
+   "start": 19.04,
+   "end": 19.2,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 19.28,
+   "end": 19.44,
+   "paragraph": 1
+  },
+  {
+   "text": "three",
+   "start": 19.76,
+   "end": 20,
+   "paragraph": 1
+  },
+  {
+   "text": "phase",
+   "start": 20.08,
+   "end": 20.32,
+   "paragraph": 1
+  },
+  {
+   "text": "supply.",
+   "start": 20.52,
+   "end": 20.8,
+   "paragraph": 1
+  },
+  {
+   "text": "The",
+   "start": 21.44,
+   "end": 21.52,
+   "paragraph": 2
+  },
+  {
+   "text": "inner",
+   "start": 21.6,
+   "end": 21.84,
+   "paragraph": 2
+  },
+  {
+   "text": "part",
+   "start": 21.92,
+   "end": 22.16,
+   "paragraph": 2
+  },
+  {
+   "text": "turns.",
+   "start": 22.24,
+   "end": 23.04,
+   "paragraph": 2
+  },
+  {
+   "text": "It",
+   "start": 23.28,
+   "end": 23.36,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 23.4,
+   "end": 23.44,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 23.52,
+   "end": 23.56,
+   "paragraph": 2
+  },
+  {
+   "text": "magnet,",
+   "start": 23.6,
+   "end": 24.24,
+   "paragraph": 2
+  },
+  {
+   "text": "but",
+   "start": 24.32,
+   "end": 24.56,
+   "paragraph": 2
+  },
+  {
+   "text": "not",
+   "start": 24.72,
+   "end": 24.88,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 24.92,
+   "end": 24.96,
+   "paragraph": 2
+  },
+  {
+   "text": "permanent",
+   "start": 25.04,
+   "end": 25.44,
+   "paragraph": 2
+  },
+  {
+   "text": "one.",
+   "start": 25.52,
+   "end": 25.84,
+   "paragraph": 2
+  },
+  {
+   "text": "It",
+   "start": 26.24,
+   "end": 26.32,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 26.4,
+   "end": 26.48,
+   "paragraph": 2
+  },
+  {
+   "text": "an",
+   "start": 26.56,
+   "end": 26.72,
+   "paragraph": 2
+  },
+  {
+   "text": "electromagnet,",
+   "start": 26.88,
+   "end": 27.84,
+   "paragraph": 2
+  },
+  {
+   "text": "fed",
+   "start": 27.92,
+   "end": 28.16,
+   "paragraph": 2
+  },
+  {
+   "text": "with",
+   "start": 28.24,
+   "end": 28.4,
+   "paragraph": 2
+  },
+  {
+   "text": "direct",
+   "start": 28.48,
+   "end": 28.8,
+   "paragraph": 2
+  },
+  {
+   "text": "current.",
+   "start": 28.88,
+   "end": 29.36,
+   "paragraph": 2
+  },
+  {
+   "text": "This",
+   "start": 29.84,
+   "end": 30.08,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 30.16,
+   "end": 30.32,
+   "paragraph": 2
+  },
+  {
+   "text": "called",
+   "start": 30.4,
+   "end": 30.64,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 30.68,
+   "end": 30.72,
+   "paragraph": 2
+  },
+  {
+   "text": "excitation.",
+   "start": 30.88,
+   "end": 31.76,
+   "paragraph": 2
+  },
+  {
+   "text": "It",
+   "start": 32.24,
+   "end": 32.4,
+   "paragraph": 2
+  },
+  {
+   "text": "enters",
+   "start": 32.48,
+   "end": 32.88,
+   "paragraph": 2
+  },
+  {
+   "text": "through",
+   "start": 32.96,
+   "end": 33.2,
+   "paragraph": 2
+  },
+  {
+   "text": "two",
+   "start": 33.32,
+   "end": 33.44,
+   "paragraph": 2
+  },
+  {
+   "text": "smooth",
+   "start": 33.6,
+   "end": 34,
+   "paragraph": 2
+  },
+  {
+   "text": "rings",
+   "start": 34.04,
+   "end": 34.32,
+   "paragraph": 2
+  },
+  {
+   "text": "on",
+   "start": 34.4,
+   "end": 34.48,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 34.52,
+   "end": 34.56,
+   "paragraph": 2
+  },
+  {
+   "text": "shaft.",
+   "start": 34.64,
+   "end": 35.24,
+   "paragraph": 2
+  },
+  {
+   "text": "They",
+   "start": 35.44,
+   "end": 35.52,
+   "paragraph": 2
+  },
+  {
+   "text": "are",
+   "start": 35.6,
+   "end": 35.68,
+   "paragraph": 2
+  },
+  {
+   "text": "called",
+   "start": 35.84,
+   "end": 36,
+   "paragraph": 2
+  },
+  {
+   "text": "slip",
+   "start": 36.16,
+   "end": 36.48,
+   "paragraph": 2
+  },
+  {
+   "text": "rings.",
+   "start": 36.52,
+   "end": 36.96,
+   "paragraph": 2
+  },
+  {
+   "text": "And",
+   "start": 37.44,
+   "end": 37.68,
+   "paragraph": 3
+  },
+  {
+   "text": "why",
+   "start": 37.92,
+   "end": 38.08,
+   "paragraph": 3
+  },
+  {
+   "text": "an",
+   "start": 38.16,
+   "end": 38.24,
+   "paragraph": 3
+  },
+  {
+   "text": "electromagnet?",
+   "start": 38.36,
+   "end": 39.28,
+   "paragraph": 3
+  },
+  {
+   "text": "Because",
+   "start": 39.52,
+   "end": 39.92,
+   "paragraph": 3
+  },
+  {
+   "text": "we",
+   "start": 40,
+   "end": 40.08,
+   "paragraph": 3
+  },
+  {
+   "text": "can",
+   "start": 40.16,
+   "end": 40.32,
+   "paragraph": 3
+  },
+  {
+   "text": "control",
+   "start": 40.56,
+   "end": 40.8,
+   "paragraph": 3
+  },
+  {
+   "text": "it.",
+   "start": 40.88,
+   "end": 41.52,
+   "paragraph": 3
+  },
+  {
+   "text": "More",
+   "start": 41.6,
+   "end": 41.84,
+   "paragraph": 3
+  },
+  {
+   "text": "direct",
+   "start": 42,
+   "end": 42.16,
+   "paragraph": 3
+  },
+  {
+   "text": "current",
+   "start": 42.24,
+   "end": 42.56,
+   "paragraph": 3
+  },
+  {
+   "text": "makes",
+   "start": 42.72,
+   "end": 42.96,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 43.04,
+   "end": 43.12,
+   "paragraph": 3
+  },
+  {
+   "text": "stronger",
+   "start": 43.32,
+   "end": 43.6,
+   "paragraph": 3
+  },
+  {
+   "text": "magnet,",
+   "start": 43.68,
+   "end": 44.4,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 44.48,
+   "end": 44.56,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 44.64,
+   "end": 44.72,
+   "paragraph": 3
+  },
+  {
+   "text": "stronger",
+   "start": 44.8,
+   "end": 45.12,
+   "paragraph": 3
+  },
+  {
+   "text": "magnet",
+   "start": 45.2,
+   "end": 45.68,
+   "paragraph": 3
+  },
+  {
+   "text": "makes",
+   "start": 45.76,
+   "end": 46,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 46.08,
+   "end": 46.24,
+   "paragraph": 3
+  },
+  {
+   "text": "higher",
+   "start": 46.36,
+   "end": 46.48,
+   "paragraph": 3
+  },
+  {
+   "text": "voltage.",
+   "start": 46.56,
+   "end": 47.52,
+   "paragraph": 3
+  },
+  {
+   "text": "So",
+   "start": 47.68,
+   "end": 47.84,
+   "paragraph": 4
+  },
+  {
+   "text": "this",
+   "start": 47.92,
+   "end": 48.08,
+   "paragraph": 4
+  },
+  {
+   "text": "machine",
+   "start": 48.16,
+   "end": 48.56,
+   "paragraph": 4
+  },
+  {
+   "text": "has",
+   "start": 48.72,
+   "end": 48.88,
+   "paragraph": 4
+  },
+  {
+   "text": "two",
+   "start": 48.96,
+   "end": 49.04,
+   "paragraph": 4
+  },
+  {
+   "text": "handles.",
+   "start": 49.32,
+   "end": 50,
+   "paragraph": 4
+  },
+  {
+   "text": "The",
+   "start": 50.04,
+   "end": 50.08,
+   "paragraph": 4
+  },
+  {
+   "text": "turbine",
+   "start": 50.16,
+   "end": 50.72,
+   "paragraph": 4
+  },
+  {
+   "text": "turns",
+   "start": 50.8,
+   "end": 51.04,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 51.12,
+   "end": 51.2,
+   "paragraph": 4
+  },
+  {
+   "text": "shaft.",
+   "start": 51.28,
+   "end": 52.08,
+   "paragraph": 4
+  },
+  {
+   "text": "The",
+   "start": 52.16,
+   "end": 52.2,
+   "paragraph": 4
+  },
+  {
+   "text": "excitation",
+   "start": 52.24,
+   "end": 53.04,
+   "paragraph": 4
+  },
+  {
+   "text": "sets",
+   "start": 53.12,
+   "end": 53.36,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 53.44,
+   "end": 53.52,
+   "paragraph": 4
+  },
+  {
+   "text": "strength",
+   "start": 53.72,
+   "end": 53.92,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 54,
+   "end": 54.08,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 54.107,
+   "end": 54.133,
+   "paragraph": 4
+  },
+  {
+   "text": "magnet.",
+   "start": 54.16,
+   "end": 55.2,
+   "paragraph": 4
+  },
+  {
+   "text": "Remember",
+   "start": 55.44,
+   "end": 55.68,
+   "paragraph": 4
+  },
+  {
+   "text": "these",
+   "start": 55.76,
+   "end": 55.84,
+   "paragraph": 4
+  },
+  {
+   "text": "two",
+   "start": 55.92,
+   "end": 56,
+   "paragraph": 4
+  },
+  {
+   "text": "handles.",
+   "start": 56.08,
+   "end": 56.88,
+   "paragraph": 4
+  },
+  {
+   "text": "They",
+   "start": 56.96,
+   "end": 57.04,
+   "paragraph": 4
+  },
+  {
+   "text": "will",
+   "start": 57.12,
+   "end": 57.2,
+   "paragraph": 4
+  },
+  {
+   "text": "explain",
+   "start": 57.48,
+   "end": 57.76,
+   "paragraph": 4
+  },
+  {
+   "text": "almost",
+   "start": 58,
+   "end": 58.24,
+   "paragraph": 4
+  },
+  {
+   "text": "everything.",
+   "start": 58.32,
+   "end": 59.04,
+   "paragraph": 4
+  }
+ ]
+}
