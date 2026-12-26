@@ -169,6 +169,16 @@ import { Sgn7, SGN7_FRAMES } from './films/em4/Sgn7';
 import { Sgn8, SGN8_FRAMES } from './films/em4/Sgn8';
 import { Sgn9, SGN9_FRAMES } from './films/em4/Sgn9';
 import { SgnThumb } from './films/em4/SgnThumb';
+import { Syn1, SYN1_FRAMES } from './films/em5/Syn1';
+import { Syn2, SYN2_FRAMES } from './films/em5/Syn2';
+import { Syn3, SYN3_FRAMES } from './films/em5/Syn3';
+import { Syn4, SYN4_FRAMES } from './films/em5/Syn4';
+import { Syn5, SYN5_FRAMES } from './films/em5/Syn5';
+import { Syn6, SYN6_FRAMES } from './films/em5/Syn6';
+import { Syn7, SYN7_FRAMES } from './films/em5/Syn7';
+import { Syn8, SYN8_FRAMES } from './films/em5/Syn8';
+import { Syn9, SYN9_FRAMES } from './films/em5/Syn9';
+import { SynThumb } from './films/em5/SynThumb';
 import { TrfThumb } from './films/em1/TrfThumb';
 import { TriThumb } from './films/ac6/TriThumb';
 import { PThumb } from './films/ac3/PThumb';
@@ -320,6 +330,15 @@ const ac6 = [
   { id: 'Sgn7', component: Sgn7, frames: SGN7_FRAMES },
   { id: 'Sgn8', component: Sgn8, frames: SGN8_FRAMES },
   { id: 'Sgn9', component: Sgn9, frames: SGN9_FRAMES },
+  { id: 'Syn1', component: Syn1, frames: SYN1_FRAMES },
+  { id: 'Syn2', component: Syn2, frames: SYN2_FRAMES },
+  { id: 'Syn3', component: Syn3, frames: SYN3_FRAMES },
+  { id: 'Syn4', component: Syn4, frames: SYN4_FRAMES },
+  { id: 'Syn5', component: Syn5, frames: SYN5_FRAMES },
+  { id: 'Syn6', component: Syn6, frames: SYN6_FRAMES },
+  { id: 'Syn7', component: Syn7, frames: SYN7_FRAMES },
+  { id: 'Syn8', component: Syn8, frames: SYN8_FRAMES },
+  { id: 'Syn9', component: Syn9, frames: SYN9_FRAMES },
 ];
 const ac3 = [
   { id: 'P1', component: P1, frames: P1_FRAMES },
@@ -415,6 +434,7 @@ export const Root = () => (
     <Composition id="DcmThumb" component={DcmThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="ImoThumb" component={ImoThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="SgnThumb" component={SgnThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="SynThumb" component={SynThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="PowThumb" component={PowThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="ResThumb" component={ResThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="BThumb" component={BThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
