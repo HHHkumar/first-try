@@ -25,18 +25,18 @@ export const Sgn4 = () => {
     cam([track(t, [[-1, -1], [14, 1]]), 1.8, 17.5], [0.6, 0.5, 0]),
     cam([track(t, [[14, 1], [24, -1]]), 1.8, 17.5], [0.6, 0.5, 0]),
     cam([0, 1.5, 18], [0, 0.7, 0]),
-    cam([track(t, [[30, -5], [41, 1]]), 3.0, 14.5], [0, 0.2, 0]),
+    cam([track(t, [[30, -5], [41, 1]]), 3.0, 16.5], [-0.8, 0.2, 0]),
     cam([track(t, [[41, 4.5], [51, 1.5]]), 2.4, 14.5], [0, 0.5, 0]),
     cam([0, 1.6, 19], [0.4, 0.5, 0]),
-    cam([track(t, [[59, -2], [67, 1.5]]), 2.4, 15], [0, 0.3, 0]),
-  ][Math.min(mode, 5)];
+    cam([track(t, [[59, -2], [67, 1.5]]), 2.4, 16], [0, 0.5, 0]),
+  ][Math.min(mode, 6)];
   return (
     <Film voice={VOICE(4)} frames={FRAMES} world={
       <Studio pose={pose} tint={mode + 3} opacity={op}>
-        {mode === 0 ? <><Place p={[-4.6, 1.2, 0]} s={0.75}><Stator3 w={a2 - Math.PI / 2} live={0.6} coils={0.34} /><Field a={a2} rings={0} /></Place>{one > 0.01 ? <Wave3D x0={0.4} x1={0.4 + 8.0 * one} axis={1.2} color={PH[0]} y={(x) => 1.2 + 1.6 * Math.sin(((x - 0.4) / 8) * PI2)} fill={0.4} r={0.075} n={140} dep={one} /> : null}</> : null}
+        {mode === 0 ? <><Place p={[-4.6, 1.2, 0]} s={0.75}><Stator3 w={a2 - Math.PI / 2} live={0.6} /><Field a={a2} rings={0} /></Place>{one > 0.01 ? <Wave3D x0={0.4} x1={0.4 + 8.0 * one} axis={1.2} color={PH[0]} y={(x) => 1.2 + 1.6 * Math.sin(((x - 0.4) / 8) * PI2)} fill={0.4} r={0.075} n={140} dep={one} /> : null}</> : null}
         {mode === 1 ? <><Place p={[-4.6, 1.2, 0]} s={0.7}><Yoke /><Salient a={a4} n={4} R={2.75} /></Place>{two > 0.01 ? <Wave3D x0={0.4} x1={0.4 + 8.0 * two} axis={1.2} color={PH[0]} y={(x) => 1.2 + 1.6 * Math.sin(((x - 0.4) / 8) * 2 * PI2)} fill={0.4} r={0.075} n={200} dep={two} /> : null}</> : null}
         {mode === 2 ? <><Place p={[-3.4, 0.4, 0]} s={0.56}><Stator3 w={t * 3 - Math.PI / 2} live={0.6} /><Field a={t * 3} rings={0} /></Place><Place p={[3.4, 0.4, 0]} s={0.56}><Yoke /><Salient a={t * 1.5} n={4} R={2.75} /></Place></> : null}
-        {mode === 3 ? <><object3D position={[0, 1.1, 0]}><Slim a={spin} /></object3D><Motes n={700} color="#e9e4ff" put={(_, [p, q, r, k]) => { const u = (p + t * 0.5) % 1; return { p: [-11 + 5.4 * u, 1.1 + (q - 0.5) * (0.5 + 2 * u), (r - 0.5) * (0.5 + 2 * u)], size: 0.05 + 0.06 * k, a: 0.6 * (1 - u) * at(frame, 30.5, 0.6) }; }} /></> : null}
+        {mode === 3 ? <><object3D position={[0, 1.1, 0]}><Slim a={spin} /></object3D><Motes n={700} color="#e9e4ff" put={(_, [p, q, r, k]) => { const u = (p + t * 0.5) % 1; return { p: [-11 + 5.4 * u, 1.1 + (q - 0.5) * (0.6 + 2.2 * u), (r - 0.5) * (0.6 + 2.2 * u)], size: 0.06 + 0.07 * k, a: 0.8 * (1 - u) * at(frame, 30.5, 0.6) }; }} /></> : null}
         {mode === 4 ? <><Place p={[0, 1.2, 0]} s={0.82} yaw={0.35}><Salient a={t * 0.18} n={40} g={at(frame, 45.6, 2.2)} />{t > 43.0 ? <Yoke /> : null}</Place>{t < 45.4 ? <Motes n={1300} color="#7fd8ff" put={(_, [p, q, r, k]) => { const u = (p + t * 0.7) % 1; return { p: [-5.4 + (q - 0.5) * 1.6, 5.6 - 8.2 * u * u, (r - 0.5) * 1.2], size: 0.05 + 0.06 * k, a: 0.8 * at(frame, 41.6) * (1 - at(frame, 44.6, 0.7)) }; }} /> : null}</> : null}
         {mode === 5 ? <><Place p={[-6.2, 3.0, 0]} s={0.36}><Stator3 w={fast - Math.PI / 2} live={0.6} /><Field a={fast} rings={0} /></Place><Place p={[-6.2, -0.35, 0]} s={0.48}><Yoke /><Salient a={fast / 20} n={40} /></Place>
           {[3.0, -0.35].map((y, j) => <Wave3D key={y} x0={-3.6} x1={9.2} axis={y} color={j ? INK.i : '#ffffff'} y={(x) => y - 0.85 * Math.sin(fast - (x + 3.6) * 1.3)} fill={0.3} r={0.055} n={180} gain={j ? 1 : 0.8} dep={t} />)}</> : null}
@@ -49,7 +49,7 @@ export const Sgn4 = () => {
       {mode === 3 ? <Mark pose={pose} p={[0, 2.8, 0]} dy={-40} size={46} color={PUSH} opacity={at(frame, 39.8) * op}>cylindrical rotor</Mark> : null}
       {mode === 4 ? <Mark pose={pose} p={[4.2, 2.4, 0]} align="left" size={46} color={PUSH} opacity={at(frame, 49.8, 0.3) * op}>salient poles</Mark> : null}
       {mode === 5 ? <><Mark pose={pose} p={[-3.6, 4.25, 0]} align="left" dy={-14} size={34} opacity={op}>2 poles: 3000 rpm</Mark><Mark pose={pose} p={[-3.6, 0.9, 0]} align="left" dy={-14} size={34} color={INK.i} opacity={at(frame, 54.1) * op}>40 poles: 150 rpm</Mark><Mark pose={pose} p={[9.0, 4.25, 0]} align="right" dy={-14} size={40} color={PUSH} opacity={at(frame, 57.7, 0.3) * op}>both: 50 Hz</Mark></> : null}
-      {mode === 6 ? <><Mark pose={pose} p={[-3.4, 4.0, 0]} dy={-30} size={42} color={PUSH} opacity={at(frame, 64.0) * op}>speed</Mark><Mark pose={pose} p={[3.6, 4.0, 0]} dy={-30} size={42} color={INK.v} opacity={at(frame, 64.8) * op}>frequency</Mark></> : null}
+      {mode === 6 ? <><Mark pose={pose} p={[-2.7, 2.2, 0]} dy={-30} size={42} color={PUSH} opacity={at(frame, 64.0) * op}>speed</Mark><Mark pose={pose} p={[1.4, 4.0, 0]} dy={-46} size={42} color={INK.v} opacity={at(frame, 64.8) * op}>frequency</Mark></> : null}
       <Talk frame={frame} cuts={cuts} lines={[
         [0, 'How fast must it turn?', 'Take a magnet with two poles'], [4.3, 'With two poles', 'One turn gives one full wave'], [6.9, 'For fifty waves in a second', 'Fifty turns in a second'], [11.4, 'With two poles', '3000 turns a minute'],
         [14.25, 'Now give it four poles', 'Watch one turn'], [16.2, 'With four poles', 'One turn gives two waves'], [18.2, 'So it needs', 'Only half the speed'], [20.4, 'With four poles', '1500 turns a minute'], [21.7, 'It is the same formula', 'You met in the last film'],

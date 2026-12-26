@@ -21,7 +21,8 @@ export const STRIP: Entry[] = [
 ];
 const NS = ['#f0357f', '#3558e8'];
 export const AF = INK.i; // the field of the coils
-export const MF = '#ff8ab8'; // the field of the magnet
+export const MF = '#ff8ab8'; // the magnet
+export const FF = '#ffe14d'; // the arrow of its field
 const step = (u: number, n = 20) => Math.round(Math.max(0, Math.min(1, u)) * n) / n;
 const on01 = (u: number) => Math.max(0, Math.min(1, u));
 const sg = (x: number) => Math.sign(x) * Math.abs(x) ** 0.45;
@@ -62,6 +63,14 @@ export const Out = ({ a, x0, x1, axis = 1, amp = 1.3, g = [1, 1, 1], k = 1.1, t,
   <>{g.map((u, j) => (u < 0.02 ? null : <Wave3D key={j} x0={x0} x1={x0 + (x1 - x0) * Math.max(0.02, Math.min(1, u))} axis={axis} color={PH[j]} y={(x) => axis + amp * volt(a - (x - x0) * k, j)} fill={fill} r={r} n={160} z={0.05 * j} dep={`${t}${amp}`} />))}</>
 );
 
+/** The pull of the coils on the magnet: an arc running backwards from its north pole. */
+export const PullBack = ({ a, g }: { a: number; g: number }) => {
+  const b0 = a + PI / 2 - 0.35;
+  const b1 = b0 - 1.0 * g;
+  return <><Pipe f={(u) => { const b = b0 + (b1 - b0) * u; return [2.45 * Math.cos(b), 2.45 * Math.sin(b), 2.6]; }} m={gloss({ color: '#ff6a4c', glow: 0.55 })} r={0.11} n={40} dep={`${a}${g}`} /><Tip p={[2.45 * Math.cos(b1 - 0.1), 2.45 * Math.sin(b1 - 0.1), 2.6]} d={[Math.sin(b1), -Math.cos(b1), 0]} r={0.26} m={gloss({ color: '#ff6a4c', glow: 0.55 })} /></>;
+};
+const Blades = ({ x, r }: { x: number; r: number }) => <object3D position={[x, 0, 0]}><Cyl p={[0, 0, 0]} r={r * 0.6} h={0.24} rot={[0, 0, PI / 2]} m={steel()} />{Array.from({ length: 12 }, (_, j) => <object3D key={j} rotation={[(j * TAU) / 12, 0, 0]}><Box p={[0, r * 0.8, 0]} s={[0.12, r * 0.5, 0.26]} rot={[0, 0.5, 0]} color={j ? '#8fdcff' : '#ff4fa3'} metal={0.4} /></object3D>)}</object3D>;
+
 // --- the machine, seen from the side ---------------------------------------------------------
 const CONE = new THREE.CylinderGeometry(1, 0.52, 1, 40, 1, true);
 /** Steam turbine, shaft, generator, exciter. */
@@ -92,7 +101,8 @@ const HALF = [new THREE.CylinderGeometry(1, 1, 1, 40, 1, false, 0, PI), new THRE
 /** A long, slim, smooth rotor for steam. */
 export const Slim = ({ a }: { a: number }) => (
   <object3D rotation={[a, 0, 0]}>
-    <Rod a={[-6.4, 0, 0]} b={[6.4, 0, 0]} r={0.38} m={steel()} />
+    <Rod a={[-7.6, 0, 0]} b={[6.4, 0, 0]} r={0.38} m={steel()} />
+    {[1.5, 1.25, 1.0].map((r, k) => <Blades key={k} x={-5.6 - k * 0.75} r={r} />)}
     {HALF.map((g, k) => <mesh key={k} geometry={g} material={gloss({ color: NS[k], soft: 0.07 })} rotation={[0, 0, PI / 2]} scale={[1.05, 7.4, 1.05]} />)}
     {[0, 1].flatMap((s) => [0, 1, 2, 3].map((k) => { const b = s * PI + (k - 1.5) * 0.24 + PI / 2; return <Rod key={`${s}${k}`} a={[-3.5, 1.04 * Math.cos(b), 1.04 * Math.sin(b)]} b={[3.5, 1.04 * Math.cos(b), 1.04 * Math.sin(b)]} r={0.05} m={gold()} />; }))}
     {[-4.0, 4.0].map((x) => <Cyl key={x} p={[x, 0, 0]} r={1.12} h={0.55} rot={[0, 0, PI / 2]} m={gold()} />)}
@@ -229,16 +239,16 @@ export const Wheel = ({ p, a, color, s = 1 }: { p: V3; a: number; color: string;
 export const Fields = ({ a, phi, af, sum = 0, z = 2.6 }: { a: number; phi: number; af: number; sum?: number; z?: number }) => {
   const d = a + PI / 2;
   const e = d - PI / 2 - phi;
-  const M = 2.1;
-  const A = 1.15 * af;
-  const off = 0.32 * Math.abs(Math.sin(phi)); // side by side when they lie on one line
+  const M = 2.35;
+  const A = 1.35 * af;
+  const off = 0.42 * Math.abs(Math.sin(phi)); // side by side when they lie on one line
   const n: [number, number] = [-Math.sin(d) * off, Math.cos(d) * off];
   const s: V3 = [M * Math.cos(d) + A * Math.cos(e), M * Math.sin(d) + A * Math.sin(e), z + 0.5];
   return (
     <>
-      <Arrow3D a={[0, 0, z]} b={[M * Math.cos(d), M * Math.sin(d), z]} color={MF} r={0.15} />
-      {af > 0.05 ? <Arrow3D a={[n[0], n[1], z + 0.25]} b={[n[0] + A * Math.cos(e), n[1] + A * Math.sin(e), z + 0.25]} color={AF} r={0.15} /> : null}
-      {sum > 0.05 ? <Arrow3D a={[-n[0], -n[1], z + 0.5]} b={[s[0] * sum - n[0], s[1] * sum - n[1], z + 0.5]} color="#ffffff" r={0.12} gain={step(sum)} /> : null}
+      <Arrow3D a={[0, 0, z]} b={[M * Math.cos(d), M * Math.sin(d), z]} color={FF} r={0.2} />
+      {af > 0.05 ? <Arrow3D a={[n[0], n[1], z + 0.25]} b={[n[0] + A * Math.cos(e), n[1] + A * Math.sin(e), z + 0.25]} color={AF} r={0.2} /> : null}
+      {sum > 0.05 ? <Arrow3D a={[-n[0], -n[1], z + 0.5]} b={[s[0] * sum - n[0], s[1] * sum - n[1], z + 0.5]} color="#ffffff" r={0.17} gain={step(sum)} /> : null}
     </>
   );
 };
@@ -277,7 +287,7 @@ export const Rope = ({ q, come, t }: { q: number; come: number; t: number }) => 
     <>
       {[-1, 1].map((k) => <Person key={k} p={[k * 4.75, GROUND, 0]} yaw={k < 0 ? 0 : PI} s={1.2} color={k < 0 ? '#ff4fa3' : '#35c9ff'} reach={1} />)}
       <Pipe f={(u) => { const s = Math.sin(u * PI) ** 0.8; return [-3.45 + 6.9 * u, hy + R * s * Math.cos(q), R * s * Math.sin(q)]; }} m={gloss({ color: '#ffd646', glow: 0.35 })} r={0.07} n={60} dep={q} />
-      <Person p={[-0.4 * (1 - come), GROUND + jump, 4.2 * (1 - come) + 0.02]} yaw={come < 0.95 ? PI / 2 : 0.4} s={1.0} color="#5dffb0" up={jump} walk={come > 0.02 && come < 0.98 ? t * 12 : 0} />
+      <Person p={[-0.4 * (1 - come), GROUND + jump, 3.0 * (1 - come) + 0.02]} yaw={come < 0.95 ? PI / 2 : 0.4} s={1.0} color="#5dffb0" up={jump} walk={come > 0.02 && come < 0.98 ? t * 12 : 0} />
     </>
   );
 };
@@ -306,7 +316,7 @@ export const Sync = ({ a, d, shut, shake = 0, flash = 0 }: { a: number; d: numbe
 /** Two machines tied together by an elastic pull. `d` is how far the left one is ahead. */
 export const Tied = ({ a, d, gain }: { a: number; d: number; gain: number }) => (
   <>
-    {[-1, 1].map((k) => { const b = a + (k < 0 ? d : 0); const q = b + PI / 2; return <Place key={k} p={[k * 5.0, 1.0, 0]} s={0.7}><Stator3 w={b - PI / 2} live={0.4} /><MagRotor a={b} /><Arrow3D a={[0, 0, 2.8]} b={[2.3 * Math.cos(q), 2.3 * Math.sin(q), 2.8]} color={k < 0 ? MF : '#ffffff'} r={0.15} /></Place>; })}
+    {[-1, 1].map((k) => { const b = a + (k < 0 ? d : 0); const q = b + PI / 2; return <Place key={k} p={[k * 5.0, 1.0, 0]} s={0.7}><Stator3 w={b - PI / 2} live={0.4} /><MagRotor a={b} /><Arrow3D a={[0, 0, 2.8]} b={[2.3 * Math.cos(q), 2.3 * Math.sin(q), 2.8]} color={k < 0 ? FF : '#ffffff'} r={0.2} /></Place>; })}
     <Pipe f={(u) => { const n = 9 * TAU * u; const r = (0.34 + 0.16 * Math.abs(d)) * Math.min(1, 8 * u, 8 * (1 - u)); return [-2.4 + 4.8 * u, 1.0 + r * Math.cos(n), r * Math.sin(n)]; }} m={gloss({ color: mix('#5dffb0', '#ff7a5c', Math.min(1, Math.abs(d) * 1.6)), glow: 0.25 + 0.3 * step(gain) })} r={0.09} n={260} dep={d.toFixed(3)} />
   </>
 );

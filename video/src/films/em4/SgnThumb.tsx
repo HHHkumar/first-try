@@ -9,7 +9,7 @@ import { Field, Place, Stator3 } from './scenes';
 export const SgnThumb = () => (
   <AbsoluteFill style={{ backgroundColor: '#0b0722' }}>
     <Studio pose={cam([-3.0, 2.4, 13.2], [0.2, 1.5, 0])} aurora={1.7} tint={2}>
-      <Place p={[-0.1, 0.5, 0]} s={0.78} yaw={0.45}><Stator3 w={0.5} /><object3D position={[0, 0, 1.6]}><Field a={0.5} /></object3D></Place>
+      <Place p={[-0.1, 0.62, 0]} s={0.73} yaw={0.45}><Stator3 w={0.5} /><object3D position={[0, 0, 1.6]}><Field a={0.5} /></object3D></Place>
     </Studio>
     <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(8,4,28,0.88) 0%, rgba(8,4,28,0.5) 26%, rgba(8,4,28,0) 40%)' }} />
     <AbsoluteFill style={{ fontFamily: sora, color: '#fff', alignItems: 'center', paddingTop: 40 }}>

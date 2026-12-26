@@ -24,10 +24,10 @@ export const Sgn6 = () => {
   const lo = lead ? 0.78 - 0.16 * go : 0.66 + 0.05 * at(frame, 30.2, 0.6);
   const pose = [
     cam([track(t, [[-1, -2], [7, 1.5]]), 2.4, 20], [0.4, -0.1, 0]),
-    cam([0, 1.6, 18], [0.4, 0.5, 0]),
+    cam([track(t, [[16, -4.6], [18.6, 0]]), 1.6, track(t, [[16, 17.2], [18.6, 18]])], [track(t, [[16, -5.4], [18.6, 0.4]]), track(t, [[16, 0.55], [18.6, 0.5]]), 0]),
     cam([track(t, [[29, 1], [41, -1]]), 1.8, 18], [0, 0.3, 0]),
     cam([track(t, [[41, -2], [49, 1.5]]), 2.2, 17], [0.4, 0.3, 0]),
-  ][Math.min(mode, 2)];
+  ][Math.min(mode, 3)];
   return (
     <Film voice={VOICE(6)} frames={FRAMES} world={
       <Studio pose={pose} tint={mode + 3} opacity={op}>
@@ -37,12 +37,12 @@ export const Sgn6 = () => {
         {mode === 3 ? <><Regulator look={need > 0 ? -0.6 - 0.2 * need : -0.6 - 0.2 * need} /><Needle p={[-5.2, 1.3, 0]} v={need} s={1.5} /><Wheel p={[6.0, 0.8, 0]} a={-1.4 * need} color="#ff4fa3" s={0.95} /></> : null}
       </Studio>
     }>
-      {mode === 1 ? <><Mark pose={pose} p={[-5.6, 4.9, 0]} dy={-6} size={60} color={INK.v} opacity={at(frame, 11.4) * op}>{Math.round(V)} V</Mark><Mark pose={pose} p={[-5.6, -0.4, 0]} dy={-14} size={32} opacity={at(frame, 8.6) * op}>{t < 13.9 ? 'full load' : 'no load'}</Mark>
+      {mode === 1 ? <><Mark pose={pose} p={[-5.6, 4.9, 0]} dy={-6} size={60} color={INK.v} opacity={at(frame, 11.4) * op}>{Math.round(V)} V</Mark><Mark pose={pose} p={[-5.6, 0.75, 0]} size={36} opacity={at(frame, 8.6) * op}>{t < 13.9 ? 'full load' : 'no load'}</Mark>
         <Eq opacity={op} left={760} top={190} size={66} parts={[['480 − 400', '#ffffff', at(frame, 19.0)], ['= 80 V', PUSH, at(frame, 20.0)]]} />
         <Eq opacity={op} left={760} top={320} size={66} parts={[['80 ÷ 400', '#ffffff', at(frame, 22.6)], ['= 20 %', PUSH, at(frame, 26.4)]]} />
         <Eq opacity={op} left={760} top={470} size={48} parts={[['regulation', FL, at(frame, 28.3, 0.3)], ['= rise ÷ full load voltage', '#ffffff', at(frame, 28.3, 0.3)]]} /></> : null}
       {mode === 2 ? <><Mark pose={pose} p={[-3.0, GROUND + 0.75 + 5 * hi, 0]} dy={-40} size={36} color={INK.v} opacity={op}>full load</Mark><Mark pose={pose} p={[3.0, GROUND + 0.75 + 5 * Math.max(lo, hi - 0.02), 0]} dy={-48} size={36} color={INK.i} opacity={op}>no load</Mark><Mark pose={pose} p={[0, 4.6, 0]} size={46} color={PUSH} opacity={(lead ? at(frame, 38.0) : at(frame, 30.6)) * op}>{lead ? 'regulation is negative' : 'small regulation'}</Mark></> : null}
-      {mode === 3 ? <><Mark pose={pose} p={[-5.2, 3.8, 0]} dy={-20} size={36} color={INK.v} opacity={at(frame, 46.2) * op}>voltage</Mark><Mark pose={pose} p={[6.0, 2.4, 0]} dy={-22} size={36} color={MF} opacity={at(frame, 47.8) * op}>excitation</Mark></> : null}
+      {mode === 3 ? <><Mark pose={pose} p={[-5.2, 3.8, 0]} dy={-20} size={36} color={INK.v} opacity={at(frame, 45.0) * op}>voltage</Mark><Mark pose={pose} p={[6.0, 2.4, 0]} dy={-22} size={36} color={MF} opacity={at(frame, 46.9) * op}>excitation</Mark></> : null}
       <Talk frame={frame} cuts={cuts} lines={[
         [0, 'How much does the voltage change?', 'There is one number for it'], [4.1, 'There is one number for it', 'The voltage regulation'],
         [6.95, 'Let it carry its full load', 'And read the voltage'], [11.4, 'At full load', '400 volts'], [13.0, 'Now take away the load', 'And change nothing else'], [16.2, 'With no load', 'The voltage climbs'], [18.0, 'With no load', '480 volts'], [19.9, 'The difference', '80 volts'], [21.4, 'Divide it', 'By the full load voltage'], [26.4, '80 out of 400', 'Is 20 per cent'], [27.8, '20 per cent', 'That is the regulation'],

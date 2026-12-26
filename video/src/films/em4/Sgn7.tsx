@@ -31,16 +31,16 @@ export const Sgn7 = () => {
   const lead = t < 65.7 ? 0.75 * at(frame, 61.9, 1.0) * (1 - at(frame, 64.2, 1.1)) : -0.75 * at(frame, 66.2, 0.8) * (1 - at(frame, 67.6, 1.1));
   const pose = [
     cam([track(t, [[-1, -3], [7, 2]]), 5.6, 18.5], [0.6, -1.5, -2]),
-    cam([track(t, [[7, 3], [17, -1]]), 1.8, 16], [0, -0.6, 0]),
+    cam([track(t, [[7, 3], [17, -1]]), 1.8, 16], [0, -1.1, 0]),
     cam([0, 1.6, 18.5], [0, 0.6, 0]),
     cam([track(t, [[34.7, 1], [54, -1]]), 1.8, 20], [0.4, 0.3, 0]),
     cam([track(t, [[54.5, 1], [69, -1]]), 1.8, 18], [0, 0.4, 0]),
     cam([track(t, [[69, -2], [72, 1]]), 6.0, 17.5], [0, -1.4, -3]),
-  ][Math.min(mode, 4)];
+  ][Math.min(mode, 5)];
   return (
     <Film voice={VOICE(7)} frames={FRAMES} world={
       <Studio pose={pose} tint={mode + 2} opacity={op}>
-        {mode === 0 ? <><Fleet a={w * 0.9} glow={0.6} /><Unit p={[track(t, [[-1, 9], [5, 3.4]]), GROUND + 2.0, 2.4]} s={0.48} a={w * 0.55} /></> : null}
+        {mode === 0 ? <><Fleet a={w * 0.9} glow={0.6} /><Unit p={[track(t, [[-1, 10], [5, 4.0]]), GROUND + 2.0, 2.4]} s={0.48} a={w * 0.55} /></> : null}
         {mode === 1 ? <Rope q={3.2 * (t - 15.6)} come={at(frame, 15.0, 0.9)} t={t} /> : null}
         {mode === 2 ? <><Wave3D x0={-9.4} x1={1.2} axis={2.4} color="#ffffff" y={(x) => 2.4 + 1.15 * Math.sin((x + 9.4) * 1.3 - w)} fill={0.2} r={0.06} n={180} dep={t} /><Wave3D x0={-9.4} x1={1.2} axis={2.4} color={MF} y={(x) => 2.4 + 1.15 * size * Math.sin((x + 9.4) * 1.3 * fr - w - ph0)} fill={0.2} r={0.06} n={180} z={0.2} dep={t} />
           {[0, 1].map((r) => <object3D key={r}>{PH.map((_, k) => { const j = r === 0 ? k : k === 0 ? 0 : k; const x = r === 1 && k > 0 ? (k === 1 ? 2 - ord : 1 + ord) : j; return <Ball key={k} p={[-6.2 + x * 1.7, -0.25 - r * 1.05, r === 1 && k > 0 ? 0.7 * Math.sin(ord * Math.PI) * (k === 1 ? 1 : -1) : 0]} r={0.38} m={gloss({ color: PH[k], glow: 0.35, soft: 0.1 })} />; })}</object3D>)}</> : null}
@@ -49,7 +49,7 @@ export const Sgn7 = () => {
         {mode === 5 ? <Fleet a={w * 0.9} glow={0.9} /> : null}
       </Studio>
     }>
-      {mode === 0 ? <Mark pose={pose} p={[track(t, [[-1, 9], [5, 3.4]]), GROUND + 4.2, 2.4]} dy={-20} size={36} color={PUSH} opacity={at(frame, 3.2) * op}>the new one</Mark> : null}
+      {mode === 0 ? <Mark pose={pose} p={[track(t, [[-1, 10], [5, 4.0]]), GROUND + 1.1, 2.4]} dx={175} align="left" size={38} color={PUSH} opacity={at(frame, 3.2) * op}>the new one</Mark> : null}
       {mode === 2 ? <><Mark pose={pose} p={[-9.3, -0.25, 0]} align="left" size={32} opacity={at(frame, 25.6) * op}>grid</Mark><Mark pose={pose} p={[-9.3, -1.3, 0]} align="left" size={32} color={MF} opacity={at(frame, 25.6) * op}>new</Mark>
         {['the same voltage', 'the same frequency', 'the same order', 'the same moment'].map((s, k) => <Mark key={s} pose={pose} p={[2.6, 3.7 - k * 1.35, 0]} align="left" size={46} color={t > ok[k] ? '#5dffb0' : '#ffffff'} opacity={at(frame, ok[k] - 0.3, 0.3) * op}>✓ {s}</Mark>)}</> : null}
       {mode === 3 ? <><Mark pose={pose} p={[-6.6, 4.1, 0]} dy={-20} size={34} color={MF} opacity={op}>new machine</Mark><Mark pose={pose} p={[6.2, 4.5, 0]} dy={-14} size={34} opacity={op}>the grid</Mark>{t > 45.2 && t < 48.8 ? <Mark pose={pose} p={[0.3, 4.9, 0]} size={42} color={PUSH} opacity={at(frame, 45.3) * (1 - at(frame, 48.4, 0.3)) * op}>all dark: close</Mark> : null}</> : null}
