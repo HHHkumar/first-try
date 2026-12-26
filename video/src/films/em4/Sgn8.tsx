@@ -5,7 +5,7 @@ import { INK } from '../../studio/parts';
 import { gold } from '../../studio/props';
 import { at, cam, Film, Mark, now, Strip, track } from '../../studio/film';
 import { chapterFrames } from '../../ui/Shell';
-import { beat, Column, colTop, cutter, FL, FreqDial, Heart, Kaveri, LampLine, Lauffen, PUSH, Regions, STRIP, Talk, VOICE } from './scenes';
+import { beat, Column, colTop, cutter, FL, FreqDial, Heart, Kaveri, LampLine, Lauffen, PUSH, Regions, STRIP, Talk, VOICE, Unit } from './scenes';
 
 // Chapter 8 - History: Lauffen, Sivasamudram, and one grid for India.
 export const SGN8_FRAMES = chapterFrames(voice.duration);
@@ -30,7 +30,7 @@ export const Sgn8 = () => {
   return (
     <Film voice={VOICE(8)} frames={FRAMES} world={
       <Studio pose={pose} tint={mode + 1} opacity={op}>
-        {mode === 0 ? <Lauffen t={t} reach={at(frame, 9.9, 3.4)} arrive={at(frame, 15.9, 1.2)} fall={at(frame, 16.6, 0.8)} /> : null}
+        {mode === 0 ? <><Lauffen t={t} reach={at(frame, 9.9, 3.4)} arrive={at(frame, 15.9, 1.2)} fall={at(frame, 16.6, 0.8)} /><Unit p={[-6.4, -1.65, 1.6]} s={0.32} a={t * 2.2} /></> : null}
         {mode === 1 ? <Kaveri t={t} reach={at(frame, 31.0, 2.6)} gold={at(frame, 34.0, 0.9)} /> : null}
         {mode === 2 ? <LampLine t={t} reach={at(frame, 36.6, 1.4)} /> : null}
         {mode === 3 ? <><Regions t={t} four={at(frame, 42.0, 1.4) * (t < 41.9 ? 0 : 1)} south={at(frame, 51.6, 1.2)} />{t > 47.4 ? <Neon f={(u) => { const k = u * at(frame, 48.8, 1.6); return [-2.0 - 1.6 * k, 0.6 + 0.12 * k + 0.0 * k, 0.5]; }} color={PUSH} r={0.11} n={30} closed dep={t < 50.6 ? t : 1} /> : null}{t > 48.6 ? <Ball p={[-2.0, 0.6, 0.5]} r={0.2} m={gold()} /> : null}{t > 50.0 ? <Ball p={[-3.6, 0.72, 0.5]} r={0.2} m={gold()} /> : null}</> : null}
@@ -39,9 +39,9 @@ export const Sgn8 = () => {
       </Studio>
     }>
       {mode === 0 ? <><Mark pose={pose} p={[-8.0, 1.6, 0]} dy={-24} size={38} opacity={at(frame, 5.0) * op}>Lauffen</Mark><Mark pose={pose} p={[7.4, 2.5, 0]} dy={-24} size={38} color={PUSH} opacity={at(frame, 14.8) * op}>Frankfurt</Mark><Mark pose={pose} p={[-0.2, 1.7, 0]} size={42} opacity={at(frame, 11.9) * op}>175 km</Mark><Mark pose={pose} p={[-0.2, 3.3, 0]} size={48} color={FL} opacity={at(frame, 18.5) * op}>75 % arrived</Mark></> : null}
-      {mode === 1 ? <><Mark pose={pose} p={[-7.4, 2.7, 0]} dy={-30} size={38} color={INK.i} opacity={at(frame, 26.9) * op}>Sivasamudram</Mark><Mark pose={pose} p={[8.4, 2.7, 0]} dy={-30} size={38} color={PUSH} opacity={at(frame, 34.9, 0.3) * op}>Kolar</Mark><Mark pose={pose} p={[1.0, 1.7, 0]} size={36} opacity={at(frame, 33.0) * op}>more than 100 km</Mark></> : null}
+      {mode === 1 ? <><Mark pose={pose} p={[-7.4, 2.7, 0]} dy={-30} size={38} color={INK.i} opacity={at(frame, 26.9) * op}>Sivasamudram</Mark><Mark pose={pose} p={[8.4, 2.7, 0]} dy={-30} size={38} color={PUSH} opacity={at(frame, 34.4, 0.3) * op}>Kolar</Mark><Mark pose={pose} p={[1.0, 1.7, 0]} size={36} opacity={at(frame, 33.0) * op}>more than 100 km</Mark></> : null}
       {mode === 3 ? <><Mark pose={pose} p={[0.9, -1.0, 0]} align="left" size={40} color={t > 52.2 ? FL : PUSH} opacity={at(frame, 42.8) * op}>the south</Mark><Mark pose={pose} p={[-1.8, 0.6, 0.5]} dx={24} align="left" size={32} opacity={at(frame, 49.0) * (1 - at(frame, 53.4)) * op}>Raichur</Mark><Mark pose={pose} p={[-3.6, 0.72, 0.5]} dx={-24} dy={22} align="right" size={32} opacity={at(frame, 50.4) * (1 - at(frame, 53.4)) * op}>Solapur</Mark><Mark pose={pose} p={[4.2, -0.2, 0]} align="left" size={54} color={FL} opacity={at(frame, 55.1) * op}>one grid</Mark><Mark pose={pose} p={[4.2, -1.2, 0]} align="left" size={42} opacity={at(frame, 56.4, 0.3) * op}>one frequency</Mark></> : null}
-      {mode === 4 ? <><Mark pose={pose} p={colTop(-6.4, 0.55 + 0.25 * over - 0.2 * under)} dy={-32} size={38} color={INK.v} opacity={at(frame, 58.6) * op}>used</Mark><Mark pose={pose} p={colTop(6.4, 0.55)} dy={-32} size={38} color={INK.i} opacity={at(frame, 59.4) * op}>made</Mark><Mark pose={pose} p={[0, 5.0, 0]} dy={-4} size={46} color={FL} opacity={at(frame, 73.4, 0.3) * op}>50 Hz</Mark></> : null}
+      {mode === 4 ? <><Mark pose={pose} p={[-1.5, 0.7, 0]} size={32} opacity={at(frame, 58.6) * op}>slow</Mark><Mark pose={pose} p={[1.5, 0.7, 0]} size={32} opacity={at(frame, 58.6) * op}>fast</Mark><Mark pose={pose} p={colTop(-6.4, 0.55 + 0.25 * over - 0.2 * under)} dy={-32} size={38} color={INK.v} opacity={at(frame, 58.6) * op}>used</Mark><Mark pose={pose} p={colTop(6.4, 0.55)} dy={-32} size={38} color={INK.i} opacity={at(frame, 59.4) * op}>made</Mark><Mark pose={pose} p={[0, 5.0, 0]} dy={-4} size={46} color={FL} opacity={at(frame, 71.9, 0.4) * op}>50 Hz</Mark></> : null}
       <Talk frame={frame} cuts={cuts} lines={[
         [0, 'Who first sent this power', 'Across a country?'], [3.0, 'Germany, 1891', 'Who turned the generator?'], [7.2, 'Lauffen, 1891', 'A river turned a three phase generator'], [9.8, 'Its power travelled', 'How far?'], [11.9, 'Its power travelled', '175 kilometres'], [14.6, 'To an exhibition in Frankfurt', 'And lit the lamps there'], [17.6, 'Three quarters of the power arrived', 'Was it enough?'], [20.0, 'After that', 'Nobody doubted three phase'],
         [23.0, 'And then, in 1902', 'It came to Karnataka'], [26.6, 'At Sivasamudram', 'The falls of the Kaveri turned the generators'], [31.2, 'The power crossed', 'More than a hundred kilometres'], [34.0, 'The power crossed', 'To the gold mines at Kolar'], [36.0, 'Bengaluru had electric lamps', 'Soon after'],

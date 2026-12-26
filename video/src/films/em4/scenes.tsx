@@ -51,10 +51,19 @@ export const Salient = ({ a, n, R = 2.9, g = 1 }: { a: number; n: number; R?: nu
       <Hoop p={[0, 0, 0.58]} r={R - h - 0.25} m={gold()} fat={0.6} />
       {[0, 1, 2, 3, 4, 5].map((k) => <object3D key={k} rotation={[0, 0, (k * TAU) / 6]}><Box p={[(R - h) / 2, 0, 0.6]} s={[R - h - 0.3, 0.2, 0.14]} color="#8f7bff" /></object3D>)}
       <Cyl p={[0, 0, 0.2]} r={0.45} h={1.6} rot={[PI / 2, 0, 0]} m={steel()} />
-      {Array.from({ length: n }, (_, k) => { const u = on01(g * n - k); return u < 0.02 ? null : <object3D key={k} rotation={[0, 0, (k * TAU) / n]}><Box p={[0, R - h + (h * u) / 2, 0]} s={[w * 0.62, h * u, 1.3]} color={CU} metal={0.5} /><Box p={[0, R - h * (1 - u) + 0.05, 0]} s={[w, 0.16, 1.45]} color={NS[k % 2]} soft={0.08} glow={0.15} /></object3D>; })}
+      {Array.from({ length: n }, (_, k) => { const u = on01(g * n - k); return u < 0.02 ? null : <object3D key={k} rotation={[0, 0, (k * TAU) / n]}><Box p={[0, R - h + (h * u) / 2, 0]} s={[w * (n > 4 ? 0.62 : 0.8), h * u, 1.3]} color={n > 4 ? CU : NS[k % 2]} metal={n > 4 ? 0.5 : 0} glow={n > 4 ? 0 : 0.12} /><Box p={[0, R - h * (1 - u) + 0.05, 0]} s={[w, 0.16, 1.45]} color={NS[k % 2]} soft={0.08} glow={0.15} /></object3D>; })}
     </object3D>
   );
 };
+/** The ring as it is really made: thin sheets, with slots along the inner edge. */
+export const Sheets = ({ sheets, slots }: { sheets: number; slots: number }) => (
+  <>
+    {sheets > 0.02 ? [-1.1, -0.8, -0.5, -0.2, 0.1, 0.4, 0.7, 1.0].flatMap((z) => [3.75, 3.05].map((r) => <Pipe key={`${z}${r}`} f={(u) => [r * Math.cos(u * TAU), r * Math.sin(u * TAU), z]} m={gloss({ color: '#c9bdff', metal: 0.6, opacity: step(sheets) })} r={0.022} n={120} sides={6} dep={0} />)) : null}
+    {slots > 0.02 ? Array.from({ length: 36 }, (_, k) => { const u = on01(slots * 36 - k); return u < 0.05 ? null : <object3D key={k} rotation={[0, 0, (k * TAU) / 36]}><Box p={[0, 3.03 + 0.2 * u, 0]} s={[0.2, 0.4 * u, 2.48]} color="#1a0f4a" soft={0.4} /></object3D>; }) : null}
+  </>
+);
+/** Voltage and current drawn one over the other; the current is moved by `phi`. */
+export const Pair = ({ x0, x1, y, phi }: { x0: number; x1: number; y: number; phi: number }) => <>{[INK.v, '#ffd646'].map((c, k) => <Wave3D key={c} x0={x0} x1={x1} axis={y} color={c} y={(x) => y + 0.62 * Math.sin((x - x0) * 2.4 - k * phi)} fill={0} r={0.05} n={120} z={0.1 * k} dep={`${phi}`} />)}</>;
 /** A plain still ring round a rotor of radius R (drawn for R = 2.9). */
 export const Yoke = () => <Hoop p={[0, 0, 0]} r={3.55} m={gloss({ color: '#6a55e6', metal: 0.45, soft: 0.1 })} fat={4} />;
 
@@ -211,7 +220,7 @@ export const CoilTurns = ({ a, spark = 0, t = 0 }: { a: number; spark?: number; 
 export const Bolted = ({ g, a, glow = 0.4 }: { g: number; a: number; glow?: number }) => (
   <>
     <Place p={[-3.4, 1.1, 0]} s={0.72} yaw={0.3}><Stator3 w={a - PI / 2} live={0.8} /><Field a={a} rings={0} /></Place>
-    {PH.map((c, k) => { const y = 2.5 - k * 1.4; const x1 = -0.4 + 9 * g; return <object3D key={c}><Box p={[(-0.4 + x1) / 2, y, 0]} s={[Math.max(0.01, x1 + 0.4), 0.42, 0.5]} color={c} metal={0.4} glow={glow * 0.5} />{[0.5, 1.2].map((x, j) => { const u = on01(g * 3 - 1 - j * 0.5); return u < 0.05 ? null : <Cyl key={x} p={[x, y, 0.3 + 1.2 * (1 - u)]} r={0.2} h={0.35} rot={[PI / 2, 0, 0]} m={gold()} />; })}</object3D>; })}
+    {PH.map((c, k) => { const y = 2.5 - k * 1.4; const x1 = -0.4 + 14 * g; return <object3D key={c}><Box p={[(-0.4 + x1) / 2, y, 0]} s={[Math.max(0.01, x1 + 0.4), 0.42, 0.5]} color={c} metal={0.4} glow={glow * 0.5} />{[0.5, 1.2].map((x, j) => { const u = on01(g * 3 - 1 - j * 0.5); return u < 0.05 ? null : <Cyl key={x} p={[x, y, 0.3 + 1.2 * (1 - u)]} r={0.2} h={0.35} rot={[PI / 2, 0, 0]} m={gold()} />; })}</object3D>; })}
     <Box p={[0.55, 1.1, -0.35]} s={[1.9, 4.2, 0.35]} color="#3a2a9a" />
   </>
 );
@@ -287,7 +296,7 @@ export const Rope = ({ q, come, t }: { q: number; come: number; t: number }) => 
     <>
       {[-1, 1].map((k) => <Person key={k} p={[k * 4.75, GROUND, 0]} yaw={k < 0 ? 0 : PI} s={1.2} color={k < 0 ? '#ff4fa3' : '#35c9ff'} reach={1} />)}
       <Pipe f={(u) => { const s = Math.sin(u * PI) ** 0.8; return [-3.45 + 6.9 * u, hy + R * s * Math.cos(q), R * s * Math.sin(q)]; }} m={gloss({ color: '#ffd646', glow: 0.35 })} r={0.07} n={60} dep={q} />
-      <Person p={[-0.4 * (1 - come), GROUND + jump, 3.0 * (1 - come) + 0.02]} yaw={come < 0.95 ? PI / 2 : 0.4} s={1.0} color="#5dffb0" up={jump} walk={come > 0.02 && come < 0.98 ? t * 12 : 0} />
+      <Person p={[6.5 * (1 - come), GROUND + jump, 2.4 * (1 - come) + 0.02]} yaw={come < 0.95 ? PI : 0.4} s={1.0} color="#5dffb0" up={jump} walk={come > 0.02 && come < 0.98 ? t * 12 : 0} />
     </>
   );
 };
@@ -303,7 +312,7 @@ export const Sync = ({ a, d, shut, shake = 0, flash = 0 }: { a: number; d: numbe
         <object3D key={y}>
           <Rod a={[-4.3, y, 0]} b={[-0.9, y, 0]} r={0.09} m={gloss({ color: PH[k], glow: 0.25 })} /><Rod a={[1.5, y, 0]} b={[6.9, y, 0]} r={0.09} m={gloss({ color: PH[k], glow: 0.25 })} />
           {[-0.9, 1.5].map((x) => <Ball key={x} p={[x, y, 0]} r={0.2} m={gold()} />)}
-          <Rod a={[-0.9, y, 0]} b={[-0.9 + 2.4 * Math.cos(0.75 * (1 - shut)), y - 2.4 * Math.sin(0.75 * (1 - shut)) * 0.55, 0.9 * Math.sin(0.75 * (1 - shut))]} r={0.1} m={steel()} />
+          <Rod a={[-0.9, y, 0]} b={[-0.9 + 2.4 * Math.cos(1.15 * (1 - shut)), y, 2.4 * Math.sin(1.15 * (1 - shut))]} r={0.1} m={steel()} />
           <Rod a={[-0.9, y, -0.1]} b={[-0.1, y + 0.45, -0.1]} r={0.045} m={gloss({ color: CU, metal: 0.6 })} /><Rod a={[1.5, y, -0.1]} b={[0.7, y + 0.45, -0.1]} r={0.045} m={gloss({ color: CU, metal: 0.6 })} />
           <Rod a={[-0.1, y + 0.45, -0.1]} b={[0.7, y + 0.45, -0.1]} r={0.1} m={steel()} />
           <Bulb p={[0.3, y + 0.85, -0.1]} on={step(b)} s={0.58} />
