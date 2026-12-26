@@ -1,0 +1,596 @@
+{
+ "chapter": 1,
+ "title": "The fan that only hums",
+ "characters": 483,
+ "duration": 35.082449,
+ "words": [
+  {
+   "text": "It",
+   "start": 0,
+   "end": 0.16,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 0.24,
+   "end": 0.32,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 0.36,
+   "end": 0.4,
+   "paragraph": 0
+  },
+  {
+   "text": "hot",
+   "start": 0.56,
+   "end": 0.8,
+   "paragraph": 0
+  },
+  {
+   "text": "afternoon.",
+   "start": 0.88,
+   "end": 1.52,
+   "paragraph": 0
+  },
+  {
+   "text": "You",
+   "start": 2,
+   "end": 2.08,
+   "paragraph": 0
+  },
+  {
+   "text": "switch",
+   "start": 2.16,
+   "end": 2.4,
+   "paragraph": 0
+  },
+  {
+   "text": "on",
+   "start": 2.44,
+   "end": 2.48,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 2.56,
+   "end": 2.64,
+   "paragraph": 0
+  },
+  {
+   "text": "fan,",
+   "start": 2.72,
+   "end": 3.2,
+   "paragraph": 0
+  },
+  {
+   "text": "and",
+   "start": 3.36,
+   "end": 3.52,
+   "paragraph": 0
+  },
+  {
+   "text": "it",
+   "start": 3.6,
+   "end": 3.76,
+   "paragraph": 0
+  },
+  {
+   "text": "does",
+   "start": 3.84,
+   "end": 3.92,
+   "paragraph": 0
+  },
+  {
+   "text": "not",
+   "start": 4,
+   "end": 4.16,
+   "paragraph": 0
+  },
+  {
+   "text": "turn.",
+   "start": 4.24,
+   "end": 4.64,
+   "paragraph": 0
+  },
+  {
+   "text": "It",
+   "start": 4.96,
+   "end": 5.04,
+   "paragraph": 0
+  },
+  {
+   "text": "only",
+   "start": 5.12,
+   "end": 5.36,
+   "paragraph": 0
+  },
+  {
+   "text": "hums.",
+   "start": 5.44,
+   "end": 6.32,
+   "paragraph": 0
+  },
+  {
+   "text": "Now",
+   "start": 6.64,
+   "end": 6.8,
+   "paragraph": 1
+  },
+  {
+   "text": "somebody",
+   "start": 6.88,
+   "end": 7.28,
+   "paragraph": 1
+  },
+  {
+   "text": "takes",
+   "start": 7.44,
+   "end": 7.6,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 7.68,
+   "end": 7.76,
+   "paragraph": 1
+  },
+  {
+   "text": "long",
+   "start": 7.92,
+   "end": 8.24,
+   "paragraph": 1
+  },
+  {
+   "text": "stick,",
+   "start": 8.32,
+   "end": 8.88,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 8.96,
+   "end": 9.04,
+   "paragraph": 1
+  },
+  {
+   "text": "gives",
+   "start": 9.12,
+   "end": 9.36,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 9.52,
+   "end": 9.68,
+   "paragraph": 1
+  },
+  {
+   "text": "blade",
+   "start": 9.76,
+   "end": 10.08,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 10.16,
+   "end": 10.24,
+   "paragraph": 1
+  },
+  {
+   "text": "small",
+   "start": 10.4,
+   "end": 10.72,
+   "paragraph": 1
+  },
+  {
+   "text": "push.",
+   "start": 10.88,
+   "end": 11.28,
+   "paragraph": 1
+  },
+  {
+   "text": "The",
+   "start": 11.76,
+   "end": 11.84,
+   "paragraph": 1
+  },
+  {
+   "text": "fan",
+   "start": 11.92,
+   "end": 12.16,
+   "paragraph": 1
+  },
+  {
+   "text": "starts,",
+   "start": 12.24,
+   "end": 12.88,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 12.96,
+   "end": 13.04,
+   "paragraph": 1
+  },
+  {
+   "text": "runs.",
+   "start": 13.12,
+   "end": 13.8,
+   "paragraph": 1
+  },
+  {
+   "text": "Stop",
+   "start": 14.08,
+   "end": 14.32,
+   "paragraph": 1
+  },
+  {
+   "text": "it,",
+   "start": 14.4,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 14.88,
+   "end": 14.96,
+   "paragraph": 1
+  },
+  {
+   "text": "push",
+   "start": 15.12,
+   "end": 15.2,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 15.28,
+   "end": 15.36,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 15.44,
+   "end": 15.52,
+   "paragraph": 1
+  },
+  {
+   "text": "other",
+   "start": 15.64,
+   "end": 15.76,
+   "paragraph": 1
+  },
+  {
+   "text": "way.",
+   "start": 15.84,
+   "end": 16.08,
+   "paragraph": 1
+  },
+  {
+   "text": "It",
+   "start": 16.48,
+   "end": 16.64,
+   "paragraph": 1
+  },
+  {
+   "text": "runs",
+   "start": 16.72,
+   "end": 16.96,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 17,
+   "end": 17.04,
+   "paragraph": 1
+  },
+  {
+   "text": "other",
+   "start": 17.12,
+   "end": 17.28,
+   "paragraph": 1
+  },
+  {
+   "text": "way.",
+   "start": 17.36,
+   "end": 17.6,
+   "paragraph": 1
+  },
+  {
+   "text": "This",
+   "start": 18.16,
+   "end": 18.24,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 18.32,
+   "end": 18.48,
+   "paragraph": 2
+  },
+  {
+   "text": "very",
+   "start": 18.64,
+   "end": 18.88,
+   "paragraph": 2
+  },
+  {
+   "text": "strange.",
+   "start": 18.96,
+   "end": 19.68,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 20.08,
+   "end": 20.16,
+   "paragraph": 2
+  },
+  {
+   "text": "motor",
+   "start": 20.24,
+   "end": 20.56,
+   "paragraph": 2
+  },
+  {
+   "text": "can",
+   "start": 20.68,
+   "end": 20.8,
+   "paragraph": 2
+  },
+  {
+   "text": "run,",
+   "start": 20.88,
+   "end": 21.44,
+   "paragraph": 2
+  },
+  {
+   "text": "but",
+   "start": 21.52,
+   "end": 21.6,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 21.64,
+   "end": 21.68,
+   "paragraph": 2
+  },
+  {
+   "text": "cannot",
+   "start": 21.76,
+   "end": 22.08,
+   "paragraph": 2
+  },
+  {
+   "text": "start.",
+   "start": 22.32,
+   "end": 22.76,
+   "paragraph": 2
+  },
+  {
+   "text": "And",
+   "start": 22.96,
+   "end": 23.04,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 23.12,
+   "end": 23.2,
+   "paragraph": 2
+  },
+  {
+   "text": "does",
+   "start": 23.28,
+   "end": 23.36,
+   "paragraph": 2
+  },
+  {
+   "text": "not",
+   "start": 23.44,
+   "end": 23.68,
+   "paragraph": 2
+  },
+  {
+   "text": "know",
+   "start": 23.76,
+   "end": 23.92,
+   "paragraph": 2
+  },
+  {
+   "text": "which",
+   "start": 24,
+   "end": 24.24,
+   "paragraph": 2
+  },
+  {
+   "text": "way",
+   "start": 24.32,
+   "end": 24.4,
+   "paragraph": 2
+  },
+  {
+   "text": "to",
+   "start": 24.48,
+   "end": 24.56,
+   "paragraph": 2
+  },
+  {
+   "text": "go.",
+   "start": 24.68,
+   "end": 24.88,
+   "paragraph": 2
+  },
+  {
+   "text": "Every",
+   "start": 25.44,
+   "end": 25.84,
+   "paragraph": 3
+  },
+  {
+   "text": "healthy",
+   "start": 25.92,
+   "end": 26.24,
+   "paragraph": 3
+  },
+  {
+   "text": "fan",
+   "start": 26.32,
+   "end": 26.56,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 26.6,
+   "end": 26.64,
+   "paragraph": 3
+  },
+  {
+   "text": "your",
+   "start": 26.72,
+   "end": 26.8,
+   "paragraph": 3
+  },
+  {
+   "text": "house",
+   "start": 26.88,
+   "end": 27.28,
+   "paragraph": 3
+  },
+  {
+   "text": "has",
+   "start": 27.36,
+   "end": 27.6,
+   "paragraph": 3
+  },
+  {
+   "text": "this",
+   "start": 27.68,
+   "end": 27.84,
+   "paragraph": 3
+  },
+  {
+   "text": "problem",
+   "start": 27.92,
+   "end": 28.32,
+   "paragraph": 3
+  },
+  {
+   "text": "hidden",
+   "start": 28.4,
+   "end": 28.64,
+   "paragraph": 3
+  },
+  {
+   "text": "inside",
+   "start": 28.84,
+   "end": 29.04,
+   "paragraph": 3
+  },
+  {
+   "text": "it,",
+   "start": 29.12,
+   "end": 29.68,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 29.72,
+   "end": 29.76,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 29.84,
+   "end": 29.92,
+   "paragraph": 3
+  },
+  {
+   "text": "small",
+   "start": 30,
+   "end": 30.32,
+   "paragraph": 3
+  },
+  {
+   "text": "part,",
+   "start": 30.4,
+   "end": 30.96,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 31.04,
+   "end": 31.12,
+   "paragraph": 3
+  },
+  {
+   "text": "size",
+   "start": 31.24,
+   "end": 31.36,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 31.44,
+   "end": 31.52,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 31.56,
+   "end": 31.6,
+   "paragraph": 3
+  },
+  {
+   "text": "matchbox,",
+   "start": 31.68,
+   "end": 32.48,
+   "paragraph": 3
+  },
+  {
+   "text": "that",
+   "start": 32.56,
+   "end": 32.64,
+   "paragraph": 3
+  },
+  {
+   "text": "solves",
+   "start": 32.72,
+   "end": 33.04,
+   "paragraph": 3
+  },
+  {
+   "text": "it.",
+   "start": 33.12,
+   "end": 33.56,
+   "paragraph": 3
+  },
+  {
+   "text": "Let's",
+   "start": 33.84,
+   "end": 34.08,
+   "paragraph": 3
+  },
+  {
+   "text": "find",
+   "start": 34.16,
+   "end": 34.32,
+   "paragraph": 3
+  },
+  {
+   "text": "that",
+   "start": 34.4,
+   "end": 34.48,
+   "paragraph": 3
+  },
+  {
+   "text": "part.",
+   "start": 34.56,
+   "end": 35.12,
+   "paragraph": 3
+  }
+ ]
+}

@@ -1,0 +1,806 @@
+{
+ "chapter": 3,
+ "title": "Two pedals",
+ "characters": 646,
+ "duration": 44.120816,
+ "words": [
+  {
+   "text": "We",
+   "start": 0,
+   "end": 0.06,
+   "paragraph": 0
+  },
+  {
+   "text": "cannot",
+   "start": 0.08,
+   "end": 0.507,
+   "paragraph": 0
+  },
+  {
+   "text": "push",
+   "start": 0.56,
+   "end": 0.82,
+   "paragraph": 0
+  },
+  {
+   "text": "every",
+   "start": 0.88,
+   "end": 1.28,
+   "paragraph": 0
+  },
+  {
+   "text": "fan",
+   "start": 1.44,
+   "end": 1.68,
+   "paragraph": 0
+  },
+  {
+   "text": "with",
+   "start": 1.76,
+   "end": 1.84,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 1.88,
+   "end": 1.92,
+   "paragraph": 0
+  },
+  {
+   "text": "stick.",
+   "start": 2,
+   "end": 2.48,
+   "paragraph": 0
+  },
+  {
+   "text": "So",
+   "start": 2.96,
+   "end": 3.2,
+   "paragraph": 0
+  },
+  {
+   "text": "how",
+   "start": 3.52,
+   "end": 3.68,
+   "paragraph": 0
+  },
+  {
+   "text": "can",
+   "start": 3.76,
+   "end": 3.84,
+   "paragraph": 0
+  },
+  {
+   "text": "we",
+   "start": 3.92,
+   "end": 4,
+   "paragraph": 0
+  },
+  {
+   "text": "make",
+   "start": 4.08,
+   "end": 4.16,
+   "paragraph": 0
+  },
+  {
+   "text": "it",
+   "start": 4.24,
+   "end": 4.32,
+   "paragraph": 0
+  },
+  {
+   "text": "start",
+   "start": 4.4,
+   "end": 4.64,
+   "paragraph": 0
+  },
+  {
+   "text": "by",
+   "start": 4.72,
+   "end": 4.8,
+   "paragraph": 0
+  },
+  {
+   "text": "itself?",
+   "start": 4.88,
+   "end": 5.76,
+   "paragraph": 0
+  },
+  {
+   "text": "Think",
+   "start": 6.08,
+   "end": 6.24,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 6.32,
+   "end": 6.4,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 6.44,
+   "end": 6.48,
+   "paragraph": 1
+  },
+  {
+   "text": "bicycle",
+   "start": 6.56,
+   "end": 7.2,
+   "paragraph": 1
+  },
+  {
+   "text": "with",
+   "start": 7.28,
+   "end": 7.44,
+   "paragraph": 1
+  },
+  {
+   "text": "only",
+   "start": 7.52,
+   "end": 7.84,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 8,
+   "end": 8.16,
+   "paragraph": 1
+  },
+  {
+   "text": "pedal.",
+   "start": 8.24,
+   "end": 8.64,
+   "paragraph": 1
+  },
+  {
+   "text": "When",
+   "start": 9.12,
+   "end": 9.2,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 9.28,
+   "end": 9.36,
+   "paragraph": 1
+  },
+  {
+   "text": "pedal",
+   "start": 9.44,
+   "end": 9.68,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 9.76,
+   "end": 9.84,
+   "paragraph": 1
+  },
+  {
+   "text": "at",
+   "start": 9.92,
+   "end": 10,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 10.08,
+   "end": 10.16,
+   "paragraph": 1
+  },
+  {
+   "text": "very",
+   "start": 10.24,
+   "end": 10.48,
+   "paragraph": 1
+  },
+  {
+   "text": "top,",
+   "start": 10.56,
+   "end": 11.2,
+   "paragraph": 1
+  },
+  {
+   "text": "you",
+   "start": 11.28,
+   "end": 11.36,
+   "paragraph": 1
+  },
+  {
+   "text": "can",
+   "start": 11.44,
+   "end": 11.52,
+   "paragraph": 1
+  },
+  {
+   "text": "press",
+   "start": 11.6,
+   "end": 11.84,
+   "paragraph": 1
+  },
+  {
+   "text": "down",
+   "start": 11.92,
+   "end": 12.24,
+   "paragraph": 1
+  },
+  {
+   "text": "as",
+   "start": 12.32,
+   "end": 12.56,
+   "paragraph": 1
+  },
+  {
+   "text": "hard",
+   "start": 12.64,
+   "end": 12.8,
+   "paragraph": 1
+  },
+  {
+   "text": "as",
+   "start": 12.88,
+   "end": 12.96,
+   "paragraph": 1
+  },
+  {
+   "text": "you",
+   "start": 13,
+   "end": 13.04,
+   "paragraph": 1
+  },
+  {
+   "text": "like.",
+   "start": 13.12,
+   "end": 13.64,
+   "paragraph": 1
+  },
+  {
+   "text": "It",
+   "start": 13.84,
+   "end": 13.92,
+   "paragraph": 1
+  },
+  {
+   "text": "does",
+   "start": 14,
+   "end": 14.08,
+   "paragraph": 1
+  },
+  {
+   "text": "not",
+   "start": 14.16,
+   "end": 14.32,
+   "paragraph": 1
+  },
+  {
+   "text": "turn.",
+   "start": 14.4,
+   "end": 15.04,
+   "paragraph": 1
+  },
+  {
+   "text": "Now",
+   "start": 15.36,
+   "end": 15.6,
+   "paragraph": 1
+  },
+  {
+   "text": "add",
+   "start": 15.84,
+   "end": 16,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 16.08,
+   "end": 16.16,
+   "paragraph": 1
+  },
+  {
+   "text": "second",
+   "start": 16.24,
+   "end": 16.56,
+   "paragraph": 1
+  },
+  {
+   "text": "pedal,",
+   "start": 16.64,
+   "end": 17.2,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 17.28,
+   "end": 17.36,
+   "paragraph": 1
+  },
+  {
+   "text": "quarter",
+   "start": 17.44,
+   "end": 17.68,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 17.76,
+   "end": 17.84,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 17.88,
+   "end": 17.92,
+   "paragraph": 1
+  },
+  {
+   "text": "turn",
+   "start": 18,
+   "end": 18.16,
+   "paragraph": 1
+  },
+  {
+   "text": "away.",
+   "start": 18.32,
+   "end": 18.76,
+   "paragraph": 1
+  },
+  {
+   "text": "When",
+   "start": 19.04,
+   "end": 19.2,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 19.28,
+   "end": 19.44,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 19.52,
+   "end": 19.6,
+   "paragraph": 1
+  },
+  {
+   "text": "stuck,",
+   "start": 19.68,
+   "end": 20.24,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 20.28,
+   "end": 20.32,
+   "paragraph": 1
+  },
+  {
+   "text": "other",
+   "start": 20.48,
+   "end": 20.64,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 20.72,
+   "end": 20.8,
+   "paragraph": 1
+  },
+  {
+   "text": "works.",
+   "start": 20.88,
+   "end": 21.64,
+   "paragraph": 1
+  },
+  {
+   "text": "Do",
+   "start": 21.92,
+   "end": 22,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 22.08,
+   "end": 22.16,
+   "paragraph": 2
+  },
+  {
+   "text": "same",
+   "start": 22.24,
+   "end": 22.48,
+   "paragraph": 2
+  },
+  {
+   "text": "in",
+   "start": 22.56,
+   "end": 22.64,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 22.72,
+   "end": 22.76,
+   "paragraph": 2
+  },
+  {
+   "text": "motor.",
+   "start": 22.8,
+   "end": 23.44,
+   "paragraph": 2
+  },
+  {
+   "text": "Beside",
+   "start": 23.68,
+   "end": 24,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 24.08,
+   "end": 24.16,
+   "paragraph": 2
+  },
+  {
+   "text": "first",
+   "start": 24.24,
+   "end": 24.48,
+   "paragraph": 2
+  },
+  {
+   "text": "coil,",
+   "start": 24.56,
+   "end": 25.12,
+   "paragraph": 2
+  },
+  {
+   "text": "put",
+   "start": 25.24,
+   "end": 25.36,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 25.44,
+   "end": 25.52,
+   "paragraph": 2
+  },
+  {
+   "text": "second",
+   "start": 25.6,
+   "end": 25.92,
+   "paragraph": 2
+  },
+  {
+   "text": "coil,",
+   "start": 26,
+   "end": 26.48,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 26.56,
+   "end": 26.64,
+   "paragraph": 2
+  },
+  {
+   "text": "quarter",
+   "start": 26.72,
+   "end": 26.96,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 27.04,
+   "end": 27.12,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 27.16,
+   "end": 27.2,
+   "paragraph": 2
+  },
+  {
+   "text": "turn",
+   "start": 27.28,
+   "end": 27.44,
+   "paragraph": 2
+  },
+  {
+   "text": "away.",
+   "start": 27.52,
+   "end": 28,
+   "paragraph": 2
+  },
+  {
+   "text": "And",
+   "start": 28.24,
+   "end": 28.32,
+   "paragraph": 2
+  },
+  {
+   "text": "its",
+   "start": 28.4,
+   "end": 28.56,
+   "paragraph": 2
+  },
+  {
+   "text": "current",
+   "start": 28.64,
+   "end": 29.04,
+   "paragraph": 2
+  },
+  {
+   "text": "must",
+   "start": 29.12,
+   "end": 29.36,
+   "paragraph": 2
+  },
+  {
+   "text": "come",
+   "start": 29.48,
+   "end": 29.6,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 29.68,
+   "end": 29.84,
+   "paragraph": 2
+  },
+  {
+   "text": "quarter",
+   "start": 30,
+   "end": 30.16,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 30.24,
+   "end": 30.32,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 30.36,
+   "end": 30.4,
+   "paragraph": 2
+  },
+  {
+   "text": "cycle",
+   "start": 30.48,
+   "end": 30.8,
+   "paragraph": 2
+  },
+  {
+   "text": "earlier.",
+   "start": 30.96,
+   "end": 31.6,
+   "paragraph": 2
+  },
+  {
+   "text": "When",
+   "start": 31.84,
+   "end": 31.92,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 32,
+   "end": 32.16,
+   "paragraph": 2
+  },
+  {
+   "text": "first",
+   "start": 32.28,
+   "end": 32.4,
+   "paragraph": 2
+  },
+  {
+   "text": "current",
+   "start": 32.48,
+   "end": 32.8,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 32.88,
+   "end": 32.96,
+   "paragraph": 2
+  },
+  {
+   "text": "zero,",
+   "start": 33.16,
+   "end": 33.6,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 33.68,
+   "end": 33.84,
+   "paragraph": 2
+  },
+  {
+   "text": "second",
+   "start": 34.08,
+   "end": 34.32,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 34.4,
+   "end": 34.48,
+   "paragraph": 2
+  },
+  {
+   "text": "at",
+   "start": 34.56,
+   "end": 34.64,
+   "paragraph": 2
+  },
+  {
+   "text": "its",
+   "start": 34.76,
+   "end": 34.88,
+   "paragraph": 2
+  },
+  {
+   "text": "highest.",
+   "start": 34.96,
+   "end": 35.84,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 35.92,
+   "end": 36.08,
+   "paragraph": 2
+  },
+  {
+   "text": "two",
+   "start": 36.16,
+   "end": 36.24,
+   "paragraph": 2
+  },
+  {
+   "text": "take",
+   "start": 36.32,
+   "end": 36.56,
+   "paragraph": 2
+  },
+  {
+   "text": "turns,",
+   "start": 36.64,
+   "end": 37.307,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 37.333,
+   "end": 37.36,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 37.44,
+   "end": 37.6,
+   "paragraph": 2
+  },
+  {
+   "text": "field",
+   "start": 37.8,
+   "end": 38,
+   "paragraph": 2
+  },
+  {
+   "text": "goes",
+   "start": 38.08,
+   "end": 38.24,
+   "paragraph": 2
+  },
+  {
+   "text": "round.",
+   "start": 38.32,
+   "end": 39.2,
+   "paragraph": 2
+  },
+  {
+   "text": "But",
+   "start": 39.36,
+   "end": 39.52,
+   "paragraph": 3
+  },
+  {
+   "text": "both",
+   "start": 39.6,
+   "end": 39.84,
+   "paragraph": 3
+  },
+  {
+   "text": "coils",
+   "start": 39.92,
+   "end": 40.16,
+   "paragraph": 3
+  },
+  {
+   "text": "are",
+   "start": 40.24,
+   "end": 40.32,
+   "paragraph": 3
+  },
+  {
+   "text": "joined",
+   "start": 40.4,
+   "end": 40.64,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 40.68,
+   "end": 40.72,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 40.8,
+   "end": 40.88,
+   "paragraph": 3
+  },
+  {
+   "text": "same",
+   "start": 40.96,
+   "end": 41.12,
+   "paragraph": 3
+  },
+  {
+   "text": "supply.",
+   "start": 41.2,
+   "end": 42.08,
+   "paragraph": 3
+  },
+  {
+   "text": "How",
+   "start": 42.16,
+   "end": 42.24,
+   "paragraph": 3
+  },
+  {
+   "text": "can",
+   "start": 42.32,
+   "end": 42.4,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 42.48,
+   "end": 42.64,
+   "paragraph": 3
+  },
+  {
+   "text": "second",
+   "start": 42.76,
+   "end": 42.88,
+   "paragraph": 3
+  },
+  {
+   "text": "current",
+   "start": 42.96,
+   "end": 43.28,
+   "paragraph": 3
+  },
+  {
+   "text": "come",
+   "start": 43.4,
+   "end": 43.52,
+   "paragraph": 3
+  },
+  {
+   "text": "early?",
+   "start": 43.72,
+   "end": 44.16,
+   "paragraph": 3
+  }
+ ]
+}
