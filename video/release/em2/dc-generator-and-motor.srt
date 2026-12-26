@@ -1,0 +1,803 @@
+1
+00:00:00,667 --> 00:00:03,057
+Here is a small machine with a handle.
+
+2
+00:00:03,467 --> 00:00:05,777
+Turn the handle, and the lamp lights.
+
+3
+00:00:06,027 --> 00:00:07,537
+It is a generator.
+
+4
+00:00:07,707 --> 00:00:11,217
+Now take away the lamp, and put a battery in its place.
+
+5
+00:00:11,387 --> 00:00:12,657
+Let go of the handle.
+
+6
+00:00:12,987 --> 00:00:14,897
+It begins to turn by itself.
+
+7
+00:00:15,227 --> 00:00:16,617
+It is a motor.
+
+8
+00:00:16,827 --> 00:00:18,647
+Nothing inside has changed.
+
+9
+00:00:18,667 --> 00:00:21,927
+It is the same machine, with the same wire and the same
+
+10
+00:00:21,947 --> 00:00:22,737
+magnets.
+
+11
+00:00:23,147 --> 00:00:26,377
+That is the great secret of electrical machines.
+
+12
+00:00:26,507 --> 00:00:31,017
+Every motor is a generator, and every generator is a motor.
+
+13
+00:00:31,147 --> 00:00:34,497
+The only question is which way the energy flows.
+
+14
+00:00:34,907 --> 00:00:38,487
+It starts trains, it winds the windows of your car,
+
+15
+00:00:38,507 --> 00:00:41,217
+and it spins the toy in a child's hand.
+
+16
+00:00:41,627 --> 00:00:43,777
+Let us build one from nothing.
+
+17
+00:00:45,133 --> 00:00:48,203
+Begin with one wire between two magnets.
+
+18
+00:00:48,333 --> 00:00:51,883
+Send a current through it, and the wire jumps sideways.
+
+19
+00:00:52,013 --> 00:00:54,923
+Reverse the current, and it jumps the other way.
+
+20
+00:00:55,053 --> 00:00:55,843
+Why?
+
+21
+00:00:56,013 --> 00:00:59,113
+Because the current makes a magnetic field of its own,
+
+22
+00:00:59,133 --> 00:01:00,163
+round the wire.
+
+23
+00:01:00,573 --> 00:01:03,523
+On one side, the two fields help each other.
+
+24
+00:01:03,613 --> 00:01:05,523
+On the other side, they cancel.
+
+25
+00:01:05,933 --> 00:01:08,953
+The wire is pushed from the crowded side to the empty
+
+26
+00:01:08,973 --> 00:01:09,763
+side.
+
+27
+00:01:09,933 --> 00:01:12,993
+Michael Faraday used this in eighteen twenty-one,
+
+28
+00:01:13,013 --> 00:01:16,003
+to make a wire swing round and round a magnet.
+
+29
+00:01:16,333 --> 00:01:18,163
+It did no useful work.
+
+30
+00:01:18,253 --> 00:01:21,993
+But it was the first time electricity had ever produced
+
+31
+00:01:22,013 --> 00:01:23,043
+steady motion.
+
+32
+00:01:23,533 --> 00:01:25,043
+How strong is the push?
+
+33
+00:01:25,373 --> 00:01:27,633
+It is the field, times the current,
+
+34
+00:01:27,653 --> 00:01:29,123
+times the length of the wire.
+
+35
+00:01:29,453 --> 00:01:31,753
+A stronger magnet, more current,
+
+36
+00:01:31,773 --> 00:01:34,883
+or more wire: each gives a stronger push.
+
+37
+00:01:35,293 --> 00:01:37,153
+And if you forget the direction,
+
+38
+00:01:37,173 --> 00:01:38,483
+hold up your left hand.
+
+39
+00:01:38,813 --> 00:01:42,313
+First finger for the field, second finger for the current,
+
+40
+00:01:42,333 --> 00:01:44,163
+and the thumb shows the motion.
+
+41
+00:01:44,493 --> 00:01:47,043
+This is Fleming's left-hand rule.
+
+42
+00:01:48,400 --> 00:01:52,510
+Now bend the wire into a loop, and put it on a shaft.
+
+43
+00:01:52,640 --> 00:01:55,180
+The current goes in along one side,
+
+44
+00:01:55,200 --> 00:01:57,110
+and comes back along the other.
+
+45
+00:01:57,520 --> 00:02:01,030
+So one side is pushed up, and the other side is pushed
+
+46
+00:02:01,080 --> 00:02:01,710
+down.
+
+47
+00:02:01,840 --> 00:02:03,110
+The loop turns.
+
+48
+00:02:03,360 --> 00:02:06,580
+It is like opening a tap: one finger pushes,
+
+49
+00:02:06,600 --> 00:02:07,750
+the other pulls.
+
+50
+00:02:08,240 --> 00:02:11,310
+But watch what happens after a quarter of a turn.
+
+51
+00:02:11,440 --> 00:02:13,470
+The loop stands upright.
+
+52
+00:02:13,600 --> 00:02:17,020
+Now one push is straight up, and the other is straight
+
+53
+00:02:17,040 --> 00:02:17,750
+down.
+
+54
+00:02:17,840 --> 00:02:19,790
+They only stretch the loop.
+
+55
+00:02:19,840 --> 00:02:21,030
+Nothing turns it.
+
+56
+00:02:21,360 --> 00:02:24,990
+If it swings a little too far, the pushes bring it back.
+
+57
+00:02:25,040 --> 00:02:26,390
+The loop is stuck.
+
+58
+00:02:26,960 --> 00:02:28,670
+We need one more idea.
+
+59
+00:02:28,800 --> 00:02:33,350
+At exactly this moment, the current in the loop must reverse.
+
+60
+00:02:34,700 --> 00:02:39,090
+The answer is a copper ring, cut into two halves.
+
+61
+00:02:39,260 --> 00:02:42,210
+Each end of the loop is joined to one half.
+
+62
+00:02:42,300 --> 00:02:44,130
+The ring turns with the loop.
+
+63
+00:02:44,540 --> 00:02:47,080
+Two blocks of carbon, called brushes,
+
+64
+00:02:47,100 --> 00:02:49,690
+rest against it and bring in the current.
+
+65
+00:02:49,820 --> 00:02:51,010
+Watch the gap.
+
+66
+00:02:51,180 --> 00:02:54,840
+As the loop passes upright, each half slides from one
+
+67
+00:02:54,860 --> 00:02:56,250
+brush to the other.
+
+68
+00:02:56,380 --> 00:02:58,520
+The current in the loop reverses,
+
+69
+00:02:58,540 --> 00:03:01,810
+at exactly the right moment, every half turn.
+
+70
+00:03:02,140 --> 00:03:05,320
+So the push is always in the same direction,
+
+71
+00:03:05,340 --> 00:03:07,010
+and the loop keeps turning.
+
+72
+00:03:07,500 --> 00:03:09,850
+This little ring is the commutator.
+
+73
+00:03:09,900 --> 00:03:12,530
+It is a switch that works itself.
+
+74
+00:03:12,700 --> 00:03:15,410
+One loop still gives a jerky push:
+
+75
+00:03:15,500 --> 00:03:19,090
+strong when it lies flat, and nothing when it stands upright.
+
+76
+00:03:19,500 --> 00:03:22,280
+So real machines use many loops,
+
+77
+00:03:22,300 --> 00:03:24,610
+spread evenly round an iron drum.
+
+78
+00:03:24,940 --> 00:03:27,330
+When one is weak, another is strong.
+
+79
+00:03:27,660 --> 00:03:29,810
+Together, they turn smoothly.
+
+80
+00:03:29,900 --> 00:03:32,490
+The turning part is called the armature.
+
+81
+00:03:32,620 --> 00:03:35,200
+And the iron is built from thin sheets,
+
+82
+00:03:35,220 --> 00:03:37,680
+for the same reason as in a transformer:
+
+83
+00:03:37,700 --> 00:03:40,130
+to stop the whirlpools of current.
+
+84
+00:03:41,467 --> 00:03:45,367
+Now take the battery away, and turn the shaft by hand.
+
+85
+00:03:45,387 --> 00:03:48,407
+The sides of the loop cut across the field.
+
+86
+00:03:48,427 --> 00:03:51,767
+By Faraday's law, a voltage appears in them.
+
+87
+00:03:51,787 --> 00:03:54,007
+Connect a lamp, and it lights.
+
+88
+00:03:54,027 --> 00:03:56,737
+The motor has become a generator.
+
+89
+00:03:56,827 --> 00:04:00,007
+Inside the loop, the voltage goes back and forth.
+
+90
+00:04:00,027 --> 00:04:01,607
+It is alternating.
+
+91
+00:04:01,627 --> 00:04:04,647
+But the commutator changes over the connections every
+
+92
+00:04:04,667 --> 00:04:05,887
+half turn.
+
+93
+00:04:05,907 --> 00:04:09,687
+So outside, the current always flows the same way.
+
+94
+00:04:09,707 --> 00:04:12,087
+In eighteen thirty-two, in Paris,
+
+95
+00:04:12,107 --> 00:04:15,727
+Hippolyte Pixii built a machine turned by hand.
+
+96
+00:04:15,747 --> 00:04:19,007
+It gave alternating current, and nobody then knew what
+
+97
+00:04:19,027 --> 00:04:20,207
+to do with it.
+
+98
+00:04:20,227 --> 00:04:23,527
+So a commutator was added, to make the current flow one
+
+99
+00:04:23,547 --> 00:04:24,287
+way.
+
+100
+00:04:24,307 --> 00:04:27,407
+With one loop, the voltage comes in bumps.
+
+101
+00:04:27,427 --> 00:04:29,727
+With many loops, the bumps overlap,
+
+102
+00:04:29,747 --> 00:04:32,287
+and the voltage is almost steady.
+
+103
+00:04:32,307 --> 00:04:33,567
+How large is it?
+
+104
+00:04:33,587 --> 00:04:37,047
+It depends on two things: how strong the magnet is,
+
+105
+00:04:37,067 --> 00:04:39,087
+and how fast you turn.
+
+106
+00:04:39,107 --> 00:04:41,937
+Double the speed, and you double the voltage.
+
+107
+00:04:43,300 --> 00:04:46,960
+For forty years, motors and generators were thought of
+
+108
+00:04:46,980 --> 00:04:48,730
+as different machines.
+
+109
+00:04:48,900 --> 00:04:52,960
+Then came the Vienna exhibition of eighteen seventy-three.
+
+110
+00:04:52,980 --> 00:04:56,240
+Zénobe Gramme had built a fine new generator,
+
+111
+00:04:56,260 --> 00:04:58,480
+and his partner, Hippolyte Fontaine,
+
+112
+00:04:58,500 --> 00:04:59,890
+was showing it there.
+
+113
+00:05:00,100 --> 00:05:03,520
+The story goes that the wires of one machine were joined
+
+114
+00:05:03,540 --> 00:05:05,450
+to a second one by mistake.
+
+115
+00:05:05,780 --> 00:05:08,490
+And the second machine began to turn.
+
+116
+00:05:08,660 --> 00:05:10,970
+One generator was making electricity.
+
+117
+00:05:11,140 --> 00:05:13,690
+The other was using it, as a motor.
+
+118
+00:05:14,100 --> 00:05:16,930
+Power had travelled along a wire.
+
+119
+00:05:17,220 --> 00:05:20,800
+In eighteen eighty-eight, Frank Sprague put such motors
+
+120
+00:05:20,820 --> 00:05:23,290
+under the trams of Richmond, in America.
+
+121
+00:05:23,700 --> 00:05:25,770
+Many other cities soon followed.
+
+122
+00:05:25,860 --> 00:05:29,120
+And on the third of February, nineteen twenty-five,
+
+123
+00:05:29,140 --> 00:05:32,160
+India's first electric train ran in Bombay,
+
+124
+00:05:32,180 --> 00:05:34,600
+from Victoria Terminus to Kurla.
+
+125
+00:05:34,620 --> 00:05:36,890
+It too ran on direct current.
+
+126
+00:05:38,233 --> 00:05:41,573
+Here is the idea that explains almost everything about
+
+127
+00:05:41,593 --> 00:05:42,543
+a motor.
+
+128
+00:05:42,713 --> 00:05:46,303
+A running motor is a coil turning in a magnetic field.
+
+129
+00:05:46,713 --> 00:05:50,703
+So it is also a generator, whether we like it or not.
+
+130
+00:05:50,873 --> 00:05:54,623
+It makes a voltage of its own, and that voltage pushes
+
+131
+00:05:54,673 --> 00:05:55,973
+against the supply.
+
+132
+00:05:55,993 --> 00:05:58,303
+It is called the back E M F.
+
+133
+00:05:58,553 --> 00:06:01,493
+Suppose the supply is two hundred and twenty volts,
+
+134
+00:06:01,513 --> 00:06:04,693
+and the armature has a resistance of one ohm.
+
+135
+00:06:04,713 --> 00:06:09,173
+At full speed, the back E M F is two hundred and ten volts.
+
+136
+00:06:09,193 --> 00:06:12,293
+Only ten volts are left to drive the current.
+
+137
+00:06:12,313 --> 00:06:15,863
+Ten volts, across one ohm: ten amperes.
+
+138
+00:06:16,153 --> 00:06:18,373
+Now put a load on the shaft.
+
+139
+00:06:18,393 --> 00:06:20,293
+The motor slows a little.
+
+140
+00:06:20,313 --> 00:06:23,733
+The back E M F falls, and more current flows.
+
+141
+00:06:23,753 --> 00:06:26,373
+More current means a stronger push.
+
+142
+00:06:26,393 --> 00:06:29,533
+The motor takes exactly what the load asks for,
+
+143
+00:06:29,553 --> 00:06:31,493
+and nobody has to tell it.
+
+144
+00:06:31,513 --> 00:06:34,693
+But at the moment of starting, nothing is turning.
+
+145
+00:06:34,713 --> 00:06:37,013
+There is no back E M F at all.
+
+146
+00:06:37,033 --> 00:06:40,213
+The whole two hundred and twenty volts falls across one
+
+147
+00:06:40,233 --> 00:06:41,013
+ohm.
+
+148
+00:06:41,033 --> 00:06:43,813
+That is two hundred and twenty amperes,
+
+149
+00:06:43,833 --> 00:06:46,173
+twenty-two times too much.
+
+150
+00:06:46,193 --> 00:06:48,933
+So a large motor needs a starter:
+
+151
+00:06:48,953 --> 00:06:51,733
+an extra resistance, put in at the beginning,
+
+152
+00:06:51,753 --> 00:06:54,223
+and taken out as the speed rises.
+
+153
+00:06:55,600 --> 00:06:58,870
+Large machines do not use permanent magnets.
+
+154
+00:06:58,960 --> 00:07:01,110
+They make their field with coils.
+
+155
+00:07:01,520 --> 00:07:04,150
+And there are two simple ways to connect them.
+
+156
+00:07:04,480 --> 00:07:07,990
+Connect the field coil side by side with the armature.
+
+157
+00:07:08,080 --> 00:07:09,830
+This is a shunt motor.
+
+158
+00:07:10,160 --> 00:07:13,980
+Its field hardly changes, so its speed hardly changes
+
+159
+00:07:14,000 --> 00:07:14,550
+either.
+
+160
+00:07:14,880 --> 00:07:17,110
+It suits a lathe, or a fan.
+
+161
+00:07:17,600 --> 00:07:21,100
+Or connect the two in a line, so that the same current
+
+162
+00:07:21,120 --> 00:07:22,390
+passes through both.
+
+163
+00:07:22,800 --> 00:07:24,550
+This is a series motor.
+
+164
+00:07:24,880 --> 00:07:27,190
+At starting, the current is large.
+
+165
+00:07:27,360 --> 00:07:31,030
+So the field is strong, and the push is strong as well.
+
+166
+00:07:31,440 --> 00:07:35,150
+The turning force grows roughly as the square of the current.
+
+167
+00:07:35,280 --> 00:07:38,590
+That is what a train needs to pull away from a station.
+
+168
+00:07:38,720 --> 00:07:40,150
+But now the warning.
+
+169
+00:07:40,480 --> 00:07:42,580
+Take the load off a series motor,
+
+170
+00:07:42,600 --> 00:07:44,190
+and the current falls.
+
+171
+00:07:44,240 --> 00:07:46,150
+So the field becomes weak.
+
+172
+00:07:46,480 --> 00:07:49,380
+To make enough back E M F in a weak field,
+
+173
+00:07:49,400 --> 00:07:53,190
+the motor must spin faster, and faster still.
+
+174
+00:07:53,520 --> 00:07:55,430
+It can tear itself apart.
+
+175
+00:07:55,520 --> 00:07:58,670
+So never run a series motor without a load.
+
+176
+00:07:58,720 --> 00:08:00,870
+It is a favourite examination question.
+
+177
+00:08:01,200 --> 00:08:04,940
+And it is also why it is joined to its load by gears,
+
+178
+00:08:04,960 --> 00:08:07,590
+and not by a belt, which could slip off.
+
+179
+00:08:08,967 --> 00:08:10,557
+So let's put it together.
+
+180
+00:08:10,887 --> 00:08:13,827
+A wire with current, in a magnetic field,
+
+181
+00:08:13,847 --> 00:08:14,717
+is pushed.
+
+182
+00:08:15,047 --> 00:08:17,717
+Bend it into a loop, and it turns.
+
+183
+00:08:17,767 --> 00:08:21,267
+A commutator reverses the current every half turn,
+
+184
+00:08:21,287 --> 00:08:22,797
+so that it keeps turning.
+
+185
+00:08:23,047 --> 00:08:26,637
+Turn it by hand, and the same machine gives you a voltage.
+
+186
+00:08:26,887 --> 00:08:29,277
+Motor and generator are one.
+
+187
+00:08:29,447 --> 00:08:31,827
+A running motor makes a back E M F,
+
+188
+00:08:31,847 --> 00:08:33,837
+and that is what controls its current.
+
+189
+00:08:34,007 --> 00:08:37,997
+At starting there is none, so large motors need a starter.
+
+190
+00:08:38,167 --> 00:08:40,317
+A shunt motor keeps its speed.
+
+191
+00:08:40,407 --> 00:08:42,957
+A series motor starts heavy loads.
+
+192
+00:08:43,047 --> 00:08:44,717
+But never without a load.
+
+193
+00:08:44,887 --> 00:08:46,837
+There is one weakness.
+
+194
+00:08:46,887 --> 00:08:49,237
+Brushes wear out, and they spark.
+
+195
+00:08:49,287 --> 00:08:51,557
+So what if we could throw them away?
+
+196
+00:08:51,607 --> 00:08:55,347
+No brushes, no commutator, and no wire to the moving part
+
+197
+00:08:55,367 --> 00:08:56,077
+at all?
+
+198
+00:08:56,167 --> 00:08:59,267
+Next time, we meet the motor that does most of the world's
+
+199
+00:08:59,287 --> 00:09:01,357
+work: the induction motor.
+
+200
+00:09:01,607 --> 00:09:04,787
+If this helped you see it, and not just calculate it,
+
+201
+00:09:04,807 --> 00:09:07,997
+please like, share, and subscribe to this channel.

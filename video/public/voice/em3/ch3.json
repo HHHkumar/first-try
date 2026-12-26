@@ -1,0 +1,860 @@
+{
+ "chapter": 3,
+ "title": "A magnet that turns without moving",
+ "characters": 748,
+ "duration": 52.845714,
+ "words": [
+  {
+   "text": "But",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "if",
+   "start": 0.32,
+   "end": 0.48,
+   "paragraph": 0
+  },
+  {
+   "text": "somebody",
+   "start": 0.56,
+   "end": 0.88,
+   "paragraph": 0
+  },
+  {
+   "text": "must",
+   "start": 1.04,
+   "end": 1.28,
+   "paragraph": 0
+  },
+  {
+   "text": "carry",
+   "start": 1.36,
+   "end": 1.6,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 1.64,
+   "end": 1.68,
+   "paragraph": 0
+  },
+  {
+   "text": "magnet",
+   "start": 1.76,
+   "end": 2.16,
+   "paragraph": 0
+  },
+  {
+   "text": "round,",
+   "start": 2.36,
+   "end": 2.88,
+   "paragraph": 0
+  },
+  {
+   "text": "we",
+   "start": 2.96,
+   "end": 3.04,
+   "paragraph": 0
+  },
+  {
+   "text": "have",
+   "start": 3.12,
+   "end": 3.2,
+   "paragraph": 0
+  },
+  {
+   "text": "gained",
+   "start": 3.28,
+   "end": 3.52,
+   "paragraph": 0
+  },
+  {
+   "text": "nothing.",
+   "start": 3.6,
+   "end": 4.56,
+   "paragraph": 0
+  },
+  {
+   "text": "We",
+   "start": 4.64,
+   "end": 4.72,
+   "paragraph": 0
+  },
+  {
+   "text": "need",
+   "start": 4.8,
+   "end": 4.96,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 5,
+   "end": 5.04,
+   "paragraph": 0
+  },
+  {
+   "text": "magnet",
+   "start": 5.12,
+   "end": 5.6,
+   "paragraph": 0
+  },
+  {
+   "text": "that",
+   "start": 5.68,
+   "end": 5.92,
+   "paragraph": 0
+  },
+  {
+   "text": "turns",
+   "start": 6,
+   "end": 6.32,
+   "paragraph": 0
+  },
+  {
+   "text": "by",
+   "start": 6.4,
+   "end": 6.56,
+   "paragraph": 0
+  },
+  {
+   "text": "itself.",
+   "start": 6.68,
+   "end": 7.6,
+   "paragraph": 0
+  },
+  {
+   "text": "Take",
+   "start": 7.92,
+   "end": 8.16,
+   "paragraph": 1
+  },
+  {
+   "text": "three",
+   "start": 8.24,
+   "end": 8.4,
+   "paragraph": 1
+  },
+  {
+   "text": "coils,",
+   "start": 8.56,
+   "end": 9.12,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 9.2,
+   "end": 9.28,
+   "paragraph": 1
+  },
+  {
+   "text": "set",
+   "start": 9.36,
+   "end": 9.6,
+   "paragraph": 1
+  },
+  {
+   "text": "them",
+   "start": 9.72,
+   "end": 9.84,
+   "paragraph": 1
+  },
+  {
+   "text": "evenly",
+   "start": 9.92,
+   "end": 10.4,
+   "paragraph": 1
+  },
+  {
+   "text": "round",
+   "start": 10.48,
+   "end": 10.72,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 10.76,
+   "end": 10.8,
+   "paragraph": 1
+  },
+  {
+   "text": "ring.",
+   "start": 10.96,
+   "end": 11.68,
+   "paragraph": 1
+  },
+  {
+   "text": "Feed",
+   "start": 11.8,
+   "end": 11.92,
+   "paragraph": 1
+  },
+  {
+   "text": "them",
+   "start": 12,
+   "end": 12.16,
+   "paragraph": 1
+  },
+  {
+   "text": "with",
+   "start": 12.24,
+   "end": 12.4,
+   "paragraph": 1
+  },
+  {
+   "text": "three",
+   "start": 12.52,
+   "end": 12.64,
+   "paragraph": 1
+  },
+  {
+   "text": "phase",
+   "start": 12.72,
+   "end": 12.96,
+   "paragraph": 1
+  },
+  {
+   "text": "supply.",
+   "start": 13.2,
+   "end": 14,
+   "paragraph": 1
+  },
+  {
+   "text": "Each",
+   "start": 14.08,
+   "end": 14.32,
+   "paragraph": 1
+  },
+  {
+   "text": "coil",
+   "start": 14.4,
+   "end": 14.72,
+   "paragraph": 1
+  },
+  {
+   "text": "reaches",
+   "start": 14.8,
+   "end": 15.12,
+   "paragraph": 1
+  },
+  {
+   "text": "its",
+   "start": 15.2,
+   "end": 15.36,
+   "paragraph": 1
+  },
+  {
+   "text": "peak",
+   "start": 15.44,
+   "end": 15.76,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 15.8,
+   "end": 15.84,
+   "paragraph": 1
+  },
+  {
+   "text": "little",
+   "start": 16,
+   "end": 16.24,
+   "paragraph": 1
+  },
+  {
+   "text": "after",
+   "start": 16.32,
+   "end": 16.64,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 16.68,
+   "end": 16.72,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 16.8,
+   "end": 16.96,
+   "paragraph": 1
+  },
+  {
+   "text": "before:",
+   "start": 17.2,
+   "end": 17.84,
+   "paragraph": 1
+  },
+  {
+   "text": "red,",
+   "start": 17.92,
+   "end": 18.48,
+   "paragraph": 1
+  },
+  {
+   "text": "then",
+   "start": 18.6,
+   "end": 18.72,
+   "paragraph": 1
+  },
+  {
+   "text": "yellow,",
+   "start": 18.8,
+   "end": 19.36,
+   "paragraph": 1
+  },
+  {
+   "text": "then",
+   "start": 19.44,
+   "end": 19.52,
+   "paragraph": 1
+  },
+  {
+   "text": "blue.",
+   "start": 19.6,
+   "end": 20.24,
+   "paragraph": 1
+  },
+  {
+   "text": "Think",
+   "start": 20.56,
+   "end": 20.72,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 20.8,
+   "end": 20.88,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 20.92,
+   "end": 20.96,
+   "paragraph": 2
+  },
+  {
+   "text": "crowd",
+   "start": 21.04,
+   "end": 21.36,
+   "paragraph": 2
+  },
+  {
+   "text": "in",
+   "start": 21.44,
+   "end": 21.52,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 21.573,
+   "end": 21.627,
+   "paragraph": 2
+  },
+  {
+   "text": "stadium,",
+   "start": 21.68,
+   "end": 22.2,
+   "paragraph": 2
+  },
+  {
+   "text": "making",
+   "start": 22.24,
+   "end": 22.48,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 22.56,
+   "end": 22.64,
+   "paragraph": 2
+  },
+  {
+   "text": "wave.",
+   "start": 22.72,
+   "end": 23.6,
+   "paragraph": 2
+  },
+  {
+   "text": "Each",
+   "start": 23.72,
+   "end": 23.84,
+   "paragraph": 2
+  },
+  {
+   "text": "person",
+   "start": 23.92,
+   "end": 24.32,
+   "paragraph": 2
+  },
+  {
+   "text": "only",
+   "start": 24.4,
+   "end": 24.64,
+   "paragraph": 2
+  },
+  {
+   "text": "stands",
+   "start": 24.8,
+   "end": 25.12,
+   "paragraph": 2
+  },
+  {
+   "text": "up",
+   "start": 25.2,
+   "end": 25.36,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 25.44,
+   "end": 25.52,
+   "paragraph": 2
+  },
+  {
+   "text": "sits",
+   "start": 25.6,
+   "end": 25.84,
+   "paragraph": 2
+  },
+  {
+   "text": "down.",
+   "start": 25.92,
+   "end": 26.44,
+   "paragraph": 2
+  },
+  {
+   "text": "Nobody",
+   "start": 26.64,
+   "end": 26.96,
+   "paragraph": 2
+  },
+  {
+   "text": "runs.",
+   "start": 27.12,
+   "end": 27.6,
+   "paragraph": 2
+  },
+  {
+   "text": "But",
+   "start": 28.08,
+   "end": 28.16,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 28.24,
+   "end": 28.32,
+   "paragraph": 2
+  },
+  {
+   "text": "wave",
+   "start": 28.4,
+   "end": 28.8,
+   "paragraph": 2
+  },
+  {
+   "text": "runs",
+   "start": 28.88,
+   "end": 29.28,
+   "paragraph": 2
+  },
+  {
+   "text": "all",
+   "start": 29.36,
+   "end": 29.52,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 29.6,
+   "end": 29.64,
+   "paragraph": 2
+  },
+  {
+   "text": "way",
+   "start": 29.68,
+   "end": 29.84,
+   "paragraph": 2
+  },
+  {
+   "text": "round.",
+   "start": 29.92,
+   "end": 30.32,
+   "paragraph": 2
+  },
+  {
+   "text": "In",
+   "start": 30.8,
+   "end": 30.88,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 30.96,
+   "end": 31.04,
+   "paragraph": 3
+  },
+  {
+   "text": "same",
+   "start": 31.16,
+   "end": 31.28,
+   "paragraph": 3
+  },
+  {
+   "text": "way,",
+   "start": 31.36,
+   "end": 31.92,
+   "paragraph": 3
+  },
+  {
+   "text": "no",
+   "start": 32,
+   "end": 32.16,
+   "paragraph": 3
+  },
+  {
+   "text": "coil",
+   "start": 32.32,
+   "end": 32.56,
+   "paragraph": 3
+  },
+  {
+   "text": "moves.",
+   "start": 32.72,
+   "end": 33.2,
+   "paragraph": 3
+  },
+  {
+   "text": "But",
+   "start": 33.6,
+   "end": 33.68,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 33.76,
+   "end": 33.84,
+   "paragraph": 3
+  },
+  {
+   "text": "total",
+   "start": 33.92,
+   "end": 34.24,
+   "paragraph": 3
+  },
+  {
+   "text": "field",
+   "start": 34.4,
+   "end": 34.72,
+   "paragraph": 3
+  },
+  {
+   "text": "sweeps",
+   "start": 34.88,
+   "end": 35.2,
+   "paragraph": 3
+  },
+  {
+   "text": "round",
+   "start": 35.36,
+   "end": 35.76,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 35.84,
+   "end": 35.92,
+   "paragraph": 3
+  },
+  {
+   "text": "round,",
+   "start": 36,
+   "end": 36.56,
+   "paragraph": 3
+  },
+  {
+   "text": "at",
+   "start": 36.64,
+   "end": 36.72,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 36.76,
+   "end": 36.8,
+   "paragraph": 3
+  },
+  {
+   "text": "steady",
+   "start": 36.88,
+   "end": 37.2,
+   "paragraph": 3
+  },
+  {
+   "text": "speed",
+   "start": 37.28,
+   "end": 37.6,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 37.84,
+   "end": 37.92,
+   "paragraph": 3
+  },
+  {
+   "text": "with",
+   "start": 38,
+   "end": 38.08,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 38.16,
+   "end": 38.2,
+   "paragraph": 3
+  },
+  {
+   "text": "steady",
+   "start": 38.24,
+   "end": 38.56,
+   "paragraph": 3
+  },
+  {
+   "text": "strength.",
+   "start": 38.72,
+   "end": 39.28,
+   "paragraph": 3
+  },
+  {
+   "text": "This",
+   "start": 39.84,
+   "end": 40.16,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 40.32,
+   "end": 40.4,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 40.48,
+   "end": 40.56,
+   "paragraph": 3
+  },
+  {
+   "text": "rotating",
+   "start": 40.68,
+   "end": 41.04,
+   "paragraph": 3
+  },
+  {
+   "text": "magnetic",
+   "start": 41.12,
+   "end": 41.52,
+   "paragraph": 3
+  },
+  {
+   "text": "field.",
+   "start": 41.6,
+   "end": 42,
+   "paragraph": 3
+  },
+  {
+   "text": "And",
+   "start": 42.64,
+   "end": 42.88,
+   "paragraph": 4
+  },
+  {
+   "text": "if",
+   "start": 42.96,
+   "end": 43.04,
+   "paragraph": 4
+  },
+  {
+   "text": "you",
+   "start": 43.08,
+   "end": 43.12,
+   "paragraph": 4
+  },
+  {
+   "text": "want",
+   "start": 43.2,
+   "end": 43.36,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 43.4,
+   "end": 43.44,
+   "paragraph": 4
+  },
+  {
+   "text": "to",
+   "start": 43.52,
+   "end": 43.6,
+   "paragraph": 4
+  },
+  {
+   "text": "turn",
+   "start": 43.68,
+   "end": 43.84,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 43.88,
+   "end": 43.92,
+   "paragraph": 4
+  },
+  {
+   "text": "other",
+   "start": 44,
+   "end": 44.16,
+   "paragraph": 4
+  },
+  {
+   "text": "way?",
+   "start": 44.24,
+   "end": 44.48,
+   "paragraph": 4
+  },
+  {
+   "text": "Exchange",
+   "start": 44.96,
+   "end": 45.52,
+   "paragraph": 4
+  },
+  {
+   "text": "any",
+   "start": 45.68,
+   "end": 45.84,
+   "paragraph": 4
+  },
+  {
+   "text": "two",
+   "start": 46,
+   "end": 46.08,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 46.16,
+   "end": 46.24,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 46.32,
+   "end": 46.4,
+   "paragraph": 4
+  },
+  {
+   "text": "three",
+   "start": 46.48,
+   "end": 46.64,
+   "paragraph": 4
+  },
+  {
+   "text": "wires.",
+   "start": 46.72,
+   "end": 47.4,
+   "paragraph": 4
+  },
+  {
+   "text": "The",
+   "start": 47.6,
+   "end": 47.68,
+   "paragraph": 4
+  },
+  {
+   "text": "wave",
+   "start": 47.84,
+   "end": 48,
+   "paragraph": 4
+  },
+  {
+   "text": "runs",
+   "start": 48.12,
+   "end": 48.24,
+   "paragraph": 4
+  },
+  {
+   "text": "backwards,",
+   "start": 48.4,
+   "end": 49.12,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 49.2,
+   "end": 49.28,
+   "paragraph": 4
+  },
+  {
+   "text": "so",
+   "start": 49.36,
+   "end": 49.52,
+   "paragraph": 4
+  },
+  {
+   "text": "does",
+   "start": 49.6,
+   "end": 49.68,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 49.76,
+   "end": 49.8,
+   "paragraph": 4
+  },
+  {
+   "text": "motor.",
+   "start": 49.84,
+   "end": 50.32,
+   "paragraph": 4
+  },
+  {
+   "text": "Remember",
+   "start": 50.8,
+   "end": 51.2,
+   "paragraph": 4
+  },
+  {
+   "text": "that",
+   "start": 51.28,
+   "end": 51.36,
+   "paragraph": 4
+  },
+  {
+   "text": "one",
+   "start": 51.44,
+   "end": 51.52,
+   "paragraph": 4
+  },
+  {
+   "text": "for",
+   "start": 51.6,
+   "end": 51.68,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 51.72,
+   "end": 51.76,
+   "paragraph": 4
+  },
+  {
+   "text": "examination.",
+   "start": 51.84,
+   "end": 52.88,
+   "paragraph": 4
+  }
+ ]
+}

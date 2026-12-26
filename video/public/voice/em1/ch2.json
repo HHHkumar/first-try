@@ -1,0 +1,974 @@
+{
+ "chapter": 2,
+ "title": "How the power gets across",
+ "characters": 917,
+ "duration": 62.432653,
+ "words": [
+  {
+   "text": "You",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "already",
+   "start": 0.32,
+   "end": 0.8,
+   "paragraph": 0
+  },
+  {
+   "text": "have",
+   "start": 0.96,
+   "end": 1.12,
+   "paragraph": 0
+  },
+  {
+   "text": "every",
+   "start": 1.2,
+   "end": 1.52,
+   "paragraph": 0
+  },
+  {
+   "text": "idea",
+   "start": 1.6,
+   "end": 1.92,
+   "paragraph": 0
+  },
+  {
+   "text": "you",
+   "start": 2,
+   "end": 2.08,
+   "paragraph": 0
+  },
+  {
+   "text": "need.",
+   "start": 2.16,
+   "end": 2.88,
+   "paragraph": 0
+  },
+  {
+   "text": "A",
+   "start": 2.96,
+   "end": 3.04,
+   "paragraph": 1
+  },
+  {
+   "text": "current",
+   "start": 3.28,
+   "end": 3.52,
+   "paragraph": 1
+  },
+  {
+   "text": "makes",
+   "start": 3.68,
+   "end": 3.92,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 3.96,
+   "end": 4,
+   "paragraph": 1
+  },
+  {
+   "text": "magnetic",
+   "start": 4.08,
+   "end": 4.56,
+   "paragraph": 1
+  },
+  {
+   "text": "field.",
+   "start": 4.64,
+   "end": 5.44,
+   "paragraph": 1
+  },
+  {
+   "text": "And",
+   "start": 5.52,
+   "end": 5.6,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 5.68,
+   "end": 5.76,
+   "paragraph": 1
+  },
+  {
+   "text": "changing",
+   "start": 5.84,
+   "end": 6.24,
+   "paragraph": 1
+  },
+  {
+   "text": "magnetic",
+   "start": 6.28,
+   "end": 6.72,
+   "paragraph": 1
+  },
+  {
+   "text": "field",
+   "start": 6.88,
+   "end": 7.28,
+   "paragraph": 1
+  },
+  {
+   "text": "makes",
+   "start": 7.36,
+   "end": 7.6,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 7.68,
+   "end": 7.76,
+   "paragraph": 1
+  },
+  {
+   "text": "voltage",
+   "start": 7.8,
+   "end": 8.32,
+   "paragraph": 1
+  },
+  {
+   "text": "in",
+   "start": 8.4,
+   "end": 8.64,
+   "paragraph": 1
+  },
+  {
+   "text": "any",
+   "start": 8.72,
+   "end": 8.88,
+   "paragraph": 1
+  },
+  {
+   "text": "coil",
+   "start": 8.96,
+   "end": 9.2,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 9.28,
+   "end": 9.36,
+   "paragraph": 1
+  },
+  {
+   "text": "passes",
+   "start": 9.44,
+   "end": 9.76,
+   "paragraph": 1
+  },
+  {
+   "text": "through.",
+   "start": 9.84,
+   "end": 10.56,
+   "paragraph": 1
+  },
+  {
+   "text": "That",
+   "start": 10.68,
+   "end": 10.8,
+   "paragraph": 1
+  },
+  {
+   "text": "second",
+   "start": 10.88,
+   "end": 11.2,
+   "paragraph": 1
+  },
+  {
+   "text": "idea",
+   "start": 11.28,
+   "end": 11.68,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 11.76,
+   "end": 11.92,
+   "paragraph": 1
+  },
+  {
+   "text": "induction,",
+   "start": 12.04,
+   "end": 12.96,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 13.04,
+   "end": 13.12,
+   "paragraph": 1
+  },
+  {
+   "text": "Michael",
+   "start": 13.2,
+   "end": 13.52,
+   "paragraph": 1
+  },
+  {
+   "text": "Faraday",
+   "start": 13.6,
+   "end": 14.08,
+   "paragraph": 1
+  },
+  {
+   "text": "found",
+   "start": 14.2,
+   "end": 14.32,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 14.4,
+   "end": 14.56,
+   "paragraph": 1
+  },
+  {
+   "text": "in",
+   "start": 14.68,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "eighteen",
+   "start": 14.92,
+   "end": 15.2,
+   "paragraph": 1
+  },
+  {
+   "text": "thirty-one,",
+   "start": 15.24,
+   "end": 16.12,
+   "paragraph": 1
+  },
+  {
+   "text": "with",
+   "start": 16.16,
+   "end": 16.4,
+   "paragraph": 1
+  },
+  {
+   "text": "two",
+   "start": 16.48,
+   "end": 16.56,
+   "paragraph": 1
+  },
+  {
+   "text": "coils",
+   "start": 16.72,
+   "end": 17.12,
+   "paragraph": 1
+  },
+  {
+   "text": "wound",
+   "start": 17.2,
+   "end": 17.52,
+   "paragraph": 1
+  },
+  {
+   "text": "on",
+   "start": 17.64,
+   "end": 17.76,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 17.84,
+   "end": 18,
+   "paragraph": 1
+  },
+  {
+   "text": "iron",
+   "start": 18.08,
+   "end": 18.32,
+   "paragraph": 1
+  },
+  {
+   "text": "ring.",
+   "start": 18.4,
+   "end": 19.2,
+   "paragraph": 1
+  },
+  {
+   "text": "In",
+   "start": 19.24,
+   "end": 19.28,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 19.36,
+   "end": 19.44,
+   "paragraph": 1
+  },
+  {
+   "text": "sense,",
+   "start": 19.64,
+   "end": 20.16,
+   "paragraph": 1
+  },
+  {
+   "text": "he",
+   "start": 20.24,
+   "end": 20.32,
+   "paragraph": 1
+  },
+  {
+   "text": "had",
+   "start": 20.44,
+   "end": 20.56,
+   "paragraph": 1
+  },
+  {
+   "text": "already",
+   "start": 20.8,
+   "end": 21.04,
+   "paragraph": 1
+  },
+  {
+   "text": "built",
+   "start": 21.16,
+   "end": 21.28,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 21.36,
+   "end": 21.52,
+   "paragraph": 1
+  },
+  {
+   "text": "first",
+   "start": 21.64,
+   "end": 21.76,
+   "paragraph": 1
+  },
+  {
+   "text": "transformer.",
+   "start": 21.84,
+   "end": 23.04,
+   "paragraph": 1
+  },
+  {
+   "text": "So",
+   "start": 23.12,
+   "end": 23.2,
+   "paragraph": 2
+  },
+  {
+   "text": "put",
+   "start": 23.36,
+   "end": 23.52,
+   "paragraph": 2
+  },
+  {
+   "text": "alternating",
+   "start": 23.68,
+   "end": 24.08,
+   "paragraph": 2
+  },
+  {
+   "text": "current",
+   "start": 24.16,
+   "end": 24.56,
+   "paragraph": 2
+  },
+  {
+   "text": "in",
+   "start": 24.64,
+   "end": 24.72,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 24.8,
+   "end": 24.88,
+   "paragraph": 2
+  },
+  {
+   "text": "first",
+   "start": 25.04,
+   "end": 25.2,
+   "paragraph": 2
+  },
+  {
+   "text": "coil.",
+   "start": 25.28,
+   "end": 26,
+   "paragraph": 2
+  },
+  {
+   "text": "Engineers",
+   "start": 26.08,
+   "end": 26.64,
+   "paragraph": 2
+  },
+  {
+   "text": "call",
+   "start": 26.72,
+   "end": 26.88,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 27,
+   "end": 27.12,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 27.2,
+   "end": 27.28,
+   "paragraph": 2
+  },
+  {
+   "text": "primary.",
+   "start": 27.52,
+   "end": 28.24,
+   "paragraph": 2
+  },
+  {
+   "text": "Its",
+   "start": 28.36,
+   "end": 28.48,
+   "paragraph": 2
+  },
+  {
+   "text": "field",
+   "start": 28.56,
+   "end": 28.88,
+   "paragraph": 2
+  },
+  {
+   "text": "grows,",
+   "start": 28.96,
+   "end": 29.68,
+   "paragraph": 2
+  },
+  {
+   "text": "shrinks,",
+   "start": 29.76,
+   "end": 30.48,
+   "paragraph": 2
+  },
+  {
+   "text": "turns",
+   "start": 30.6,
+   "end": 30.8,
+   "paragraph": 2
+  },
+  {
+   "text": "over,",
+   "start": 30.88,
+   "end": 31.28,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 31.36,
+   "end": 31.44,
+   "paragraph": 2
+  },
+  {
+   "text": "grows",
+   "start": 31.52,
+   "end": 31.76,
+   "paragraph": 2
+  },
+  {
+   "text": "again,",
+   "start": 31.96,
+   "end": 32.48,
+   "paragraph": 2
+  },
+  {
+   "text": "fifty",
+   "start": 32.52,
+   "end": 32.8,
+   "paragraph": 2
+  },
+  {
+   "text": "times",
+   "start": 32.88,
+   "end": 33.2,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 33.24,
+   "end": 33.28,
+   "paragraph": 2
+  },
+  {
+   "text": "second.",
+   "start": 33.48,
+   "end": 34.16,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 34.24,
+   "end": 34.32,
+   "paragraph": 3
+  },
+  {
+   "text": "iron",
+   "start": 34.4,
+   "end": 34.64,
+   "paragraph": 3
+  },
+  {
+   "text": "ring",
+   "start": 34.72,
+   "end": 34.96,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 35.04,
+   "end": 35.2,
+   "paragraph": 3
+  },
+  {
+   "text": "there",
+   "start": 35.32,
+   "end": 35.44,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 35.52,
+   "end": 35.6,
+   "paragraph": 3
+  },
+  {
+   "text": "carry",
+   "start": 35.68,
+   "end": 35.92,
+   "paragraph": 3
+  },
+  {
+   "text": "that",
+   "start": 36.04,
+   "end": 36.16,
+   "paragraph": 3
+  },
+  {
+   "text": "field.",
+   "start": 36.36,
+   "end": 36.96,
+   "paragraph": 3
+  },
+  {
+   "text": "Magnetism",
+   "start": 37.04,
+   "end": 37.68,
+   "paragraph": 3
+  },
+  {
+   "text": "passes",
+   "start": 37.76,
+   "end": 38.08,
+   "paragraph": 3
+  },
+  {
+   "text": "through",
+   "start": 38.16,
+   "end": 38.32,
+   "paragraph": 3
+  },
+  {
+   "text": "iron",
+   "start": 38.4,
+   "end": 38.64,
+   "paragraph": 3
+  },
+  {
+   "text": "thousands",
+   "start": 38.8,
+   "end": 39.28,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 39.36,
+   "end": 39.44,
+   "paragraph": 3
+  },
+  {
+   "text": "times",
+   "start": 39.52,
+   "end": 39.76,
+   "paragraph": 3
+  },
+  {
+   "text": "more",
+   "start": 39.92,
+   "end": 40.16,
+   "paragraph": 3
+  },
+  {
+   "text": "easily",
+   "start": 40.24,
+   "end": 40.56,
+   "paragraph": 3
+  },
+  {
+   "text": "than",
+   "start": 40.64,
+   "end": 40.8,
+   "paragraph": 3
+  },
+  {
+   "text": "through",
+   "start": 40.88,
+   "end": 41.12,
+   "paragraph": 3
+  },
+  {
+   "text": "air.",
+   "start": 41.28,
+   "end": 41.84,
+   "paragraph": 3
+  },
+  {
+   "text": "So",
+   "start": 41.92,
+   "end": 42,
+   "paragraph": 3
+  },
+  {
+   "text": "almost",
+   "start": 42.24,
+   "end": 42.48,
+   "paragraph": 3
+  },
+  {
+   "text": "all",
+   "start": 42.56,
+   "end": 42.72,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 42.8,
+   "end": 42.88,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 42.96,
+   "end": 43.04,
+   "paragraph": 3
+  },
+  {
+   "text": "goes",
+   "start": 43.2,
+   "end": 43.36,
+   "paragraph": 3
+  },
+  {
+   "text": "round",
+   "start": 43.52,
+   "end": 43.76,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 43.84,
+   "end": 43.88,
+   "paragraph": 3
+  },
+  {
+   "text": "ring,",
+   "start": 43.92,
+   "end": 44.32,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 44.4,
+   "end": 44.48,
+   "paragraph": 3
+  },
+  {
+   "text": "through",
+   "start": 44.56,
+   "end": 44.72,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 44.76,
+   "end": 44.8,
+   "paragraph": 3
+  },
+  {
+   "text": "second",
+   "start": 44.88,
+   "end": 45.2,
+   "paragraph": 3
+  },
+  {
+   "text": "coil,",
+   "start": 45.28,
+   "end": 45.84,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 45.92,
+   "end": 45.96,
+   "paragraph": 3
+  },
+  {
+   "text": "secondary.",
+   "start": 46,
+   "end": 46.76,
+   "paragraph": 3
+  },
+  {
+   "text": "The",
+   "start": 46.96,
+   "end": 47.04,
+   "paragraph": 4
+  },
+  {
+   "text": "secondary",
+   "start": 47.12,
+   "end": 47.68,
+   "paragraph": 4
+  },
+  {
+   "text": "feels",
+   "start": 47.84,
+   "end": 48.08,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 48.16,
+   "end": 48.24,
+   "paragraph": 4
+  },
+  {
+   "text": "field",
+   "start": 48.4,
+   "end": 48.56,
+   "paragraph": 4
+  },
+  {
+   "text": "that",
+   "start": 48.68,
+   "end": 48.8,
+   "paragraph": 4
+  },
+  {
+   "text": "never",
+   "start": 48.96,
+   "end": 49.2,
+   "paragraph": 4
+  },
+  {
+   "text": "stops",
+   "start": 49.36,
+   "end": 49.6,
+   "paragraph": 4
+  },
+  {
+   "text": "changing.",
+   "start": 49.68,
+   "end": 50.56,
+   "paragraph": 4
+  },
+  {
+   "text": "So",
+   "start": 50.6,
+   "end": 50.64,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 50.72,
+   "end": 50.8,
+   "paragraph": 4
+  },
+  {
+   "text": "has",
+   "start": 50.88,
+   "end": 50.96,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 51.04,
+   "end": 51.12,
+   "paragraph": 4
+  },
+  {
+   "text": "voltage,",
+   "start": 51.16,
+   "end": 51.92,
+   "paragraph": 4
+  },
+  {
+   "text": "all",
+   "start": 52.04,
+   "end": 52.16,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 52.24,
+   "end": 52.28,
+   "paragraph": 4
+  },
+  {
+   "text": "time.",
+   "start": 52.32,
+   "end": 53.04,
+   "paragraph": 4
+  },
+  {
+   "text": "The",
+   "start": 53.12,
+   "end": 53.2,
+   "paragraph": 5
+  },
+  {
+   "text": "energy",
+   "start": 53.28,
+   "end": 53.68,
+   "paragraph": 5
+  },
+  {
+   "text": "crosses",
+   "start": 53.84,
+   "end": 54.32,
+   "paragraph": 5
+  },
+  {
+   "text": "as",
+   "start": 54.4,
+   "end": 54.48,
+   "paragraph": 5
+  },
+  {
+   "text": "magnetism.",
+   "start": 54.64,
+   "end": 55.68,
+   "paragraph": 5
+  },
+  {
+   "text": "It",
+   "start": 55.76,
+   "end": 55.84,
+   "paragraph": 5
+  },
+  {
+   "text": "goes",
+   "start": 55.92,
+   "end": 56.16,
+   "paragraph": 5
+  },
+  {
+   "text": "in",
+   "start": 56.24,
+   "end": 56.48,
+   "paragraph": 5
+  },
+  {
+   "text": "as",
+   "start": 56.56,
+   "end": 56.64,
+   "paragraph": 5
+  },
+  {
+   "text": "electricity,",
+   "start": 56.72,
+   "end": 57.76,
+   "paragraph": 5
+  },
+  {
+   "text": "travels",
+   "start": 57.8,
+   "end": 58.24,
+   "paragraph": 5
+  },
+  {
+   "text": "through",
+   "start": 58.32,
+   "end": 58.48,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 58.56,
+   "end": 58.64,
+   "paragraph": 5
+  },
+  {
+   "text": "iron",
+   "start": 58.72,
+   "end": 59.04,
+   "paragraph": 5
+  },
+  {
+   "text": "as",
+   "start": 59.12,
+   "end": 59.2,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 59.28,
+   "end": 59.36,
+   "paragraph": 5
+  },
+  {
+   "text": "field,",
+   "start": 59.56,
+   "end": 60,
+   "paragraph": 5
+  },
+  {
+   "text": "and",
+   "start": 60.12,
+   "end": 60.24,
+   "paragraph": 5
+  },
+  {
+   "text": "comes",
+   "start": 60.32,
+   "end": 60.56,
+   "paragraph": 5
+  },
+  {
+   "text": "out",
+   "start": 60.64,
+   "end": 60.88,
+   "paragraph": 5
+  },
+  {
+   "text": "as",
+   "start": 60.96,
+   "end": 61.04,
+   "paragraph": 5
+  },
+  {
+   "text": "electricity",
+   "start": 61.28,
+   "end": 61.76,
+   "paragraph": 5
+  },
+  {
+   "text": "again.",
+   "start": 61.96,
+   "end": 62.48,
+   "paragraph": 5
+  }
+ ]
+}

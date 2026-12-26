@@ -1,0 +1,763 @@
+1
+00:00:00,667 --> 00:00:02,457
+Here is a small supply.
+
+2
+00:00:02,507 --> 00:00:03,687
+Ten volts.
+
+3
+00:00:03,707 --> 00:00:07,247
+It feeds a resistor, a coil and a capacitor,
+
+4
+00:00:07,267 --> 00:00:08,887
+one after the other.
+
+5
+00:00:08,907 --> 00:00:11,207
+Put a voltmeter across the coil.
+
+6
+00:00:11,227 --> 00:00:14,007
+It reads a hundred and fifty-eight volts.
+
+7
+00:00:14,027 --> 00:00:16,887
+Across the capacitor, a hundred and fifty-eight volts
+
+8
+00:00:16,907 --> 00:00:17,767
+again.
+
+9
+00:00:17,787 --> 00:00:19,767
+From a supply of ten.
+
+10
+00:00:19,787 --> 00:00:23,607
+Now put the meter across the coil and the capacitor together.
+
+11
+00:00:23,627 --> 00:00:25,847
+It reads almost nothing.
+
+12
+00:00:25,867 --> 00:00:27,967
+No energy has been created here,
+
+13
+00:00:27,987 --> 00:00:30,167
+and no law has been broken.
+
+14
+00:00:30,187 --> 00:00:32,327
+But something special is happening,
+
+15
+00:00:32,347 --> 00:00:35,207
+and it happens at only one frequency.
+
+16
+00:00:35,227 --> 00:00:37,327
+It is called resonance.
+
+17
+00:00:37,347 --> 00:00:40,767
+It is how a radio finds one station among many,
+
+18
+00:00:40,787 --> 00:00:44,337
+and it is something power engineers work hard to avoid.
+
+19
+00:00:45,700 --> 00:00:47,890
+Start with something you have felt.
+
+20
+00:00:48,020 --> 00:00:49,530
+Push a child on a swing.
+
+21
+00:00:49,940 --> 00:00:53,050
+Push at random moments, and very little happens.
+
+22
+00:00:53,540 --> 00:00:56,090
+Some pushes help, and some get in the way.
+
+23
+00:00:56,580 --> 00:01:00,360
+But push once every time the swing comes back to you,
+
+24
+00:01:00,380 --> 00:01:02,970
+and even a gentle push is enough.
+
+25
+00:01:03,140 --> 00:01:05,690
+Each one adds a little to the last.
+
+26
+00:01:05,860 --> 00:01:09,680
+Soon the swing is flying high, from pushes no stronger
+
+27
+00:01:09,700 --> 00:01:10,690
+than before.
+
+28
+00:01:10,820 --> 00:01:12,890
+The swing has a rhythm of its own.
+
+29
+00:01:13,220 --> 00:01:17,290
+Match it, and small pushes build into a large motion.
+
+30
+00:01:17,460 --> 00:01:18,970
+That is resonance.
+
+31
+00:01:19,380 --> 00:01:21,050
+Two things make it work.
+
+32
+00:01:21,140 --> 00:01:23,360
+The swing keeps trading energy,
+
+33
+00:01:23,380 --> 00:01:26,570
+between height at the ends and speed at the bottom.
+
+34
+00:01:26,660 --> 00:01:30,610
+And your push only has to replace what is lost to friction.
+
+35
+00:01:30,740 --> 00:01:33,690
+An electric circuit can do exactly the same.
+
+36
+00:01:33,780 --> 00:01:36,890
+All it needs is two places to keep energy.
+
+37
+00:01:38,233 --> 00:01:39,943
+You have met them both.
+
+38
+00:01:40,073 --> 00:01:43,413
+A capacitor keeps energy in the electric field between
+
+39
+00:01:43,433 --> 00:01:44,503
+its plates.
+
+40
+00:01:44,633 --> 00:01:48,783
+A coil keeps it in the magnetic field around its turns.
+
+41
+00:01:48,953 --> 00:01:51,983
+Charge a capacitor, and connect it to a coil.
+
+42
+00:01:52,073 --> 00:01:54,103
+The charge begins to flow.
+
+43
+00:01:54,233 --> 00:01:58,183
+The electric field fades, and the magnetic field grows.
+
+44
+00:01:58,313 --> 00:02:02,453
+When the capacitor is empty, the current is at its greatest,
+
+45
+00:02:02,473 --> 00:02:04,823
+and all the energy is in the coil.
+
+46
+00:02:04,953 --> 00:02:07,743
+But a coil will not let its current stop.
+
+47
+00:02:07,833 --> 00:02:11,173
+It keeps pushing, and charges the capacitor up the other
+
+48
+00:02:11,193 --> 00:02:12,053
+way.
+
+49
+00:02:12,073 --> 00:02:14,693
+Then the whole thing runs in reverse.
+
+50
+00:02:14,713 --> 00:02:18,213
+Back and forth, the energy swings from one field to the
+
+51
+00:02:18,233 --> 00:02:18,893
+other.
+
+52
+00:02:18,913 --> 00:02:21,333
+It is the swing all over again.
+
+53
+00:02:21,353 --> 00:02:23,413
+The capacitor is the height.
+
+54
+00:02:23,433 --> 00:02:25,303
+The coil is the speed.
+
+55
+00:02:25,433 --> 00:02:28,373
+In eighteen fifty-three, William Thomson,
+
+56
+00:02:28,393 --> 00:02:33,253
+later Lord Kelvin, worked out how fast this swinging happens.
+
+57
+00:02:33,273 --> 00:02:36,893
+It depends on only two things: the size of the coil,
+
+58
+00:02:36,913 --> 00:02:38,943
+and the size of the capacitor.
+
+59
+00:02:40,300 --> 00:02:42,130
+Now let us find that rhythm.
+
+60
+00:02:42,460 --> 00:02:46,170
+In an earlier video we drew two lines on one graph.
+
+61
+00:02:46,300 --> 00:02:50,130
+The reactance of a coil climbs as the frequency rises.
+
+62
+00:02:50,220 --> 00:02:52,890
+The reactance of a capacitor falls.
+
+63
+00:02:53,020 --> 00:02:56,720
+At one point they cross, and we said something remarkable
+
+64
+00:02:56,740 --> 00:02:57,570
+happens there.
+
+65
+00:02:57,900 --> 00:02:58,930
+Here it is.
+
+66
+00:02:59,100 --> 00:03:02,800
+Last time, we saw that a coil's voltage arrow points up,
+
+67
+00:03:02,820 --> 00:03:04,770
+and a capacitor's points down.
+
+68
+00:03:05,180 --> 00:03:08,370
+At the crossing, the two reactances are equal.
+
+69
+00:03:08,700 --> 00:03:10,840
+So the two arrows are the same length,
+
+70
+00:03:10,860 --> 00:03:12,210
+in opposite directions.
+
+71
+00:03:12,460 --> 00:03:14,490
+They cancel completely.
+
+72
+00:03:14,620 --> 00:03:17,080
+To find the frequency where that happens,
+
+73
+00:03:17,100 --> 00:03:19,680
+multiply the inductance by the capacitance,
+
+74
+00:03:19,700 --> 00:03:21,170
+and take the square root.
+
+75
+00:03:21,260 --> 00:03:23,170
+Multiply that by two pi.
+
+76
+00:03:23,500 --> 00:03:25,970
+Then divide one by the answer.
+
+77
+00:03:26,060 --> 00:03:28,400
+Try it with a coil of a tenth of a henry,
+
+78
+00:03:28,420 --> 00:03:30,930
+and a capacitor of a hundred microfarads.
+
+79
+00:03:31,260 --> 00:03:35,290
+It comes to about fifty hertz: the frequency of the mains.
+
+80
+00:03:35,420 --> 00:03:37,760
+A bigger coil, or a bigger capacitor,
+
+81
+00:03:37,780 --> 00:03:39,170
+and the rhythm is slower.
+
+82
+00:03:39,500 --> 00:03:41,490
+Smaller ones, and it is faster.
+
+83
+00:03:41,900 --> 00:03:44,640
+It is like a pendulum: the longer the string,
+
+84
+00:03:44,660 --> 00:03:46,130
+the slower the swing.
+
+85
+00:03:47,500 --> 00:03:49,690
+So back to our ten volts.
+
+86
+00:03:49,820 --> 00:03:53,090
+The resistor in that circuit is only two ohms.
+
+87
+00:03:53,180 --> 00:03:57,000
+The coil and the capacitor are about thirty-two ohms each,
+
+88
+00:03:57,020 --> 00:03:59,450
+but at this frequency they cancel.
+
+89
+00:03:59,580 --> 00:04:03,010
+So the supply sees two ohms, and nothing else.
+
+90
+00:04:03,180 --> 00:04:06,770
+Ten volts across two ohms drives five amperes.
+
+91
+00:04:06,860 --> 00:04:09,890
+And that five amperes flows through the coil.
+
+92
+00:04:10,060 --> 00:04:13,960
+Five amperes, through nearly thirty-two ohms of reactance,
+
+93
+00:04:13,980 --> 00:04:16,840
+makes a hundred and fifty-eight volts.
+
+94
+00:04:16,860 --> 00:04:19,970
+The capacitor has the same, pointing the other way.
+
+95
+00:04:20,140 --> 00:04:22,530
+So the large voltages are real.
+
+96
+00:04:22,620 --> 00:04:26,000
+But they are always opposite, and the supply never feels
+
+97
+00:04:26,020 --> 00:04:26,610
+them.
+
+98
+00:04:26,780 --> 00:04:27,930
+And the energy?
+
+99
+00:04:28,060 --> 00:04:30,200
+The supply is not delivering much:
+
+100
+00:04:30,220 --> 00:04:33,450
+just enough to replace the heat lost in the resistor.
+
+101
+00:04:33,580 --> 00:04:37,000
+The rest is the same energy, swinging between the coil
+
+102
+00:04:37,020 --> 00:04:39,880
+and the capacitor, over and over.
+
+103
+00:04:39,900 --> 00:04:42,840
+It is the child on the swing, high in the air,
+
+104
+00:04:42,860 --> 00:04:45,010
+kept there by small pushes.
+
+105
+00:04:46,367 --> 00:04:48,987
+What happens a little way off that frequency?
+
+106
+00:04:49,007 --> 00:04:52,267
+Slowly change the frequency of the supply,
+
+107
+00:04:52,287 --> 00:04:54,517
+and draw the current as you go.
+
+108
+00:04:54,687 --> 00:04:57,717
+Far below resonance, the capacitor blocks it.
+
+109
+00:04:57,807 --> 00:04:59,877
+Far above, the coil does.
+
+110
+00:05:00,207 --> 00:05:03,077
+In between, the current rises to a peak.
+
+111
+00:05:03,487 --> 00:05:06,517
+The shape of that peak depends on the resistance.
+
+112
+00:05:06,607 --> 00:05:09,147
+With a large resistance, it is a low,
+
+113
+00:05:09,167 --> 00:05:10,117
+broad hill.
+
+114
+00:05:10,367 --> 00:05:12,547
+With a small one, it is a tall,
+
+115
+00:05:12,567 --> 00:05:13,877
+narrow spike.
+
+116
+00:05:14,047 --> 00:05:17,067
+Engineers describe the sharpness with a number called
+
+117
+00:05:17,087 --> 00:05:19,397
+the quality factor, or Q.
+
+118
+00:05:19,807 --> 00:05:22,907
+In a series circuit, it is the reactance of the coil at
+
+119
+00:05:22,927 --> 00:05:25,317
+resonance, divided by the resistance.
+
+120
+00:05:25,647 --> 00:05:29,067
+In ours, about thirty-two divided by two.
+
+121
+00:05:29,087 --> 00:05:30,837
+A Q of sixteen.
+
+122
+00:05:31,007 --> 00:05:34,717
+That number also tells you how far the voltage climbs.
+
+123
+00:05:34,847 --> 00:05:37,467
+Sixteen times ten volts, near enough,
+
+124
+00:05:37,487 --> 00:05:39,837
+is the hundred and fifty-eight we measured.
+
+125
+00:05:39,967 --> 00:05:42,867
+A high Q rings like a good bell.
+
+126
+00:05:42,887 --> 00:05:45,957
+A low Q is a bell wrapped in a towel.
+
+127
+00:05:47,333 --> 00:05:50,443
+That sharp peak is what makes radio possible.
+
+128
+00:05:50,773 --> 00:05:53,883
+An aerial picks up every station at once.
+
+129
+00:05:54,213 --> 00:05:57,313
+Hundreds of signals, all tangled together,
+
+130
+00:05:57,333 --> 00:05:59,083
+each at its own frequency.
+
+131
+00:05:59,493 --> 00:06:02,273
+Connect the aerial to a coil and a capacitor,
+
+132
+00:06:02,293 --> 00:06:05,483
+and the circuit answers strongly to only one of them.
+
+133
+00:06:05,813 --> 00:06:07,803
+The one that matches its rhythm.
+
+134
+00:06:08,213 --> 00:06:10,593
+Turn the tuning knob on an old radio,
+
+135
+00:06:10,613 --> 00:06:13,283
+and you are changing the size of a capacitor.
+
+136
+00:06:13,413 --> 00:06:17,483
+The peak slides along, and a different station steps forward.
+
+137
+00:06:17,653 --> 00:06:20,753
+In eighteen eighty-nine, the English physicist Oliver
+
+138
+00:06:20,773 --> 00:06:23,353
+Lodge showed this with two jars,
+
+139
+00:06:23,373 --> 00:06:25,523
+each connected to a loop of wire.
+
+140
+00:06:25,653 --> 00:06:28,473
+A spark in one made a spark in the other,
+
+141
+00:06:28,493 --> 00:06:32,283
+across the room, but only when the two were tuned alike.
+
+142
+00:06:32,693 --> 00:06:36,753
+In eighteen ninety-seven he applied for a patent on tuning.
+
+143
+00:06:36,773 --> 00:06:40,033
+And in nineteen hundred, Guglielmo Marconi was granted
+
+144
+00:06:40,053 --> 00:06:42,793
+his own, famous for its number:
+
+145
+00:06:42,813 --> 00:06:43,803
+four sevens.
+
+146
+00:06:44,213 --> 00:06:48,113
+Today the same idea is at work in a wireless phone charger,
+
+147
+00:06:48,133 --> 00:06:51,883
+where two coils are tuned to work together across a gap.
+
+148
+00:06:53,233 --> 00:06:57,023
+So far the coil and the capacitor have been in line.
+
+149
+00:06:57,153 --> 00:07:01,053
+Put them side by side instead, and resonance turns inside
+
+150
+00:07:01,073 --> 00:07:01,863
+out.
+
+151
+00:07:02,033 --> 00:07:04,173
+Now both have the same voltage,
+
+152
+00:07:04,193 --> 00:07:06,293
+and their currents are opposite.
+
+153
+00:07:06,313 --> 00:07:09,933
+What flows down through one flows up through the other.
+
+154
+00:07:09,953 --> 00:07:12,093
+The current circles between the two,
+
+155
+00:07:12,113 --> 00:07:14,893
+and almost none is needed from the supply.
+
+156
+00:07:14,913 --> 00:07:18,573
+A series circuit at resonance lets the current through.
+
+157
+00:07:18,593 --> 00:07:21,733
+A parallel circuit at resonance blocks it.
+
+158
+00:07:21,753 --> 00:07:24,120
+One is used to select a frequency,
+
+159
+00:07:24,140 --> 00:07:26,173
+and the other to stop one.
+
+160
+00:07:26,193 --> 00:07:28,813
+But resonance is not always welcome.
+
+161
+00:07:28,833 --> 00:07:33,133
+The mains is full of coils, in motors and transformers.
+
+162
+00:07:33,153 --> 00:07:36,373
+Factories add capacitors, for a reason we will come to
+
+163
+00:07:36,393 --> 00:07:37,293
+next time.
+
+164
+00:07:37,313 --> 00:07:40,653
+If the two happen to match a ripple on the supply,
+
+165
+00:07:40,673 --> 00:07:45,373
+that ripple can grow until fuses blow and capacitors fail.
+
+166
+00:07:45,393 --> 00:07:48,813
+So before engineers add a capacitor to a power network,
+
+167
+00:07:48,833 --> 00:07:51,213
+they work out its resonance first.
+
+168
+00:07:51,233 --> 00:07:53,703
+Usually, to stay well away from it.
+
+169
+00:07:55,067 --> 00:07:56,657
+So let's put it together.
+
+170
+00:07:56,987 --> 00:08:00,647
+A coil and a capacitor pass energy back and forth,
+
+171
+00:08:00,667 --> 00:08:02,537
+at a rhythm of their own.
+
+172
+00:08:02,667 --> 00:08:06,327
+At that one frequency, their reactances are equal and
+
+173
+00:08:06,347 --> 00:08:07,057
+opposite.
+
+174
+00:08:07,387 --> 00:08:11,457
+In series, they cancel, and only the resistance is left.
+
+175
+00:08:11,787 --> 00:08:14,097
+The current is at its largest.
+
+176
+00:08:14,187 --> 00:08:17,377
+The voltages across the coil and the capacitor can be
+
+177
+00:08:17,467 --> 00:08:19,057
+many times the supply.
+
+178
+00:08:19,147 --> 00:08:22,497
+They are real, but they point in opposite directions.
+
+179
+00:08:22,587 --> 00:08:25,657
+The smaller the resistance, the sharper the peak.
+
+180
+00:08:25,707 --> 00:08:27,297
+We measure that with Q.
+
+181
+00:08:27,547 --> 00:08:30,247
+And in parallel, it is the other way round:
+
+182
+00:08:30,267 --> 00:08:33,217
+the current from the supply is at its smallest.
+
+183
+00:08:33,307 --> 00:08:35,337
+But we have left something hanging.
+
+184
+00:08:35,387 --> 00:08:38,487
+A current can flow back and forth and deliver nothing
+
+185
+00:08:38,507 --> 00:08:39,297
+at all.
+
+186
+00:08:39,387 --> 00:08:41,447
+So when you pay for electricity,
+
+187
+00:08:41,467 --> 00:08:43,457
+what exactly are you paying for?
+
+188
+00:08:43,627 --> 00:08:47,927
+Next time: power in AC, and why a factory can be charged
+
+189
+00:08:47,947 --> 00:08:50,737
+extra for current it never uses.
+
+190
+00:08:50,827 --> 00:08:54,247
+If this helped you see it, and not just calculate it,
+
+191
+00:08:54,267 --> 00:08:57,377
+please like, share, and subscribe to this channel.

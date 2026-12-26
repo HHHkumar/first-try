@@ -1,0 +1,1022 @@
+{
+ "chapter": 7,
+ "title": "Finding one voice in a crowd",
+ "characters": 937,
+ "duration": 64.365714,
+ "words": [
+  {
+   "text": "That",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "sharp",
+   "start": 0.4,
+   "end": 0.72,
+   "paragraph": 0
+  },
+  {
+   "text": "peak",
+   "start": 0.8,
+   "end": 1.12,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 1.28,
+   "end": 1.36,
+   "paragraph": 0
+  },
+  {
+   "text": "what",
+   "start": 1.44,
+   "end": 1.6,
+   "paragraph": 0
+  },
+  {
+   "text": "makes",
+   "start": 1.68,
+   "end": 1.92,
+   "paragraph": 0
+  },
+  {
+   "text": "radio",
+   "start": 2,
+   "end": 2.32,
+   "paragraph": 0
+  },
+  {
+   "text": "possible.",
+   "start": 2.4,
+   "end": 2.96,
+   "paragraph": 0
+  },
+  {
+   "text": "An",
+   "start": 3.44,
+   "end": 3.6,
+   "paragraph": 1
+  },
+  {
+   "text": "aerial",
+   "start": 3.68,
+   "end": 4.08,
+   "paragraph": 1
+  },
+  {
+   "text": "picks",
+   "start": 4.24,
+   "end": 4.4,
+   "paragraph": 1
+  },
+  {
+   "text": "up",
+   "start": 4.48,
+   "end": 4.72,
+   "paragraph": 1
+  },
+  {
+   "text": "every",
+   "start": 4.8,
+   "end": 5.12,
+   "paragraph": 1
+  },
+  {
+   "text": "station",
+   "start": 5.2,
+   "end": 5.6,
+   "paragraph": 1
+  },
+  {
+   "text": "at",
+   "start": 5.68,
+   "end": 5.84,
+   "paragraph": 1
+  },
+  {
+   "text": "once.",
+   "start": 5.92,
+   "end": 6.4,
+   "paragraph": 1
+  },
+  {
+   "text": "Hundreds",
+   "start": 6.88,
+   "end": 7.36,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 7.4,
+   "end": 7.44,
+   "paragraph": 1
+  },
+  {
+   "text": "signals,",
+   "start": 7.52,
+   "end": 8.16,
+   "paragraph": 1
+  },
+  {
+   "text": "all",
+   "start": 8.24,
+   "end": 8.48,
+   "paragraph": 1
+  },
+  {
+   "text": "tangled",
+   "start": 8.64,
+   "end": 9.04,
+   "paragraph": 1
+  },
+  {
+   "text": "together,",
+   "start": 9.12,
+   "end": 9.92,
+   "paragraph": 1
+  },
+  {
+   "text": "each",
+   "start": 10,
+   "end": 10.24,
+   "paragraph": 1
+  },
+  {
+   "text": "at",
+   "start": 10.32,
+   "end": 10.4,
+   "paragraph": 1
+  },
+  {
+   "text": "its",
+   "start": 10.52,
+   "end": 10.64,
+   "paragraph": 1
+  },
+  {
+   "text": "own",
+   "start": 10.72,
+   "end": 10.88,
+   "paragraph": 1
+  },
+  {
+   "text": "frequency.",
+   "start": 10.96,
+   "end": 11.6,
+   "paragraph": 1
+  },
+  {
+   "text": "Connect",
+   "start": 12.16,
+   "end": 12.4,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 12.48,
+   "end": 12.56,
+   "paragraph": 1
+  },
+  {
+   "text": "aerial",
+   "start": 12.64,
+   "end": 12.96,
+   "paragraph": 1
+  },
+  {
+   "text": "to",
+   "start": 13.04,
+   "end": 13.12,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 13.16,
+   "end": 13.2,
+   "paragraph": 1
+  },
+  {
+   "text": "coil",
+   "start": 13.36,
+   "end": 13.68,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 13.76,
+   "end": 13.84,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 13.867,
+   "end": 13.893,
+   "paragraph": 1
+  },
+  {
+   "text": "capacitor,",
+   "start": 13.92,
+   "end": 14.88,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 14.96,
+   "end": 15.04,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 15.08,
+   "end": 15.12,
+   "paragraph": 1
+  },
+  {
+   "text": "circuit",
+   "start": 15.28,
+   "end": 15.68,
+   "paragraph": 1
+  },
+  {
+   "text": "answers",
+   "start": 15.76,
+   "end": 16.16,
+   "paragraph": 1
+  },
+  {
+   "text": "strongly",
+   "start": 16.24,
+   "end": 16.72,
+   "paragraph": 1
+  },
+  {
+   "text": "to",
+   "start": 16.8,
+   "end": 16.96,
+   "paragraph": 1
+  },
+  {
+   "text": "only",
+   "start": 17.04,
+   "end": 17.28,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 17.44,
+   "end": 17.52,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 17.6,
+   "end": 17.68,
+   "paragraph": 1
+  },
+  {
+   "text": "them.",
+   "start": 17.76,
+   "end": 18,
+   "paragraph": 1
+  },
+  {
+   "text": "The",
+   "start": 18.48,
+   "end": 18.56,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 18.64,
+   "end": 18.88,
+   "paragraph": 1
+  },
+  {
+   "text": "that",
+   "start": 18.96,
+   "end": 19.12,
+   "paragraph": 1
+  },
+  {
+   "text": "matches",
+   "start": 19.2,
+   "end": 19.6,
+   "paragraph": 1
+  },
+  {
+   "text": "its",
+   "start": 19.68,
+   "end": 19.84,
+   "paragraph": 1
+  },
+  {
+   "text": "rhythm.",
+   "start": 19.92,
+   "end": 20.32,
+   "paragraph": 1
+  },
+  {
+   "text": "Turn",
+   "start": 20.88,
+   "end": 21.12,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 21.16,
+   "end": 21.2,
+   "paragraph": 2
+  },
+  {
+   "text": "tuning",
+   "start": 21.28,
+   "end": 21.6,
+   "paragraph": 2
+  },
+  {
+   "text": "knob",
+   "start": 21.68,
+   "end": 21.92,
+   "paragraph": 2
+  },
+  {
+   "text": "on",
+   "start": 21.96,
+   "end": 22,
+   "paragraph": 2
+  },
+  {
+   "text": "an",
+   "start": 22.08,
+   "end": 22.16,
+   "paragraph": 2
+  },
+  {
+   "text": "old",
+   "start": 22.24,
+   "end": 22.4,
+   "paragraph": 2
+  },
+  {
+   "text": "radio,",
+   "start": 22.48,
+   "end": 23.2,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 23.28,
+   "end": 23.36,
+   "paragraph": 2
+  },
+  {
+   "text": "you",
+   "start": 23.44,
+   "end": 23.52,
+   "paragraph": 2
+  },
+  {
+   "text": "are",
+   "start": 23.6,
+   "end": 23.68,
+   "paragraph": 2
+  },
+  {
+   "text": "changing",
+   "start": 23.88,
+   "end": 24.08,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 24.12,
+   "end": 24.16,
+   "paragraph": 2
+  },
+  {
+   "text": "size",
+   "start": 24.32,
+   "end": 24.64,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 24.68,
+   "end": 24.72,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 24.8,
+   "end": 24.84,
+   "paragraph": 2
+  },
+  {
+   "text": "capacitor.",
+   "start": 24.88,
+   "end": 25.8,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 26.08,
+   "end": 26.16,
+   "paragraph": 2
+  },
+  {
+   "text": "peak",
+   "start": 26.24,
+   "end": 26.48,
+   "paragraph": 2
+  },
+  {
+   "text": "slides",
+   "start": 26.64,
+   "end": 27.04,
+   "paragraph": 2
+  },
+  {
+   "text": "along,",
+   "start": 27.24,
+   "end": 27.68,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 27.72,
+   "end": 27.76,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 27.84,
+   "end": 27.92,
+   "paragraph": 2
+  },
+  {
+   "text": "different",
+   "start": 28,
+   "end": 28.32,
+   "paragraph": 2
+  },
+  {
+   "text": "station",
+   "start": 28.4,
+   "end": 28.8,
+   "paragraph": 2
+  },
+  {
+   "text": "steps",
+   "start": 28.88,
+   "end": 29.2,
+   "paragraph": 2
+  },
+  {
+   "text": "forward.",
+   "start": 29.28,
+   "end": 30,
+   "paragraph": 2
+  },
+  {
+   "text": "In",
+   "start": 30.32,
+   "end": 30.48,
+   "paragraph": 3
+  },
+  {
+   "text": "eighteen",
+   "start": 30.56,
+   "end": 30.88,
+   "paragraph": 3
+  },
+  {
+   "text": "eighty-nine,",
+   "start": 30.96,
+   "end": 31.76,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 31.84,
+   "end": 31.92,
+   "paragraph": 3
+  },
+  {
+   "text": "English",
+   "start": 32,
+   "end": 32.24,
+   "paragraph": 3
+  },
+  {
+   "text": "physicist",
+   "start": 32.32,
+   "end": 32.88,
+   "paragraph": 3
+  },
+  {
+   "text": "Oliver",
+   "start": 33.04,
+   "end": 33.36,
+   "paragraph": 3
+  },
+  {
+   "text": "Lodge",
+   "start": 33.44,
+   "end": 33.84,
+   "paragraph": 3
+  },
+  {
+   "text": "showed",
+   "start": 34,
+   "end": 34.24,
+   "paragraph": 3
+  },
+  {
+   "text": "this",
+   "start": 34.32,
+   "end": 34.48,
+   "paragraph": 3
+  },
+  {
+   "text": "with",
+   "start": 34.56,
+   "end": 34.72,
+   "paragraph": 3
+  },
+  {
+   "text": "two",
+   "start": 34.8,
+   "end": 34.96,
+   "paragraph": 3
+  },
+  {
+   "text": "jars,",
+   "start": 35.12,
+   "end": 35.92,
+   "paragraph": 3
+  },
+  {
+   "text": "each",
+   "start": 36.04,
+   "end": 36.16,
+   "paragraph": 3
+  },
+  {
+   "text": "connected",
+   "start": 36.24,
+   "end": 36.64,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 36.72,
+   "end": 36.8,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 36.84,
+   "end": 36.88,
+   "paragraph": 3
+  },
+  {
+   "text": "loop",
+   "start": 36.96,
+   "end": 37.2,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 37.24,
+   "end": 37.28,
+   "paragraph": 3
+  },
+  {
+   "text": "wire.",
+   "start": 37.36,
+   "end": 38.04,
+   "paragraph": 3
+  },
+  {
+   "text": "A",
+   "start": 38.32,
+   "end": 38.4,
+   "paragraph": 3
+  },
+  {
+   "text": "spark",
+   "start": 38.48,
+   "end": 38.8,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 38.88,
+   "end": 39.04,
+   "paragraph": 3
+  },
+  {
+   "text": "one",
+   "start": 39.12,
+   "end": 39.36,
+   "paragraph": 3
+  },
+  {
+   "text": "made",
+   "start": 39.52,
+   "end": 39.68,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 39.72,
+   "end": 39.76,
+   "paragraph": 3
+  },
+  {
+   "text": "spark",
+   "start": 39.84,
+   "end": 40.16,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 40.24,
+   "end": 40.32,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 40.4,
+   "end": 40.48,
+   "paragraph": 3
+  },
+  {
+   "text": "other,",
+   "start": 40.56,
+   "end": 41.04,
+   "paragraph": 3
+  },
+  {
+   "text": "across",
+   "start": 41.16,
+   "end": 41.52,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 41.6,
+   "end": 41.68,
+   "paragraph": 3
+  },
+  {
+   "text": "room,",
+   "start": 41.76,
+   "end": 42.48,
+   "paragraph": 3
+  },
+  {
+   "text": "but",
+   "start": 42.6,
+   "end": 42.72,
+   "paragraph": 3
+  },
+  {
+   "text": "only",
+   "start": 42.8,
+   "end": 43.12,
+   "paragraph": 3
+  },
+  {
+   "text": "when",
+   "start": 43.2,
+   "end": 43.28,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 43.36,
+   "end": 43.44,
+   "paragraph": 3
+  },
+  {
+   "text": "two",
+   "start": 43.52,
+   "end": 43.68,
+   "paragraph": 3
+  },
+  {
+   "text": "were",
+   "start": 43.8,
+   "end": 43.92,
+   "paragraph": 3
+  },
+  {
+   "text": "tuned",
+   "start": 43.96,
+   "end": 44.24,
+   "paragraph": 3
+  },
+  {
+   "text": "alike.",
+   "start": 44.36,
+   "end": 44.8,
+   "paragraph": 3
+  },
+  {
+   "text": "In",
+   "start": 45.36,
+   "end": 45.52,
+   "paragraph": 3
+  },
+  {
+   "text": "eighteen",
+   "start": 45.6,
+   "end": 45.84,
+   "paragraph": 3
+  },
+  {
+   "text": "ninety-seven",
+   "start": 45.92,
+   "end": 46.56,
+   "paragraph": 3
+  },
+  {
+   "text": "he",
+   "start": 46.88,
+   "end": 47.04,
+   "paragraph": 3
+  },
+  {
+   "text": "applied",
+   "start": 47.12,
+   "end": 47.44,
+   "paragraph": 3
+  },
+  {
+   "text": "for",
+   "start": 47.52,
+   "end": 47.6,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 47.68,
+   "end": 47.76,
+   "paragraph": 3
+  },
+  {
+   "text": "patent",
+   "start": 47.84,
+   "end": 48.24,
+   "paragraph": 3
+  },
+  {
+   "text": "on",
+   "start": 48.32,
+   "end": 48.4,
+   "paragraph": 3
+  },
+  {
+   "text": "tuning.",
+   "start": 48.48,
+   "end": 49.36,
+   "paragraph": 3
+  },
+  {
+   "text": "And",
+   "start": 49.44,
+   "end": 49.52,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 49.56,
+   "end": 49.6,
+   "paragraph": 3
+  },
+  {
+   "text": "nineteen",
+   "start": 49.68,
+   "end": 50,
+   "paragraph": 3
+  },
+  {
+   "text": "hundred,",
+   "start": 50.08,
+   "end": 50.8,
+   "paragraph": 3
+  },
+  {
+   "text": "Guglielmo",
+   "start": 50.88,
+   "end": 51.36,
+   "paragraph": 3
+  },
+  {
+   "text": "Marconi",
+   "start": 51.44,
+   "end": 52.08,
+   "paragraph": 3
+  },
+  {
+   "text": "was",
+   "start": 52.16,
+   "end": 52.24,
+   "paragraph": 3
+  },
+  {
+   "text": "granted",
+   "start": 52.32,
+   "end": 52.64,
+   "paragraph": 3
+  },
+  {
+   "text": "his",
+   "start": 52.72,
+   "end": 52.88,
+   "paragraph": 3
+  },
+  {
+   "text": "own,",
+   "start": 52.96,
+   "end": 53.6,
+   "paragraph": 3
+  },
+  {
+   "text": "famous",
+   "start": 53.68,
+   "end": 54.08,
+   "paragraph": 3
+  },
+  {
+   "text": "for",
+   "start": 54.16,
+   "end": 54.24,
+   "paragraph": 3
+  },
+  {
+   "text": "its",
+   "start": 54.32,
+   "end": 54.4,
+   "paragraph": 3
+  },
+  {
+   "text": "number:",
+   "start": 54.48,
+   "end": 55.36,
+   "paragraph": 3
+  },
+  {
+   "text": "four",
+   "start": 55.48,
+   "end": 55.6,
+   "paragraph": 3
+  },
+  {
+   "text": "sevens.",
+   "start": 55.76,
+   "end": 56.32,
+   "paragraph": 3
+  },
+  {
+   "text": "Today",
+   "start": 56.88,
+   "end": 57.2,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 57.36,
+   "end": 57.52,
+   "paragraph": 4
+  },
+  {
+   "text": "same",
+   "start": 57.6,
+   "end": 57.84,
+   "paragraph": 4
+  },
+  {
+   "text": "idea",
+   "start": 57.92,
+   "end": 58.24,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 58.32,
+   "end": 58.4,
+   "paragraph": 4
+  },
+  {
+   "text": "at",
+   "start": 58.48,
+   "end": 58.56,
+   "paragraph": 4
+  },
+  {
+   "text": "work",
+   "start": 58.64,
+   "end": 58.88,
+   "paragraph": 4
+  },
+  {
+   "text": "in",
+   "start": 58.96,
+   "end": 59.04,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 59.08,
+   "end": 59.12,
+   "paragraph": 4
+  },
+  {
+   "text": "wireless",
+   "start": 59.2,
+   "end": 59.6,
+   "paragraph": 4
+  },
+  {
+   "text": "phone",
+   "start": 59.68,
+   "end": 59.92,
+   "paragraph": 4
+  },
+  {
+   "text": "charger,",
+   "start": 60,
+   "end": 60.72,
+   "paragraph": 4
+  },
+  {
+   "text": "where",
+   "start": 60.8,
+   "end": 60.96,
+   "paragraph": 4
+  },
+  {
+   "text": "two",
+   "start": 61.04,
+   "end": 61.2,
+   "paragraph": 4
+  },
+  {
+   "text": "coils",
+   "start": 61.28,
+   "end": 61.68,
+   "paragraph": 4
+  },
+  {
+   "text": "are",
+   "start": 61.76,
+   "end": 61.84,
+   "paragraph": 4
+  },
+  {
+   "text": "tuned",
+   "start": 61.92,
+   "end": 62.24,
+   "paragraph": 4
+  },
+  {
+   "text": "to",
+   "start": 62.28,
+   "end": 62.32,
+   "paragraph": 4
+  },
+  {
+   "text": "work",
+   "start": 62.4,
+   "end": 62.64,
+   "paragraph": 4
+  },
+  {
+   "text": "together",
+   "start": 62.72,
+   "end": 63.12,
+   "paragraph": 4
+  },
+  {
+   "text": "across",
+   "start": 63.28,
+   "end": 63.6,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 63.68,
+   "end": 63.76,
+   "paragraph": 4
+  },
+  {
+   "text": "gap.",
+   "start": 63.84,
+   "end": 64.4,
+   "paragraph": 4
+  }
+ ]
+}

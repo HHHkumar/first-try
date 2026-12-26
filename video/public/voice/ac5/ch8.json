@@ -1,0 +1,920 @@
+{
+ "chapter": 8,
+ "title": "Measuring what matters",
+ "characters": 868,
+ "duration": 60.682449,
+ "words": [
+  {
+   "text": "So",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "how",
+   "start": 0.56,
+   "end": 0.72,
+   "paragraph": 0
+  },
+  {
+   "text": "does",
+   "start": 0.8,
+   "end": 0.96,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 1,
+   "end": 1.04,
+   "paragraph": 0
+  },
+  {
+   "text": "meter",
+   "start": 1.12,
+   "end": 1.44,
+   "paragraph": 0
+  },
+  {
+   "text": "tell",
+   "start": 1.52,
+   "end": 1.68,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 1.76,
+   "end": 1.84,
+   "paragraph": 0
+  },
+  {
+   "text": "working",
+   "start": 1.92,
+   "end": 2.24,
+   "paragraph": 0
+  },
+  {
+   "text": "current",
+   "start": 2.32,
+   "end": 2.64,
+   "paragraph": 0
+  },
+  {
+   "text": "from",
+   "start": 2.72,
+   "end": 2.8,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 2.88,
+   "end": 2.96,
+   "paragraph": 0
+  },
+  {
+   "text": "idle",
+   "start": 3.04,
+   "end": 3.36,
+   "paragraph": 0
+  },
+  {
+   "text": "one?",
+   "start": 3.48,
+   "end": 3.68,
+   "paragraph": 0
+  },
+  {
+   "text": "An",
+   "start": 4.16,
+   "end": 4.32,
+   "paragraph": 1
+  },
+  {
+   "text": "old",
+   "start": 4.48,
+   "end": 4.64,
+   "paragraph": 1
+  },
+  {
+   "text": "electricity",
+   "start": 4.72,
+   "end": 5.28,
+   "paragraph": 1
+  },
+  {
+   "text": "meter",
+   "start": 5.36,
+   "end": 5.76,
+   "paragraph": 1
+  },
+  {
+   "text": "does",
+   "start": 5.84,
+   "end": 6,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 6.08,
+   "end": 6.16,
+   "paragraph": 1
+  },
+  {
+   "text": "beautifully.",
+   "start": 6.32,
+   "end": 7.2,
+   "paragraph": 1
+  },
+  {
+   "text": "It",
+   "start": 7.44,
+   "end": 7.6,
+   "paragraph": 1
+  },
+  {
+   "text": "has",
+   "start": 7.68,
+   "end": 7.92,
+   "paragraph": 1
+  },
+  {
+   "text": "two",
+   "start": 8,
+   "end": 8.08,
+   "paragraph": 1
+  },
+  {
+   "text": "coils,",
+   "start": 8.16,
+   "end": 9.04,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 9.12,
+   "end": 9.28,
+   "paragraph": 1
+  },
+  {
+   "text": "for",
+   "start": 9.36,
+   "end": 9.44,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 9.48,
+   "end": 9.52,
+   "paragraph": 1
+  },
+  {
+   "text": "voltage",
+   "start": 9.6,
+   "end": 10.16,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 10.32,
+   "end": 10.56,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 10.72,
+   "end": 10.8,
+   "paragraph": 1
+  },
+  {
+   "text": "for",
+   "start": 10.88,
+   "end": 10.96,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 11.04,
+   "end": 11.08,
+   "paragraph": 1
+  },
+  {
+   "text": "current.",
+   "start": 11.12,
+   "end": 11.8,
+   "paragraph": 1
+  },
+  {
+   "text": "Together",
+   "start": 12.08,
+   "end": 12.56,
+   "paragraph": 1
+  },
+  {
+   "text": "they",
+   "start": 12.72,
+   "end": 12.88,
+   "paragraph": 1
+  },
+  {
+   "text": "push",
+   "start": 12.96,
+   "end": 13.2,
+   "paragraph": 1
+  },
+  {
+   "text": "on",
+   "start": 13.28,
+   "end": 13.36,
+   "paragraph": 1
+  },
+  {
+   "text": "an",
+   "start": 13.44,
+   "end": 13.52,
+   "paragraph": 1
+  },
+  {
+   "text": "aluminium",
+   "start": 13.6,
+   "end": 14.08,
+   "paragraph": 1
+  },
+  {
+   "text": "disc.",
+   "start": 14.16,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "The",
+   "start": 15.04,
+   "end": 15.12,
+   "paragraph": 1
+  },
+  {
+   "text": "push",
+   "start": 15.2,
+   "end": 15.52,
+   "paragraph": 1
+  },
+  {
+   "text": "depends",
+   "start": 15.6,
+   "end": 16,
+   "paragraph": 1
+  },
+  {
+   "text": "on",
+   "start": 16.08,
+   "end": 16.16,
+   "paragraph": 1
+  },
+  {
+   "text": "both",
+   "start": 16.24,
+   "end": 16.48,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 16.52,
+   "end": 16.56,
+   "paragraph": 1
+  },
+  {
+   "text": "them,",
+   "start": 16.64,
+   "end": 17.2,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 17.28,
+   "end": 17.52,
+   "paragraph": 1
+  },
+  {
+   "text": "on",
+   "start": 17.6,
+   "end": 17.68,
+   "paragraph": 1
+  },
+  {
+   "text": "how",
+   "start": 17.84,
+   "end": 18.08,
+   "paragraph": 1
+  },
+  {
+   "text": "well",
+   "start": 18.16,
+   "end": 18.4,
+   "paragraph": 1
+  },
+  {
+   "text": "they",
+   "start": 18.48,
+   "end": 18.56,
+   "paragraph": 1
+  },
+  {
+   "text": "keep",
+   "start": 18.64,
+   "end": 18.8,
+   "paragraph": 1
+  },
+  {
+   "text": "step.",
+   "start": 18.88,
+   "end": 19.28,
+   "paragraph": 1
+  },
+  {
+   "text": "In",
+   "start": 19.84,
+   "end": 20,
+   "paragraph": 2
+  },
+  {
+   "text": "step,",
+   "start": 20.08,
+   "end": 20.64,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 20.72,
+   "end": 20.8,
+   "paragraph": 2
+  },
+  {
+   "text": "disc",
+   "start": 20.88,
+   "end": 21.12,
+   "paragraph": 2
+  },
+  {
+   "text": "spins.",
+   "start": 21.28,
+   "end": 22.08,
+   "paragraph": 2
+  },
+  {
+   "text": "A",
+   "start": 22.32,
+   "end": 22.4,
+   "paragraph": 2
+  },
+  {
+   "text": "quarter",
+   "start": 22.48,
+   "end": 22.8,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 22.88,
+   "end": 22.96,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 23,
+   "end": 23.04,
+   "paragraph": 2
+  },
+  {
+   "text": "cycle",
+   "start": 23.12,
+   "end": 23.36,
+   "paragraph": 2
+  },
+  {
+   "text": "apart,",
+   "start": 23.44,
+   "end": 24.08,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 24.12,
+   "end": 24.16,
+   "paragraph": 2
+  },
+  {
+   "text": "pushes",
+   "start": 24.24,
+   "end": 24.64,
+   "paragraph": 2
+  },
+  {
+   "text": "cancel,",
+   "start": 24.92,
+   "end": 25.52,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 25.6,
+   "end": 25.68,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 25.72,
+   "end": 25.76,
+   "paragraph": 2
+  },
+  {
+   "text": "disc",
+   "start": 25.84,
+   "end": 26.16,
+   "paragraph": 2
+  },
+  {
+   "text": "stands",
+   "start": 26.24,
+   "end": 26.64,
+   "paragraph": 2
+  },
+  {
+   "text": "still,",
+   "start": 26.8,
+   "end": 27.36,
+   "paragraph": 2
+  },
+  {
+   "text": "however",
+   "start": 27.44,
+   "end": 27.92,
+   "paragraph": 2
+  },
+  {
+   "text": "large",
+   "start": 28,
+   "end": 28.32,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 28.36,
+   "end": 28.4,
+   "paragraph": 2
+  },
+  {
+   "text": "current",
+   "start": 28.48,
+   "end": 28.72,
+   "paragraph": 2
+  },
+  {
+   "text": "may",
+   "start": 28.8,
+   "end": 28.96,
+   "paragraph": 2
+  },
+  {
+   "text": "be.",
+   "start": 29.04,
+   "end": 29.28,
+   "paragraph": 2
+  },
+  {
+   "text": "Meters",
+   "start": 29.84,
+   "end": 30.24,
+   "paragraph": 3
+  },
+  {
+   "text": "that",
+   "start": 30.32,
+   "end": 30.4,
+   "paragraph": 3
+  },
+  {
+   "text": "recorded",
+   "start": 30.6,
+   "end": 30.96,
+   "paragraph": 3
+  },
+  {
+   "text": "true",
+   "start": 31.04,
+   "end": 31.28,
+   "paragraph": 3
+  },
+  {
+   "text": "energy,",
+   "start": 31.36,
+   "end": 31.92,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 32,
+   "end": 32.08,
+   "paragraph": 3
+  },
+  {
+   "text": "not",
+   "start": 32.16,
+   "end": 32.24,
+   "paragraph": 3
+  },
+  {
+   "text": "just",
+   "start": 32.32,
+   "end": 32.56,
+   "paragraph": 3
+  },
+  {
+   "text": "current,",
+   "start": 32.64,
+   "end": 33.2,
+   "paragraph": 3
+  },
+  {
+   "text": "appeared",
+   "start": 33.44,
+   "end": 33.68,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 33.76,
+   "end": 33.92,
+   "paragraph": 3
+  },
+  {
+   "text": "eighteen",
+   "start": 34.04,
+   "end": 34.24,
+   "paragraph": 3
+  },
+  {
+   "text": "eighty-nine.",
+   "start": 34.4,
+   "end": 35.44,
+   "paragraph": 3
+  },
+  {
+   "text": "Ottó",
+   "start": 35.48,
+   "end": 35.76,
+   "paragraph": 3
+  },
+  {
+   "text": "Bláthy's",
+   "start": 35.84,
+   "end": 36.4,
+   "paragraph": 3
+  },
+  {
+   "text": "came",
+   "start": 36.48,
+   "end": 36.64,
+   "paragraph": 3
+  },
+  {
+   "text": "from",
+   "start": 36.72,
+   "end": 36.88,
+   "paragraph": 3
+  },
+  {
+   "text": "Hungary,",
+   "start": 36.96,
+   "end": 37.68,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 37.76,
+   "end": 37.92,
+   "paragraph": 3
+  },
+  {
+   "text": "Elihu",
+   "start": 38,
+   "end": 38.32,
+   "paragraph": 3
+  },
+  {
+   "text": "Thomson's",
+   "start": 38.4,
+   "end": 39.04,
+   "paragraph": 3
+  },
+  {
+   "text": "from",
+   "start": 39.12,
+   "end": 39.28,
+   "paragraph": 3
+  },
+  {
+   "text": "America.",
+   "start": 39.36,
+   "end": 39.92,
+   "paragraph": 3
+  },
+  {
+   "text": "Now",
+   "start": 40.48,
+   "end": 40.72,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 40.8,
+   "end": 40.88,
+   "paragraph": 3
+  },
+  {
+   "text": "customer",
+   "start": 41.12,
+   "end": 41.36,
+   "paragraph": 3
+  },
+  {
+   "text": "could",
+   "start": 41.44,
+   "end": 41.52,
+   "paragraph": 3
+  },
+  {
+   "text": "be",
+   "start": 41.6,
+   "end": 41.68,
+   "paragraph": 3
+  },
+  {
+   "text": "billed",
+   "start": 41.76,
+   "end": 42,
+   "paragraph": 3
+  },
+  {
+   "text": "fairly",
+   "start": 42.16,
+   "end": 42.64,
+   "paragraph": 3
+  },
+  {
+   "text": "on",
+   "start": 42.72,
+   "end": 42.88,
+   "paragraph": 3
+  },
+  {
+   "text": "alternating",
+   "start": 42.96,
+   "end": 43.44,
+   "paragraph": 3
+  },
+  {
+   "text": "current.",
+   "start": 43.52,
+   "end": 44.16,
+   "paragraph": 3
+  },
+  {
+   "text": "A",
+   "start": 44.4,
+   "end": 44.48,
+   "paragraph": 4
+  },
+  {
+   "text": "modern",
+   "start": 44.56,
+   "end": 44.88,
+   "paragraph": 4
+  },
+  {
+   "text": "electronic",
+   "start": 44.96,
+   "end": 45.44,
+   "paragraph": 4
+  },
+  {
+   "text": "meter",
+   "start": 45.52,
+   "end": 45.84,
+   "paragraph": 4
+  },
+  {
+   "text": "does",
+   "start": 45.92,
+   "end": 46.08,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 46.16,
+   "end": 46.24,
+   "paragraph": 4
+  },
+  {
+   "text": "same",
+   "start": 46.4,
+   "end": 46.64,
+   "paragraph": 4
+  },
+  {
+   "text": "sum",
+   "start": 46.72,
+   "end": 46.96,
+   "paragraph": 4
+  },
+  {
+   "text": "with",
+   "start": 47.04,
+   "end": 47.2,
+   "paragraph": 4
+  },
+  {
+   "text": "numbers.",
+   "start": 47.28,
+   "end": 48.04,
+   "paragraph": 4
+  },
+  {
+   "text": "It",
+   "start": 48.24,
+   "end": 48.4,
+   "paragraph": 4
+  },
+  {
+   "text": "measures",
+   "start": 48.48,
+   "end": 48.8,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 48.88,
+   "end": 48.96,
+   "paragraph": 4
+  },
+  {
+   "text": "voltage",
+   "start": 49.04,
+   "end": 49.52,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 49.6,
+   "end": 49.68,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 49.72,
+   "end": 49.76,
+   "paragraph": 4
+  },
+  {
+   "text": "current",
+   "start": 49.84,
+   "end": 50.16,
+   "paragraph": 4
+  },
+  {
+   "text": "thousands",
+   "start": 50.4,
+   "end": 50.88,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 50.92,
+   "end": 50.96,
+   "paragraph": 4
+  },
+  {
+   "text": "times",
+   "start": 51.04,
+   "end": 51.28,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 51.36,
+   "end": 51.4,
+   "paragraph": 4
+  },
+  {
+   "text": "second,",
+   "start": 51.44,
+   "end": 52.16,
+   "paragraph": 4
+  },
+  {
+   "text": "multiplies",
+   "start": 52.24,
+   "end": 52.88,
+   "paragraph": 4
+  },
+  {
+   "text": "each",
+   "start": 52.96,
+   "end": 53.2,
+   "paragraph": 4
+  },
+  {
+   "text": "pair,",
+   "start": 53.28,
+   "end": 53.76,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 53.84,
+   "end": 53.92,
+   "paragraph": 4
+  },
+  {
+   "text": "adds",
+   "start": 54,
+   "end": 54.24,
+   "paragraph": 4
+  },
+  {
+   "text": "them",
+   "start": 54.32,
+   "end": 54.56,
+   "paragraph": 4
+  },
+  {
+   "text": "all",
+   "start": 54.64,
+   "end": 54.72,
+   "paragraph": 4
+  },
+  {
+   "text": "up.",
+   "start": 54.8,
+   "end": 55.44,
+   "paragraph": 4
+  },
+  {
+   "text": "Hills,",
+   "start": 55.84,
+   "end": 56.52,
+   "paragraph": 4
+  },
+  {
+   "text": "less",
+   "start": 56.72,
+   "end": 56.96,
+   "paragraph": 4
+  },
+  {
+   "text": "valleys.",
+   "start": 57.04,
+   "end": 57.6,
+   "paragraph": 4
+  },
+  {
+   "text": "The",
+   "start": 58,
+   "end": 58.08,
+   "paragraph": 4
+  },
+  {
+   "text": "very",
+   "start": 58.32,
+   "end": 58.56,
+   "paragraph": 4
+  },
+  {
+   "text": "same",
+   "start": 58.64,
+   "end": 58.88,
+   "paragraph": 4
+  },
+  {
+   "text": "landscape",
+   "start": 58.96,
+   "end": 59.52,
+   "paragraph": 4
+  },
+  {
+   "text": "we",
+   "start": 59.6,
+   "end": 59.68,
+   "paragraph": 4
+  },
+  {
+   "text": "started",
+   "start": 59.76,
+   "end": 60.16,
+   "paragraph": 4
+  },
+  {
+   "text": "with.",
+   "start": 60.32,
+   "end": 60.72,
+   "paragraph": 4
+  }
+ ]
+}

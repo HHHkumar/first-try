@@ -1,0 +1,830 @@
+{
+ "chapter": 2,
+ "title": "Three loops on one shaft",
+ "characters": 733,
+ "duration": 50.99102,
+ "words": [
+  {
+   "text": "Go",
+   "start": 0,
+   "end": 0.24,
+   "paragraph": 0
+  },
+  {
+   "text": "back",
+   "start": 0.36,
+   "end": 0.48,
+   "paragraph": 0
+  },
+  {
+   "text": "to",
+   "start": 0.52,
+   "end": 0.56,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 0.6,
+   "end": 0.64,
+   "paragraph": 0
+  },
+  {
+   "text": "generator.",
+   "start": 0.72,
+   "end": 1.76,
+   "paragraph": 0
+  },
+  {
+   "text": "One",
+   "start": 1.84,
+   "end": 2,
+   "paragraph": 0
+  },
+  {
+   "text": "loop,",
+   "start": 2.08,
+   "end": 2.72,
+   "paragraph": 0
+  },
+  {
+   "text": "turning",
+   "start": 2.84,
+   "end": 3.04,
+   "paragraph": 0
+  },
+  {
+   "text": "in",
+   "start": 3.08,
+   "end": 3.12,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 3.16,
+   "end": 3.2,
+   "paragraph": 0
+  },
+  {
+   "text": "magnetic",
+   "start": 3.28,
+   "end": 3.76,
+   "paragraph": 0
+  },
+  {
+   "text": "field,",
+   "start": 3.84,
+   "end": 4.32,
+   "paragraph": 0
+  },
+  {
+   "text": "gives",
+   "start": 4.4,
+   "end": 4.72,
+   "paragraph": 0
+  },
+  {
+   "text": "one",
+   "start": 4.8,
+   "end": 4.96,
+   "paragraph": 0
+  },
+  {
+   "text": "wave.",
+   "start": 5.04,
+   "end": 5.92,
+   "paragraph": 0
+  },
+  {
+   "text": "But",
+   "start": 5.96,
+   "end": 6,
+   "paragraph": 1
+  },
+  {
+   "text": "look",
+   "start": 6.4,
+   "end": 6.56,
+   "paragraph": 1
+  },
+  {
+   "text": "how",
+   "start": 6.64,
+   "end": 6.8,
+   "paragraph": 1
+  },
+  {
+   "text": "much",
+   "start": 6.88,
+   "end": 7.12,
+   "paragraph": 1
+  },
+  {
+   "text": "empty",
+   "start": 7.28,
+   "end": 7.44,
+   "paragraph": 1
+  },
+  {
+   "text": "space",
+   "start": 7.6,
+   "end": 8,
+   "paragraph": 1
+  },
+  {
+   "text": "there",
+   "start": 8.08,
+   "end": 8.16,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 8.24,
+   "end": 8.32,
+   "paragraph": 1
+  },
+  {
+   "text": "around",
+   "start": 8.44,
+   "end": 8.56,
+   "paragraph": 1
+  },
+  {
+   "text": "that",
+   "start": 8.64,
+   "end": 8.72,
+   "paragraph": 1
+  },
+  {
+   "text": "loop.",
+   "start": 8.8,
+   "end": 9.6,
+   "paragraph": 1
+  },
+  {
+   "text": "So",
+   "start": 9.68,
+   "end": 9.84,
+   "paragraph": 1
+  },
+  {
+   "text": "add",
+   "start": 10.08,
+   "end": 10.16,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 10.24,
+   "end": 10.4,
+   "paragraph": 1
+  },
+  {
+   "text": "second",
+   "start": 10.56,
+   "end": 10.72,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 10.8,
+   "end": 10.96,
+   "paragraph": 1
+  },
+  {
+   "text": "on",
+   "start": 11.04,
+   "end": 11.12,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 11.2,
+   "end": 11.28,
+   "paragraph": 1
+  },
+  {
+   "text": "same",
+   "start": 11.36,
+   "end": 11.6,
+   "paragraph": 1
+  },
+  {
+   "text": "shaft,",
+   "start": 11.68,
+   "end": 12.32,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 12.4,
+   "end": 12.48,
+   "paragraph": 1
+  },
+  {
+   "text": "third",
+   "start": 12.56,
+   "end": 12.72,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 12.8,
+   "end": 12.88,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 12.92,
+   "end": 12.96,
+   "paragraph": 1
+  },
+  {
+   "text": "turn",
+   "start": 13.04,
+   "end": 13.28,
+   "paragraph": 1
+  },
+  {
+   "text": "behind",
+   "start": 13.36,
+   "end": 13.6,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 13.68,
+   "end": 13.76,
+   "paragraph": 1
+  },
+  {
+   "text": "first.",
+   "start": 13.96,
+   "end": 14.64,
+   "paragraph": 1
+  },
+  {
+   "text": "And",
+   "start": 14.72,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 14.88,
+   "end": 14.96,
+   "paragraph": 1
+  },
+  {
+   "text": "third,",
+   "start": 15.12,
+   "end": 15.68,
+   "paragraph": 1
+  },
+  {
+   "text": "another",
+   "start": 15.92,
+   "end": 16.16,
+   "paragraph": 1
+  },
+  {
+   "text": "third",
+   "start": 16.24,
+   "end": 16.32,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 16.4,
+   "end": 16.48,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 16.52,
+   "end": 16.56,
+   "paragraph": 1
+  },
+  {
+   "text": "turn",
+   "start": 16.68,
+   "end": 16.8,
+   "paragraph": 1
+  },
+  {
+   "text": "behind",
+   "start": 16.88,
+   "end": 17.2,
+   "paragraph": 1
+  },
+  {
+   "text": "that.",
+   "start": 17.36,
+   "end": 18.08,
+   "paragraph": 1
+  },
+  {
+   "text": "One",
+   "start": 18.16,
+   "end": 18.24,
+   "paragraph": 2
+  },
+  {
+   "text": "shaft.",
+   "start": 18.32,
+   "end": 19.2,
+   "paragraph": 2
+  },
+  {
+   "text": "One",
+   "start": 19.28,
+   "end": 19.36,
+   "paragraph": 2
+  },
+  {
+   "text": "magnet.",
+   "start": 19.44,
+   "end": 20.32,
+   "paragraph": 2
+  },
+  {
+   "text": "Three",
+   "start": 20.4,
+   "end": 20.48,
+   "paragraph": 2
+  },
+  {
+   "text": "loops.",
+   "start": 20.64,
+   "end": 21.44,
+   "paragraph": 2
+  },
+  {
+   "text": "And",
+   "start": 21.52,
+   "end": 21.6,
+   "paragraph": 2
+  },
+  {
+   "text": "out",
+   "start": 21.68,
+   "end": 21.92,
+   "paragraph": 2
+  },
+  {
+   "text": "come",
+   "start": 22,
+   "end": 22.32,
+   "paragraph": 2
+  },
+  {
+   "text": "three",
+   "start": 22.44,
+   "end": 22.56,
+   "paragraph": 2
+  },
+  {
+   "text": "waves,",
+   "start": 22.64,
+   "end": 23.28,
+   "paragraph": 2
+  },
+  {
+   "text": "identical",
+   "start": 23.36,
+   "end": 23.92,
+   "paragraph": 2
+  },
+  {
+   "text": "in",
+   "start": 24,
+   "end": 24.16,
+   "paragraph": 2
+  },
+  {
+   "text": "shape,",
+   "start": 24.32,
+   "end": 24.88,
+   "paragraph": 2
+  },
+  {
+   "text": "each",
+   "start": 24.96,
+   "end": 25.2,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 25.28,
+   "end": 25.44,
+   "paragraph": 2
+  },
+  {
+   "text": "third",
+   "start": 25.56,
+   "end": 25.68,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 25.76,
+   "end": 25.84,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 25.88,
+   "end": 25.92,
+   "paragraph": 2
+  },
+  {
+   "text": "cycle",
+   "start": 26,
+   "end": 26.32,
+   "paragraph": 2
+  },
+  {
+   "text": "behind",
+   "start": 26.4,
+   "end": 26.72,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 26.76,
+   "end": 26.8,
+   "paragraph": 2
+  },
+  {
+   "text": "last.",
+   "start": 26.88,
+   "end": 27.68,
+   "paragraph": 2
+  },
+  {
+   "text": "A",
+   "start": 27.76,
+   "end": 27.84,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 27.88,
+   "end": 28.16,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 28.24,
+   "end": 28.32,
+   "paragraph": 2
+  },
+  {
+   "text": "twenty",
+   "start": 28.44,
+   "end": 28.56,
+   "paragraph": 2
+  },
+  {
+   "text": "degrees.",
+   "start": 28.64,
+   "end": 29.84,
+   "paragraph": 2
+  },
+  {
+   "text": "Engineers",
+   "start": 29.92,
+   "end": 30.48,
+   "paragraph": 3
+  },
+  {
+   "text": "call",
+   "start": 30.56,
+   "end": 30.72,
+   "paragraph": 3
+  },
+  {
+   "text": "them",
+   "start": 30.8,
+   "end": 30.88,
+   "paragraph": 3
+  },
+  {
+   "text": "phases,",
+   "start": 31.04,
+   "end": 31.84,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 31.92,
+   "end": 32,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 32.04,
+   "end": 32.08,
+   "paragraph": 3
+  },
+  {
+   "text": "India",
+   "start": 32.16,
+   "end": 32.56,
+   "paragraph": 3
+  },
+  {
+   "text": "you",
+   "start": 32.64,
+   "end": 32.72,
+   "paragraph": 3
+  },
+  {
+   "text": "will",
+   "start": 32.8,
+   "end": 32.88,
+   "paragraph": 3
+  },
+  {
+   "text": "often",
+   "start": 32.96,
+   "end": 33.2,
+   "paragraph": 3
+  },
+  {
+   "text": "see",
+   "start": 33.28,
+   "end": 33.44,
+   "paragraph": 3
+  },
+  {
+   "text": "them",
+   "start": 33.52,
+   "end": 33.6,
+   "paragraph": 3
+  },
+  {
+   "text": "named",
+   "start": 33.68,
+   "end": 33.92,
+   "paragraph": 3
+  },
+  {
+   "text": "by",
+   "start": 34.04,
+   "end": 34.16,
+   "paragraph": 3
+  },
+  {
+   "text": "colour:",
+   "start": 34.32,
+   "end": 34.88,
+   "paragraph": 3
+  },
+  {
+   "text": "red,",
+   "start": 34.96,
+   "end": 35.52,
+   "paragraph": 3
+  },
+  {
+   "text": "yellow",
+   "start": 35.72,
+   "end": 35.92,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 36,
+   "end": 36.08,
+   "paragraph": 3
+  },
+  {
+   "text": "blue.",
+   "start": 36.16,
+   "end": 37.04,
+   "paragraph": 3
+  },
+  {
+   "text": "As",
+   "start": 37.16,
+   "end": 37.28,
+   "paragraph": 4
+  },
+  {
+   "text": "arrows,",
+   "start": 37.36,
+   "end": 37.92,
+   "paragraph": 4
+  },
+  {
+   "text": "they",
+   "start": 37.96,
+   "end": 38,
+   "paragraph": 4
+  },
+  {
+   "text": "are",
+   "start": 38.08,
+   "end": 38.16,
+   "paragraph": 4
+  },
+  {
+   "text": "three",
+   "start": 38.24,
+   "end": 38.56,
+   "paragraph": 4
+  },
+  {
+   "text": "equal",
+   "start": 38.64,
+   "end": 38.96,
+   "paragraph": 4
+  },
+  {
+   "text": "spokes,",
+   "start": 39.04,
+   "end": 39.76,
+   "paragraph": 4
+  },
+  {
+   "text": "evenly",
+   "start": 39.92,
+   "end": 40.16,
+   "paragraph": 4
+  },
+  {
+   "text": "spaced,",
+   "start": 40.32,
+   "end": 40.88,
+   "paragraph": 4
+  },
+  {
+   "text": "turning",
+   "start": 41,
+   "end": 41.28,
+   "paragraph": 4
+  },
+  {
+   "text": "together.",
+   "start": 41.36,
+   "end": 42.4,
+   "paragraph": 4
+  },
+  {
+   "text": "At",
+   "start": 42.48,
+   "end": 42.56,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 42.64,
+   "end": 42.72,
+   "paragraph": 5
+  },
+  {
+   "text": "first",
+   "start": 42.84,
+   "end": 42.96,
+   "paragraph": 5
+  },
+  {
+   "text": "video",
+   "start": 43.04,
+   "end": 43.28,
+   "paragraph": 5
+  },
+  {
+   "text": "of",
+   "start": 43.36,
+   "end": 43.44,
+   "paragraph": 5
+  },
+  {
+   "text": "this",
+   "start": 43.52,
+   "end": 43.6,
+   "paragraph": 5
+  },
+  {
+   "text": "series,",
+   "start": 43.84,
+   "end": 44.24,
+   "paragraph": 5
+  },
+  {
+   "text": "we",
+   "start": 44.32,
+   "end": 44.48,
+   "paragraph": 5
+  },
+  {
+   "text": "said",
+   "start": 44.56,
+   "end": 44.72,
+   "paragraph": 5
+  },
+  {
+   "text": "that",
+   "start": 44.8,
+   "end": 44.96,
+   "paragraph": 5
+  },
+  {
+   "text": "phase",
+   "start": 45.12,
+   "end": 45.52,
+   "paragraph": 5
+  },
+  {
+   "text": "was",
+   "start": 45.6,
+   "end": 45.76,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 45.84,
+   "end": 45.92,
+   "paragraph": 5
+  },
+  {
+   "text": "secret",
+   "start": 46,
+   "end": 46.32,
+   "paragraph": 5
+  },
+  {
+   "text": "of",
+   "start": 46.36,
+   "end": 46.4,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 46.48,
+   "end": 46.56,
+   "paragraph": 5
+  },
+  {
+   "text": "system",
+   "start": 46.8,
+   "end": 47.04,
+   "paragraph": 5
+  },
+  {
+   "text": "that",
+   "start": 47.12,
+   "end": 47.2,
+   "paragraph": 5
+  },
+  {
+   "text": "carries",
+   "start": 47.28,
+   "end": 47.68,
+   "paragraph": 5
+  },
+  {
+   "text": "power",
+   "start": 47.84,
+   "end": 48,
+   "paragraph": 5
+  },
+  {
+   "text": "across",
+   "start": 48.08,
+   "end": 48.56,
+   "paragraph": 5
+  },
+  {
+   "text": "every",
+   "start": 48.64,
+   "end": 48.88,
+   "paragraph": 5
+  },
+  {
+   "text": "country.",
+   "start": 48.96,
+   "end": 50,
+   "paragraph": 5
+  },
+  {
+   "text": "This",
+   "start": 50.2,
+   "end": 50.4,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 50.48,
+   "end": 50.56,
+   "paragraph": 5
+  },
+  {
+   "text": "it.",
+   "start": 50.64,
+   "end": 51.04,
+   "paragraph": 5
+  }
+ ]
+}

@@ -1,0 +1,848 @@
+{
+ "chapter": 2,
+ "title": "The disc that followed a magnet",
+ "characters": 783,
+ "duration": 55.405714,
+ "words": [
+  {
+   "text": "Begin",
+   "start": 0,
+   "end": 0.36,
+   "paragraph": 0
+  },
+  {
+   "text": "in",
+   "start": 0.4,
+   "end": 0.58,
+   "paragraph": 0
+  },
+  {
+   "text": "Paris,",
+   "start": 0.64,
+   "end": 1.44,
+   "paragraph": 0
+  },
+  {
+   "text": "in",
+   "start": 1.56,
+   "end": 1.68,
+   "paragraph": 0
+  },
+  {
+   "text": "eighteen",
+   "start": 1.8,
+   "end": 2.08,
+   "paragraph": 0
+  },
+  {
+   "text": "twenty-four.",
+   "start": 2.24,
+   "end": 3.36,
+   "paragraph": 0
+  },
+  {
+   "text": "François",
+   "start": 3.44,
+   "end": 3.92,
+   "paragraph": 0
+  },
+  {
+   "text": "Arago",
+   "start": 3.96,
+   "end": 4.56,
+   "paragraph": 0
+  },
+  {
+   "text": "spins",
+   "start": 4.64,
+   "end": 4.96,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 5.04,
+   "end": 5.12,
+   "paragraph": 0
+  },
+  {
+   "text": "copper",
+   "start": 5.227,
+   "end": 5.44,
+   "paragraph": 0
+  },
+  {
+   "text": "disc",
+   "start": 5.52,
+   "end": 5.92,
+   "paragraph": 0
+  },
+  {
+   "text": "under",
+   "start": 6.04,
+   "end": 6.16,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 6.24,
+   "end": 6.32,
+   "paragraph": 0
+  },
+  {
+   "text": "magnetic",
+   "start": 6.507,
+   "end": 6.88,
+   "paragraph": 0
+  },
+  {
+   "text": "needle.",
+   "start": 6.96,
+   "end": 7.92,
+   "paragraph": 0
+  },
+  {
+   "text": "Copper",
+   "start": 7.96,
+   "end": 8.32,
+   "paragraph": 0
+  },
+  {
+   "text": "is",
+   "start": 8.4,
+   "end": 8.64,
+   "paragraph": 0
+  },
+  {
+   "text": "not",
+   "start": 8.76,
+   "end": 8.88,
+   "paragraph": 0
+  },
+  {
+   "text": "magnetic.",
+   "start": 8.96,
+   "end": 10,
+   "paragraph": 0
+  },
+  {
+   "text": "But",
+   "start": 10.08,
+   "end": 10.16,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 10.2,
+   "end": 10.24,
+   "paragraph": 0
+  },
+  {
+   "text": "needle",
+   "start": 10.32,
+   "end": 10.72,
+   "paragraph": 0
+  },
+  {
+   "text": "begins",
+   "start": 10.8,
+   "end": 11.12,
+   "paragraph": 0
+  },
+  {
+   "text": "to",
+   "start": 11.2,
+   "end": 11.28,
+   "paragraph": 0
+  },
+  {
+   "text": "follow",
+   "start": 11.36,
+   "end": 11.6,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 11.68,
+   "end": 11.76,
+   "paragraph": 0
+  },
+  {
+   "text": "disc.",
+   "start": 11.96,
+   "end": 12.64,
+   "paragraph": 0
+  },
+  {
+   "text": "It",
+   "start": 12.72,
+   "end": 12.8,
+   "paragraph": 1
+  },
+  {
+   "text": "also",
+   "start": 12.96,
+   "end": 13.12,
+   "paragraph": 1
+  },
+  {
+   "text": "works",
+   "start": 13.2,
+   "end": 13.44,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 13.52,
+   "end": 13.6,
+   "paragraph": 1
+  },
+  {
+   "text": "other",
+   "start": 13.72,
+   "end": 13.84,
+   "paragraph": 1
+  },
+  {
+   "text": "way.",
+   "start": 13.96,
+   "end": 14.56,
+   "paragraph": 1
+  },
+  {
+   "text": "Move",
+   "start": 14.64,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 14.88,
+   "end": 14.96,
+   "paragraph": 1
+  },
+  {
+   "text": "magnet",
+   "start": 15.093,
+   "end": 15.36,
+   "paragraph": 1
+  },
+  {
+   "text": "round",
+   "start": 15.44,
+   "end": 15.68,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 15.76,
+   "end": 15.84,
+   "paragraph": 1
+  },
+  {
+   "text": "edge,",
+   "start": 15.92,
+   "end": 16.48,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 16.56,
+   "end": 16.64,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 16.72,
+   "end": 16.8,
+   "paragraph": 1
+  },
+  {
+   "text": "copper",
+   "start": 16.84,
+   "end": 17.12,
+   "paragraph": 1
+  },
+  {
+   "text": "disc",
+   "start": 17.2,
+   "end": 17.6,
+   "paragraph": 1
+  },
+  {
+   "text": "turns",
+   "start": 17.76,
+   "end": 17.96,
+   "paragraph": 1
+  },
+  {
+   "text": "after",
+   "start": 18,
+   "end": 18.32,
+   "paragraph": 1
+  },
+  {
+   "text": "it.",
+   "start": 18.4,
+   "end": 18.96,
+   "paragraph": 1
+  },
+  {
+   "text": "They",
+   "start": 19.08,
+   "end": 19.2,
+   "paragraph": 1
+  },
+  {
+   "text": "never",
+   "start": 19.28,
+   "end": 19.6,
+   "paragraph": 1
+  },
+  {
+   "text": "touch.",
+   "start": 19.8,
+   "end": 20.56,
+   "paragraph": 1
+  },
+  {
+   "text": "Nobody",
+   "start": 20.72,
+   "end": 21.12,
+   "paragraph": 2
+  },
+  {
+   "text": "could",
+   "start": 21.2,
+   "end": 21.28,
+   "paragraph": 2
+  },
+  {
+   "text": "explain",
+   "start": 21.36,
+   "end": 21.76,
+   "paragraph": 2
+  },
+  {
+   "text": "it,",
+   "start": 21.84,
+   "end": 22.32,
+   "paragraph": 2
+  },
+  {
+   "text": "until",
+   "start": 22.52,
+   "end": 22.72,
+   "paragraph": 2
+  },
+  {
+   "text": "Michael",
+   "start": 22.88,
+   "end": 23.04,
+   "paragraph": 2
+  },
+  {
+   "text": "Faraday",
+   "start": 23.2,
+   "end": 23.76,
+   "paragraph": 2
+  },
+  {
+   "text": "found",
+   "start": 23.92,
+   "end": 24.08,
+   "paragraph": 2
+  },
+  {
+   "text": "induction.",
+   "start": 24.2,
+   "end": 25.28,
+   "paragraph": 2
+  },
+  {
+   "text": "As",
+   "start": 25.4,
+   "end": 25.52,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 25.6,
+   "end": 25.68,
+   "paragraph": 2
+  },
+  {
+   "text": "magnet",
+   "start": 25.813,
+   "end": 26.08,
+   "paragraph": 2
+  },
+  {
+   "text": "sweeps",
+   "start": 26.16,
+   "end": 26.56,
+   "paragraph": 2
+  },
+  {
+   "text": "past,",
+   "start": 26.8,
+   "end": 27.28,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 27.36,
+   "end": 27.52,
+   "paragraph": 2
+  },
+  {
+   "text": "field",
+   "start": 27.72,
+   "end": 27.92,
+   "paragraph": 2
+  },
+  {
+   "text": "through",
+   "start": 28.04,
+   "end": 28.16,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 28.24,
+   "end": 28.32,
+   "paragraph": 2
+  },
+  {
+   "text": "copper",
+   "start": 28.453,
+   "end": 28.72,
+   "paragraph": 2
+  },
+  {
+   "text": "changes.",
+   "start": 29.24,
+   "end": 29.84,
+   "paragraph": 2
+  },
+  {
+   "text": "So",
+   "start": 29.96,
+   "end": 30.08,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 30.16,
+   "end": 30.32,
+   "paragraph": 2
+  },
+  {
+   "text": "voltage",
+   "start": 30.36,
+   "end": 30.72,
+   "paragraph": 2
+  },
+  {
+   "text": "appears,",
+   "start": 30.84,
+   "end": 31.6,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 31.68,
+   "end": 31.76,
+   "paragraph": 2
+  },
+  {
+   "text": "currents",
+   "start": 31.84,
+   "end": 32.32,
+   "paragraph": 2
+  },
+  {
+   "text": "flow",
+   "start": 32.44,
+   "end": 32.56,
+   "paragraph": 2
+  },
+  {
+   "text": "in",
+   "start": 32.64,
+   "end": 32.72,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 32.76,
+   "end": 32.8,
+   "paragraph": 2
+  },
+  {
+   "text": "copper,",
+   "start": 32.88,
+   "end": 33.52,
+   "paragraph": 2
+  },
+  {
+   "text": "in",
+   "start": 33.6,
+   "end": 33.68,
+   "paragraph": 2
+  },
+  {
+   "text": "small",
+   "start": 33.88,
+   "end": 34.08,
+   "paragraph": 2
+  },
+  {
+   "text": "whirlpools.",
+   "start": 34.16,
+   "end": 35.36,
+   "paragraph": 2
+  },
+  {
+   "text": "And",
+   "start": 35.44,
+   "end": 35.52,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 35.6,
+   "end": 35.68,
+   "paragraph": 2
+  },
+  {
+   "text": "current",
+   "start": 35.76,
+   "end": 36.08,
+   "paragraph": 2
+  },
+  {
+   "text": "in",
+   "start": 36.16,
+   "end": 36.24,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 36.28,
+   "end": 36.32,
+   "paragraph": 2
+  },
+  {
+   "text": "magnetic",
+   "start": 36.36,
+   "end": 36.8,
+   "paragraph": 2
+  },
+  {
+   "text": "field",
+   "start": 36.88,
+   "end": 37.28,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 37.4,
+   "end": 37.52,
+   "paragraph": 2
+  },
+  {
+   "text": "pushed.",
+   "start": 37.6,
+   "end": 38.48,
+   "paragraph": 2
+  },
+  {
+   "text": "Which",
+   "start": 38.56,
+   "end": 38.72,
+   "paragraph": 3
+  },
+  {
+   "text": "way",
+   "start": 38.8,
+   "end": 38.88,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 38.92,
+   "end": 38.96,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 39.04,
+   "end": 39.2,
+   "paragraph": 3
+  },
+  {
+   "text": "pushed?",
+   "start": 39.32,
+   "end": 40,
+   "paragraph": 3
+  },
+  {
+   "text": "Nature",
+   "start": 40.08,
+   "end": 40.48,
+   "paragraph": 3
+  },
+  {
+   "text": "always",
+   "start": 40.64,
+   "end": 41.04,
+   "paragraph": 3
+  },
+  {
+   "text": "works",
+   "start": 41.2,
+   "end": 41.36,
+   "paragraph": 3
+  },
+  {
+   "text": "against",
+   "start": 41.44,
+   "end": 41.84,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 41.92,
+   "end": 42,
+   "paragraph": 3
+  },
+  {
+   "text": "change.",
+   "start": 42.44,
+   "end": 42.96,
+   "paragraph": 3
+  },
+  {
+   "text": "The",
+   "start": 43.04,
+   "end": 43.12,
+   "paragraph": 3
+  },
+  {
+   "text": "change",
+   "start": 43.36,
+   "end": 43.6,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 43.68,
+   "end": 43.76,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 43.84,
+   "end": 43.92,
+   "paragraph": 3
+  },
+  {
+   "text": "magnet",
+   "start": 44,
+   "end": 44.4,
+   "paragraph": 3
+  },
+  {
+   "text": "running",
+   "start": 44.56,
+   "end": 44.72,
+   "paragraph": 3
+  },
+  {
+   "text": "ahead.",
+   "start": 44.8,
+   "end": 45.72,
+   "paragraph": 3
+  },
+  {
+   "text": "So",
+   "start": 45.76,
+   "end": 46,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 46.12,
+   "end": 46.24,
+   "paragraph": 3
+  },
+  {
+   "text": "copper",
+   "start": 46.28,
+   "end": 46.56,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 46.64,
+   "end": 46.8,
+   "paragraph": 3
+  },
+  {
+   "text": "pushed",
+   "start": 46.88,
+   "end": 47.2,
+   "paragraph": 3
+  },
+  {
+   "text": "after",
+   "start": 47.28,
+   "end": 47.6,
+   "paragraph": 3
+  },
+  {
+   "text": "it,",
+   "start": 47.76,
+   "end": 47.973,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 48.027,
+   "end": 48.08,
+   "paragraph": 3
+  },
+  {
+   "text": "catch",
+   "start": 48.2,
+   "end": 48.32,
+   "paragraph": 3
+  },
+  {
+   "text": "up.",
+   "start": 48.4,
+   "end": 48.92,
+   "paragraph": 3
+  },
+  {
+   "text": "It",
+   "start": 48.96,
+   "end": 49.04,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 49.08,
+   "end": 49.12,
+   "paragraph": 4
+  },
+  {
+   "text": "like",
+   "start": 49.2,
+   "end": 49.36,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 49.52,
+   "end": 49.627,
+   "paragraph": 4
+  },
+  {
+   "text": "dog",
+   "start": 49.733,
+   "end": 49.84,
+   "paragraph": 4
+  },
+  {
+   "text": "on",
+   "start": 49.92,
+   "end": 50,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 50.16,
+   "end": 50.267,
+   "paragraph": 4
+  },
+  {
+   "text": "long",
+   "start": 50.373,
+   "end": 50.48,
+   "paragraph": 4
+  },
+  {
+   "text": "lead,",
+   "start": 50.76,
+   "end": 51.147,
+   "paragraph": 4
+  },
+  {
+   "text": "running",
+   "start": 51.253,
+   "end": 51.36,
+   "paragraph": 4
+  },
+  {
+   "text": "after",
+   "start": 51.44,
+   "end": 51.68,
+   "paragraph": 4
+  },
+  {
+   "text": "its",
+   "start": 51.76,
+   "end": 51.84,
+   "paragraph": 4
+  },
+  {
+   "text": "owner.",
+   "start": 51.92,
+   "end": 52.68,
+   "paragraph": 4
+  },
+  {
+   "text": "The",
+   "start": 52.72,
+   "end": 52.8,
+   "paragraph": 4
+  },
+  {
+   "text": "magnet",
+   "start": 52.88,
+   "end": 53.28,
+   "paragraph": 4
+  },
+  {
+   "text": "leads,",
+   "start": 53.6,
+   "end": 53.973,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 54.027,
+   "end": 54.08,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 54.16,
+   "end": 54.24,
+   "paragraph": 4
+  },
+  {
+   "text": "metal",
+   "start": 54.44,
+   "end": 54.64,
+   "paragraph": 4
+  },
+  {
+   "text": "follows.",
+   "start": 54.88,
+   "end": 55.44,
+   "paragraph": 4
+  }
+ ]
+}

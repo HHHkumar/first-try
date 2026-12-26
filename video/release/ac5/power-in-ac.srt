@@ -1,0 +1,787 @@
+1
+00:00:00,667 --> 00:00:03,217
+Here is a motor, running on the mains.
+
+2
+00:00:03,347 --> 00:00:06,817
+A voltmeter says two hundred and thirty volts.
+
+3
+00:00:06,907 --> 00:00:09,537
+An ammeter says ten amperes.
+
+4
+00:00:09,707 --> 00:00:12,257
+Power is voltage times current.
+
+5
+00:00:12,347 --> 00:00:15,847
+So the motor must be using two thousand three hundred
+
+6
+00:00:15,867 --> 00:00:16,697
+watts.
+
+7
+00:00:16,827 --> 00:00:19,847
+But put a wattmeter on it, an instrument that measures
+
+8
+00:00:19,867 --> 00:00:20,897
+power directly.
+
+9
+00:00:21,227 --> 00:00:24,327
+It reads one thousand eight hundred and forty.
+
+10
+00:00:24,347 --> 00:00:26,497
+Four hundred and sixty watts are missing.
+
+11
+00:00:26,827 --> 00:00:29,857
+They have not leaked away, and no meter is faulty.
+
+12
+00:00:30,187 --> 00:00:33,767
+The truth is that some of that ten amperes is doing no
+
+13
+00:00:33,787 --> 00:00:34,737
+work at all.
+
+14
+00:00:34,987 --> 00:00:38,057
+It flows in, and it flows straight back out.
+
+15
+00:00:38,187 --> 00:00:40,967
+In this video we find out where it goes,
+
+16
+00:00:40,987 --> 00:00:45,047
+why it still costs money, and how a simple box of capacitors
+
+17
+00:00:45,067 --> 00:00:46,097
+can fix it.
+
+18
+00:00:47,467 --> 00:00:50,657
+To see it, look at the power moment by moment.
+
+19
+00:00:50,987 --> 00:00:55,217
+At any instant, the power is the voltage at that instant,
+
+20
+00:00:55,267 --> 00:00:57,497
+times the current at that instant.
+
+21
+00:00:57,627 --> 00:01:01,047
+When both are positive, energy flows from the supply to
+
+22
+00:01:01,067 --> 00:01:01,937
+the load.
+
+23
+00:01:02,027 --> 00:01:04,417
+When both are negative, it still does.
+
+24
+00:01:04,747 --> 00:01:07,687
+But when one is positive and the other negative,
+
+25
+00:01:07,707 --> 00:01:09,297
+the power is negative.
+
+26
+00:01:09,547 --> 00:01:11,057
+Energy flows back.
+
+27
+00:01:11,627 --> 00:01:14,897
+In a heater, voltage and current are in step.
+
+28
+00:01:15,227 --> 00:01:17,297
+The power never goes below zero.
+
+29
+00:01:17,707 --> 00:01:20,567
+Every bit of energy that arrives stays,
+
+30
+00:01:20,587 --> 00:01:21,617
+as heat.
+
+31
+00:01:21,787 --> 00:01:25,137
+In a pure coil, they are a quarter of a cycle apart.
+
+32
+00:01:25,467 --> 00:01:29,217
+The power is negative exactly as often as it is positive.
+
+33
+00:01:29,547 --> 00:01:32,257
+Over a whole cycle, nothing is delivered.
+
+34
+00:01:32,827 --> 00:01:34,657
+A motor is between the two.
+
+35
+00:01:34,987 --> 00:01:38,247
+Its coils need current to build their magnetic fields,
+
+36
+00:01:38,267 --> 00:01:41,817
+and they hand that energy back twice in every cycle.
+
+37
+00:01:41,947 --> 00:01:45,817
+But the motor is also turning a shaft and doing real work.
+
+38
+00:01:45,867 --> 00:01:49,297
+So its power has tall hills and small valleys.
+
+39
+00:01:49,387 --> 00:01:51,847
+What it really uses is the hills,
+
+40
+00:01:51,867 --> 00:01:53,137
+less the valleys.
+
+41
+00:01:54,500 --> 00:01:58,210
+Two videos ago, we turned waves into arrows.
+
+42
+00:01:58,340 --> 00:02:00,010
+Here that pays off.
+
+43
+00:02:00,420 --> 00:02:03,650
+Draw the voltage as an arrow pointing to the right.
+
+44
+00:02:03,780 --> 00:02:06,080
+The motor's current lags behind it,
+
+45
+00:02:06,100 --> 00:02:07,770
+by thirty-seven degrees.
+
+46
+00:02:08,180 --> 00:02:10,970
+Now split that current into two parts.
+
+47
+00:02:11,060 --> 00:02:12,970
+One part along the voltage.
+
+48
+00:02:13,220 --> 00:02:15,690
+One part at right angles to it.
+
+49
+00:02:15,860 --> 00:02:18,690
+The part along the voltage is in step with it.
+
+50
+00:02:18,740 --> 00:02:21,890
+It is eight amperes, and it does all the work.
+
+51
+00:02:22,020 --> 00:02:25,120
+Two hundred and thirty volts, times eight amperes,
+
+52
+00:02:25,140 --> 00:02:28,250
+is one thousand eight hundred and forty watts.
+
+53
+00:02:28,420 --> 00:02:30,410
+Exactly what the wattmeter said.
+
+54
+00:02:30,580 --> 00:02:34,040
+The other part is a quarter of a cycle out of step.
+
+55
+00:02:34,060 --> 00:02:37,360
+It is six amperes, and it does no work at all.
+
+56
+00:02:37,380 --> 00:02:41,240
+It only builds the magnetic field and takes it down again.
+
+57
+00:02:41,260 --> 00:02:44,040
+Eight and six do not add up to fourteen.
+
+58
+00:02:44,060 --> 00:02:45,600
+They are at right angles.
+
+59
+00:02:45,620 --> 00:02:49,610
+So they add up to ten: the ten amperes on our ammeter.
+
+60
+00:02:50,967 --> 00:02:54,387
+Multiply every side of that triangle by the voltage,
+
+61
+00:02:54,407 --> 00:02:56,787
+and you have three kinds of power.
+
+62
+00:02:56,807 --> 00:02:59,187
+Along the bottom is the real power.
+
+63
+00:02:59,207 --> 00:03:01,667
+It turns the shaft, heats the water,
+
+64
+00:03:01,687 --> 00:03:02,987
+lights the lamp.
+
+65
+00:03:03,007 --> 00:03:05,067
+It is measured in watts.
+
+66
+00:03:05,087 --> 00:03:07,507
+Up the side is the reactive power.
+
+67
+00:03:07,527 --> 00:03:10,307
+It goes back and forth and does no work.
+
+68
+00:03:10,327 --> 00:03:12,947
+It is measured in a unit called the var,
+
+69
+00:03:12,967 --> 00:03:15,547
+short for volt-ampere reactive.
+
+70
+00:03:15,567 --> 00:03:18,547
+An international commission adopted that name in nineteen
+
+71
+00:03:18,567 --> 00:03:19,597
+thirty.
+
+72
+00:03:19,647 --> 00:03:22,267
+Across the top is the apparent power:
+
+73
+00:03:22,287 --> 00:03:26,397
+simply volts times amperes, measured in volt-amperes.
+
+74
+00:03:26,487 --> 00:03:29,267
+It is what the cables and the generator have to be built
+
+75
+00:03:29,287 --> 00:03:29,957
+for.
+
+76
+00:03:30,087 --> 00:03:32,157
+Think of a tall glass of lassi.
+
+77
+00:03:32,487 --> 00:03:35,517
+The drink is the real power, the part you wanted.
+
+78
+00:03:35,847 --> 00:03:38,437
+The froth on top is the reactive power.
+
+79
+00:03:38,487 --> 00:03:41,197
+And the glass has to be big enough for both.
+
+80
+00:03:41,287 --> 00:03:46,147
+That is why a transformer or a generator is rated in kilovolt-amperes,
+
+81
+00:03:46,167 --> 00:03:47,957
+and not in kilowatts.
+
+82
+00:03:48,007 --> 00:03:50,557
+Its maker knows how big the glass is.
+
+83
+00:03:50,727 --> 00:03:53,667
+But the maker cannot know how much of it you will fill
+
+84
+00:03:53,687 --> 00:03:54,717
+with froth.
+
+85
+00:03:56,067 --> 00:04:00,297
+One number tells you how good a load is at using its current.
+
+86
+00:04:00,467 --> 00:04:03,457
+Divide the real power by the apparent power.
+
+87
+00:04:03,587 --> 00:04:05,577
+That is the power factor.
+
+88
+00:04:05,747 --> 00:04:09,167
+For our motor, one thousand eight hundred and forty,
+
+89
+00:04:09,187 --> 00:04:11,727
+divided by two thousand three hundred.
+
+90
+00:04:11,747 --> 00:04:13,327
+Zero point eight.
+
+91
+00:04:13,347 --> 00:04:16,097
+Eighty percent of its current is doing the work.
+
+92
+00:04:16,227 --> 00:04:19,567
+It is also the cosine of the angle between the voltage
+
+93
+00:04:19,587 --> 00:04:20,777
+and the current.
+
+94
+00:04:20,947 --> 00:04:25,327
+That is why you will see power in AC written as voltage,
+
+95
+00:04:25,347 --> 00:04:27,737
+times current, times cosine phi.
+
+96
+00:04:28,307 --> 00:04:30,777
+A heater has a power factor of one.
+
+97
+00:04:31,187 --> 00:04:33,177
+All drink, no froth.
+
+98
+00:04:33,347 --> 00:04:35,337
+An ideal coil has zero.
+
+99
+00:04:35,747 --> 00:04:39,247
+A motor at full load is often somewhere around zero point
+
+100
+00:04:39,267 --> 00:04:39,977
+eight.
+
+101
+00:04:40,147 --> 00:04:42,967
+But let the same motor run with nothing to do,
+
+102
+00:04:42,987 --> 00:04:45,617
+and its power factor falls badly.
+
+103
+00:04:45,747 --> 00:04:47,887
+It still needs its magnetic field,
+
+104
+00:04:47,907 --> 00:04:50,097
+while it does almost no work.
+
+105
+00:04:50,227 --> 00:04:54,057
+So a big motor on a small job is a poor bargain.
+
+106
+00:04:55,433 --> 00:04:57,653
+If the reactive power comes back,
+
+107
+00:04:57,673 --> 00:04:58,943
+why does anyone mind?
+
+108
+00:04:59,273 --> 00:05:02,303
+Because the current that carries it is real.
+
+109
+00:05:02,473 --> 00:05:05,653
+Every wire between the power station and the motor has
+
+110
+00:05:05,673 --> 00:05:10,063
+to carry all ten amperes, and wires have resistance.
+
+111
+00:05:10,233 --> 00:05:13,543
+The heat in a wire depends on the square of the current.
+
+112
+00:05:13,673 --> 00:05:16,293
+Eight amperes squared is sixty-four.
+
+113
+00:05:16,313 --> 00:05:18,213
+Ten squared is a hundred.
+
+114
+00:05:18,233 --> 00:05:20,573
+For exactly the same useful work,
+
+115
+00:05:20,593 --> 00:05:24,023
+the wires waste over half as much energy again.
+
+116
+00:05:24,153 --> 00:05:26,823
+And everything on the way has to be larger.
+
+117
+00:05:26,953 --> 00:05:29,573
+Thicker cables, bigger transformers,
+
+118
+00:05:29,593 --> 00:05:33,863
+bigger generators, all to carry current that does nothing.
+
+119
+00:05:34,073 --> 00:05:37,413
+At home, your meter counts only real energy,
+
+120
+00:05:37,433 --> 00:05:38,903
+in kilowatt-hours.
+
+121
+00:05:39,033 --> 00:05:42,293
+But many large factories pay more when their power factor
+
+122
+00:05:42,313 --> 00:05:43,103
+is poor.
+
+123
+00:05:43,513 --> 00:05:45,813
+They are charged for the size of the glass,
+
+124
+00:05:45,833 --> 00:05:47,583
+and not only for the drink.
+
+125
+00:05:48,933 --> 00:05:52,523
+There is a neat way out, and you already know it.
+
+126
+00:05:52,693 --> 00:05:56,353
+A coil and a capacitor work against each other.
+
+127
+00:05:56,373 --> 00:05:58,673
+When the coil is taking energy in,
+
+128
+00:05:58,693 --> 00:06:01,323
+the capacitor is giving it out.
+
+129
+00:06:01,413 --> 00:06:04,433
+So connect a capacitor across the motor.
+
+130
+00:06:04,453 --> 00:06:08,113
+The motor still needs its six amperes of reactive current.
+
+131
+00:06:08,133 --> 00:06:11,153
+But now it does not have to come all the way from the
+
+132
+00:06:11,173 --> 00:06:12,273
+power station.
+
+133
+00:06:12,293 --> 00:06:15,073
+The capacitor next door supplies it.
+
+134
+00:06:15,093 --> 00:06:17,553
+The energy swings between the two of them,
+
+135
+00:06:17,573 --> 00:06:22,113
+over a metre or so of cable, instead of hundreds of kilometres.
+
+136
+00:06:22,133 --> 00:06:25,873
+For our motor, a capacitor of about eighty-three microfarads
+
+137
+00:06:25,893 --> 00:06:26,993
+is enough.
+
+138
+00:06:27,013 --> 00:06:30,123
+The current from the supply falls from ten amperes to
+
+139
+00:06:30,213 --> 00:06:30,913
+eight.
+
+140
+00:06:30,933 --> 00:06:33,553
+The motor runs exactly as before.
+
+141
+00:06:33,573 --> 00:06:36,513
+But the losses in the line feeding it fall by more than
+
+142
+00:06:36,533 --> 00:06:37,723
+a third.
+
+143
+00:06:37,893 --> 00:06:40,753
+This is called power factor correction.
+
+144
+00:06:40,773 --> 00:06:43,553
+Those grey cabinets humming in the corner of a factory
+
+145
+00:06:43,573 --> 00:06:45,873
+are often doing just this.
+
+146
+00:06:45,893 --> 00:06:49,883
+In practice, engineers stop a little short of perfect.
+
+147
+00:06:49,973 --> 00:06:53,563
+Add too many capacitors, and the current starts to lead.
+
+148
+00:06:53,893 --> 00:06:57,873
+And, as we saw last time, a coil and a capacitor can also
+
+149
+00:06:57,893 --> 00:06:58,683
+resonate.
+
+150
+00:07:00,033 --> 00:07:03,053
+So how does a meter tell the working current from the
+
+151
+00:07:03,073 --> 00:07:03,863
+idle one?
+
+152
+00:07:04,193 --> 00:07:07,383
+An old electricity meter does it beautifully.
+
+153
+00:07:07,473 --> 00:07:11,133
+It has two coils, one for the voltage and one for the
+
+154
+00:07:11,153 --> 00:07:11,983
+current.
+
+155
+00:07:12,113 --> 00:07:14,983
+Together they push on an aluminium disc.
+
+156
+00:07:15,073 --> 00:07:17,293
+The push depends on both of them,
+
+157
+00:07:17,313 --> 00:07:19,463
+and on how well they keep step.
+
+158
+00:07:19,873 --> 00:07:22,263
+In step, the disc spins.
+
+159
+00:07:22,353 --> 00:07:25,613
+A quarter of a cycle apart, the pushes cancel,
+
+160
+00:07:25,633 --> 00:07:29,053
+and the disc stands still, however large the current may
+
+161
+00:07:29,073 --> 00:07:29,463
+be.
+
+162
+00:07:29,873 --> 00:07:32,013
+Meters that recorded true energy,
+
+163
+00:07:32,033 --> 00:07:35,493
+and not just current, appeared in eighteen eighty-nine.
+
+164
+00:07:35,513 --> 00:07:37,773
+Ottó Bláthy's came from Hungary,
+
+165
+00:07:37,793 --> 00:07:40,103
+and Elihu Thomson's from America.
+
+166
+00:07:40,513 --> 00:07:44,343
+Now a customer could be billed fairly on alternating current.
+
+167
+00:07:44,433 --> 00:07:48,223
+A modern electronic meter does the same sum with numbers.
+
+168
+00:07:48,273 --> 00:07:51,373
+It measures the voltage and the current thousands of times
+
+169
+00:07:51,393 --> 00:07:53,853
+a second, multiplies each pair,
+
+170
+00:07:53,873 --> 00:07:55,623
+and adds them all up.
+
+171
+00:07:55,873 --> 00:07:57,783
+Hills, less valleys.
+
+172
+00:07:58,033 --> 00:08:00,903
+The very same landscape we started with.
+
+173
+00:08:02,267 --> 00:08:03,777
+So let's put it together.
+
+174
+00:08:04,107 --> 00:08:08,247
+In AC, power is delivered only when voltage and current
+
+175
+00:08:08,267 --> 00:08:09,297
+keep step.
+
+176
+00:08:09,387 --> 00:08:11,137
+Split the current in two.
+
+177
+00:08:11,227 --> 00:08:13,527
+The part in step does the work:
+
+178
+00:08:13,547 --> 00:08:15,217
+real power, in watts.
+
+179
+00:08:15,467 --> 00:08:19,447
+The part a quarter cycle out only borrows and returns:
+
+180
+00:08:19,467 --> 00:08:21,577
+reactive power, in vars.
+
+181
+00:08:21,627 --> 00:08:25,367
+Together, at right angles, they make the apparent power,
+
+182
+00:08:25,387 --> 00:08:26,737
+in volt-amperes.
+
+183
+00:08:26,827 --> 00:08:29,057
+That is what the wires must carry.
+
+184
+00:08:29,147 --> 00:08:32,167
+Real divided by apparent is the power factor.
+
+185
+00:08:32,187 --> 00:08:34,217
+The closer to one, the better.
+
+186
+00:08:34,267 --> 00:08:37,847
+And a capacitor beside a motor supplies its reactive current
+
+187
+00:08:37,867 --> 00:08:40,937
+on the spot, so the long wires do not have to.
+
+188
+00:08:40,987 --> 00:08:43,417
+But there is one thing we have not fixed.
+
+189
+00:08:43,467 --> 00:08:44,937
+Look at those hills again.
+
+190
+00:08:44,987 --> 00:08:48,497
+Even at its best, the power on a single pair of wires
+
+191
+00:08:48,587 --> 00:08:51,447
+swells and fades a hundred times a second.
+
+192
+00:08:51,467 --> 00:08:55,057
+For a large motor, that means a hundred shudders a second.
+
+193
+00:08:55,307 --> 00:08:58,007
+Next time, in the last video of this series,
+
+194
+00:08:58,027 --> 00:09:01,767
+we smooth it out completely, with one extra wire.
+
+195
+00:09:01,787 --> 00:09:03,737
+Next time: three phase.
+
+196
+00:09:03,867 --> 00:09:07,207
+If this helped you see it, and not just calculate it,
+
+197
+00:09:07,227 --> 00:09:10,257
+please like, share, and subscribe to this channel.

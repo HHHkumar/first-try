@@ -1,0 +1,926 @@
+{
+ "chapter": 6,
+ "title": "Sharp and blunt",
+ "characters": 824,
+ "duration": 59.402449,
+ "words": [
+  {
+   "text": "What",
+   "start": 0,
+   "end": 0.21,
+   "paragraph": 0
+  },
+  {
+   "text": "happens",
+   "start": 0.24,
+   "end": 0.587,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 0.64,
+   "end": 0.72,
+   "paragraph": 0
+  },
+  {
+   "text": "little",
+   "start": 0.8,
+   "end": 1.08,
+   "paragraph": 0
+  },
+  {
+   "text": "way",
+   "start": 1.12,
+   "end": 1.36,
+   "paragraph": 0
+  },
+  {
+   "text": "off",
+   "start": 1.44,
+   "end": 1.627,
+   "paragraph": 0
+  },
+  {
+   "text": "that",
+   "start": 1.68,
+   "end": 1.88,
+   "paragraph": 0
+  },
+  {
+   "text": "frequency?",
+   "start": 1.92,
+   "end": 2.56,
+   "paragraph": 0
+  },
+  {
+   "text": "Slowly",
+   "start": 2.64,
+   "end": 3.84,
+   "paragraph": 1
+  },
+  {
+   "text": "change",
+   "start": 4,
+   "end": 4.16,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 4.2,
+   "end": 4.24,
+   "paragraph": 1
+  },
+  {
+   "text": "frequency",
+   "start": 4.32,
+   "end": 4.8,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 4.88,
+   "end": 4.96,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 5,
+   "end": 5.04,
+   "paragraph": 1
+  },
+  {
+   "text": "supply,",
+   "start": 5.12,
+   "end": 5.84,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 5.92,
+   "end": 6.08,
+   "paragraph": 1
+  },
+  {
+   "text": "draw",
+   "start": 6.16,
+   "end": 6.4,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 6.44,
+   "end": 6.48,
+   "paragraph": 1
+  },
+  {
+   "text": "current",
+   "start": 6.64,
+   "end": 6.96,
+   "paragraph": 1
+  },
+  {
+   "text": "as",
+   "start": 7.04,
+   "end": 7.2,
+   "paragraph": 1
+  },
+  {
+   "text": "you",
+   "start": 7.28,
+   "end": 7.36,
+   "paragraph": 1
+  },
+  {
+   "text": "go.",
+   "start": 7.44,
+   "end": 8,
+   "paragraph": 1
+  },
+  {
+   "text": "Far",
+   "start": 8.32,
+   "end": 8.56,
+   "paragraph": 1
+  },
+  {
+   "text": "below",
+   "start": 8.64,
+   "end": 8.88,
+   "paragraph": 1
+  },
+  {
+   "text": "resonance,",
+   "start": 8.96,
+   "end": 9.68,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 9.72,
+   "end": 9.76,
+   "paragraph": 1
+  },
+  {
+   "text": "capacitor",
+   "start": 9.84,
+   "end": 10.4,
+   "paragraph": 1
+  },
+  {
+   "text": "blocks",
+   "start": 10.56,
+   "end": 10.72,
+   "paragraph": 1
+  },
+  {
+   "text": "it.",
+   "start": 10.8,
+   "end": 11.2,
+   "paragraph": 1
+  },
+  {
+   "text": "Far",
+   "start": 11.44,
+   "end": 11.68,
+   "paragraph": 1
+  },
+  {
+   "text": "above,",
+   "start": 11.92,
+   "end": 12.4,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 12.44,
+   "end": 12.48,
+   "paragraph": 1
+  },
+  {
+   "text": "coil",
+   "start": 12.56,
+   "end": 12.88,
+   "paragraph": 1
+  },
+  {
+   "text": "does.",
+   "start": 13.04,
+   "end": 13.36,
+   "paragraph": 1
+  },
+  {
+   "text": "In",
+   "start": 13.84,
+   "end": 13.92,
+   "paragraph": 1
+  },
+  {
+   "text": "between,",
+   "start": 14,
+   "end": 14.72,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 14.8,
+   "end": 14.88,
+   "paragraph": 1
+  },
+  {
+   "text": "current",
+   "start": 14.96,
+   "end": 15.28,
+   "paragraph": 1
+  },
+  {
+   "text": "rises",
+   "start": 15.44,
+   "end": 15.84,
+   "paragraph": 1
+  },
+  {
+   "text": "to",
+   "start": 15.92,
+   "end": 16,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 16.04,
+   "end": 16.08,
+   "paragraph": 1
+  },
+  {
+   "text": "peak.",
+   "start": 16.16,
+   "end": 16.56,
+   "paragraph": 1
+  },
+  {
+   "text": "The",
+   "start": 17.12,
+   "end": 17.2,
+   "paragraph": 2
+  },
+  {
+   "text": "shape",
+   "start": 17.36,
+   "end": 17.6,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 17.64,
+   "end": 17.68,
+   "paragraph": 2
+  },
+  {
+   "text": "that",
+   "start": 17.76,
+   "end": 17.92,
+   "paragraph": 2
+  },
+  {
+   "text": "peak",
+   "start": 18,
+   "end": 18.24,
+   "paragraph": 2
+  },
+  {
+   "text": "depends",
+   "start": 18.32,
+   "end": 18.72,
+   "paragraph": 2
+  },
+  {
+   "text": "on",
+   "start": 18.8,
+   "end": 18.88,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 18.96,
+   "end": 19,
+   "paragraph": 2
+  },
+  {
+   "text": "resistance.",
+   "start": 19.04,
+   "end": 20,
+   "paragraph": 2
+  },
+  {
+   "text": "With",
+   "start": 20.24,
+   "end": 20.4,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 20.44,
+   "end": 20.48,
+   "paragraph": 2
+  },
+  {
+   "text": "large",
+   "start": 20.56,
+   "end": 20.8,
+   "paragraph": 2
+  },
+  {
+   "text": "resistance,",
+   "start": 20.88,
+   "end": 21.76,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 21.8,
+   "end": 21.84,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 21.92,
+   "end": 22,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 22.08,
+   "end": 22.16,
+   "paragraph": 2
+  },
+  {
+   "text": "low,",
+   "start": 22.24,
+   "end": 22.72,
+   "paragraph": 2
+  },
+  {
+   "text": "broad",
+   "start": 22.8,
+   "end": 23.12,
+   "paragraph": 2
+  },
+  {
+   "text": "hill.",
+   "start": 23.2,
+   "end": 23.6,
+   "paragraph": 2
+  },
+  {
+   "text": "With",
+   "start": 24,
+   "end": 24.16,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 24.2,
+   "end": 24.24,
+   "paragraph": 2
+  },
+  {
+   "text": "small",
+   "start": 24.32,
+   "end": 24.56,
+   "paragraph": 2
+  },
+  {
+   "text": "one,",
+   "start": 24.64,
+   "end": 25.12,
+   "paragraph": 2
+  },
+  {
+   "text": "it",
+   "start": 25.2,
+   "end": 25.28,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 25.32,
+   "end": 25.36,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 25.44,
+   "end": 25.6,
+   "paragraph": 2
+  },
+  {
+   "text": "tall,",
+   "start": 25.64,
+   "end": 26.16,
+   "paragraph": 2
+  },
+  {
+   "text": "narrow",
+   "start": 26.2,
+   "end": 26.48,
+   "paragraph": 2
+  },
+  {
+   "text": "spike.",
+   "start": 26.56,
+   "end": 27.36,
+   "paragraph": 2
+  },
+  {
+   "text": "Engineers",
+   "start": 27.68,
+   "end": 28.24,
+   "paragraph": 3
+  },
+  {
+   "text": "describe",
+   "start": 28.48,
+   "end": 28.72,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 28.76,
+   "end": 28.8,
+   "paragraph": 3
+  },
+  {
+   "text": "sharpness",
+   "start": 28.88,
+   "end": 29.44,
+   "paragraph": 3
+  },
+  {
+   "text": "with",
+   "start": 29.52,
+   "end": 29.68,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 29.72,
+   "end": 29.76,
+   "paragraph": 3
+  },
+  {
+   "text": "number",
+   "start": 29.84,
+   "end": 30.16,
+   "paragraph": 3
+  },
+  {
+   "text": "called",
+   "start": 30.24,
+   "end": 30.56,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 30.72,
+   "end": 30.8,
+   "paragraph": 3
+  },
+  {
+   "text": "quality",
+   "start": 30.88,
+   "end": 31.28,
+   "paragraph": 3
+  },
+  {
+   "text": "factor,",
+   "start": 31.36,
+   "end": 32,
+   "paragraph": 3
+  },
+  {
+   "text": "or",
+   "start": 32.08,
+   "end": 32.24,
+   "paragraph": 3
+  },
+  {
+   "text": "Q.",
+   "start": 32.48,
+   "end": 32.88,
+   "paragraph": 3
+  },
+  {
+   "text": "In",
+   "start": 33.44,
+   "end": 33.52,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 33.56,
+   "end": 33.6,
+   "paragraph": 3
+  },
+  {
+   "text": "series",
+   "start": 33.68,
+   "end": 33.92,
+   "paragraph": 3
+  },
+  {
+   "text": "circuit,",
+   "start": 34,
+   "end": 34.72,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 34.76,
+   "end": 34.8,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 34.88,
+   "end": 34.96,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 35.04,
+   "end": 35.08,
+   "paragraph": 3
+  },
+  {
+   "text": "reactance",
+   "start": 35.12,
+   "end": 35.68,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 35.76,
+   "end": 35.84,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 35.88,
+   "end": 35.92,
+   "paragraph": 3
+  },
+  {
+   "text": "coil",
+   "start": 36,
+   "end": 36.32,
+   "paragraph": 3
+  },
+  {
+   "text": "at",
+   "start": 36.4,
+   "end": 36.48,
+   "paragraph": 3
+  },
+  {
+   "text": "resonance,",
+   "start": 36.56,
+   "end": 37.28,
+   "paragraph": 3
+  },
+  {
+   "text": "divided",
+   "start": 37.36,
+   "end": 37.76,
+   "paragraph": 3
+  },
+  {
+   "text": "by",
+   "start": 37.84,
+   "end": 37.92,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 38,
+   "end": 38.08,
+   "paragraph": 3
+  },
+  {
+   "text": "resistance.",
+   "start": 38.16,
+   "end": 38.8,
+   "paragraph": 3
+  },
+  {
+   "text": "In",
+   "start": 39.28,
+   "end": 39.36,
+   "paragraph": 3
+  },
+  {
+   "text": "ours,",
+   "start": 39.44,
+   "end": 40,
+   "paragraph": 3
+  },
+  {
+   "text": "about",
+   "start": 40.16,
+   "end": 40.48,
+   "paragraph": 3
+  },
+  {
+   "text": "thirty-two",
+   "start": 40.64,
+   "end": 41.12,
+   "paragraph": 3
+  },
+  {
+   "text": "divided",
+   "start": 41.28,
+   "end": 41.68,
+   "paragraph": 3
+  },
+  {
+   "text": "by",
+   "start": 41.76,
+   "end": 41.92,
+   "paragraph": 3
+  },
+  {
+   "text": "two.",
+   "start": 42,
+   "end": 42.64,
+   "paragraph": 3
+  },
+  {
+   "text": "A",
+   "start": 42.72,
+   "end": 42.8,
+   "paragraph": 3
+  },
+  {
+   "text": "Q",
+   "start": 42.88,
+   "end": 43.12,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 43.2,
+   "end": 43.36,
+   "paragraph": 3
+  },
+  {
+   "text": "sixteen.",
+   "start": 43.52,
+   "end": 44.32,
+   "paragraph": 3
+  },
+  {
+   "text": "That",
+   "start": 44.64,
+   "end": 44.8,
+   "paragraph": 4
+  },
+  {
+   "text": "number",
+   "start": 44.88,
+   "end": 45.2,
+   "paragraph": 4
+  },
+  {
+   "text": "also",
+   "start": 45.28,
+   "end": 45.6,
+   "paragraph": 4
+  },
+  {
+   "text": "tells",
+   "start": 45.68,
+   "end": 45.92,
+   "paragraph": 4
+  },
+  {
+   "text": "you",
+   "start": 46,
+   "end": 46.08,
+   "paragraph": 4
+  },
+  {
+   "text": "how",
+   "start": 46.24,
+   "end": 46.4,
+   "paragraph": 4
+  },
+  {
+   "text": "far",
+   "start": 46.56,
+   "end": 46.8,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 46.84,
+   "end": 46.88,
+   "paragraph": 4
+  },
+  {
+   "text": "voltage",
+   "start": 46.96,
+   "end": 47.36,
+   "paragraph": 4
+  },
+  {
+   "text": "climbs.",
+   "start": 47.44,
+   "end": 48.2,
+   "paragraph": 4
+  },
+  {
+   "text": "Sixteen",
+   "start": 48.48,
+   "end": 48.88,
+   "paragraph": 4
+  },
+  {
+   "text": "times",
+   "start": 49.04,
+   "end": 49.28,
+   "paragraph": 4
+  },
+  {
+   "text": "ten",
+   "start": 49.36,
+   "end": 49.52,
+   "paragraph": 4
+  },
+  {
+   "text": "volts,",
+   "start": 49.6,
+   "end": 50.12,
+   "paragraph": 4
+  },
+  {
+   "text": "near",
+   "start": 50.24,
+   "end": 50.4,
+   "paragraph": 4
+  },
+  {
+   "text": "enough,",
+   "start": 50.48,
+   "end": 51.04,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 51.12,
+   "end": 51.2,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 51.28,
+   "end": 51.36,
+   "paragraph": 4
+  },
+  {
+   "text": "hundred",
+   "start": 51.4,
+   "end": 51.6,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 51.68,
+   "end": 51.84,
+   "paragraph": 4
+  },
+  {
+   "text": "fifty-eight",
+   "start": 51.947,
+   "end": 52.32,
+   "paragraph": 4
+  },
+  {
+   "text": "we",
+   "start": 52.4,
+   "end": 52.56,
+   "paragraph": 4
+  },
+  {
+   "text": "measured.",
+   "start": 52.64,
+   "end": 53.32,
+   "paragraph": 4
+  },
+  {
+   "text": "A",
+   "start": 53.6,
+   "end": 53.76,
+   "paragraph": 5
+  },
+  {
+   "text": "high",
+   "start": 53.88,
+   "end": 54,
+   "paragraph": 5
+  },
+  {
+   "text": "Q",
+   "start": 54.16,
+   "end": 54.48,
+   "paragraph": 5
+  },
+  {
+   "text": "rings",
+   "start": 54.64,
+   "end": 54.96,
+   "paragraph": 5
+  },
+  {
+   "text": "like",
+   "start": 55.04,
+   "end": 55.2,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 55.24,
+   "end": 55.28,
+   "paragraph": 5
+  },
+  {
+   "text": "good",
+   "start": 55.44,
+   "end": 55.6,
+   "paragraph": 5
+  },
+  {
+   "text": "bell.",
+   "start": 55.68,
+   "end": 56.48,
+   "paragraph": 5
+  },
+  {
+   "text": "A",
+   "start": 56.52,
+   "end": 56.56,
+   "paragraph": 5
+  },
+  {
+   "text": "low",
+   "start": 56.64,
+   "end": 56.88,
+   "paragraph": 5
+  },
+  {
+   "text": "Q",
+   "start": 56.96,
+   "end": 57.44,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 57.52,
+   "end": 57.6,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 57.68,
+   "end": 57.76,
+   "paragraph": 5
+  },
+  {
+   "text": "bell",
+   "start": 57.96,
+   "end": 58.16,
+   "paragraph": 5
+  },
+  {
+   "text": "wrapped",
+   "start": 58.24,
+   "end": 58.56,
+   "paragraph": 5
+  },
+  {
+   "text": "in",
+   "start": 58.6,
+   "end": 58.64,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 58.72,
+   "end": 58.8,
+   "paragraph": 5
+  },
+  {
+   "text": "towel.",
+   "start": 58.84,
+   "end": 59.44,
+   "paragraph": 5
+  }
+ ]
+}

@@ -1,0 +1,811 @@
+1
+00:00:00,667 --> 00:00:02,817
+Here is an old electric clock.
+
+2
+00:00:03,067 --> 00:00:04,017
+Open the back.
+
+3
+00:00:04,427 --> 00:00:06,817
+There is no spring, and no pendulum.
+
+4
+00:00:07,147 --> 00:00:10,497
+There is only a small motor, joined to the supply.
+
+5
+00:00:10,827 --> 00:00:14,297
+And yet it keeps good time, day after day.
+
+6
+00:00:14,427 --> 00:00:16,257
+How does a motor know the time?
+
+7
+00:00:16,587 --> 00:00:19,887
+In the last film, we left a big generator running with
+
+8
+00:00:19,907 --> 00:00:22,737
+the grid, and somebody shut off its steam.
+
+9
+00:00:23,067 --> 00:00:24,337
+It did not stop.
+
+10
+00:00:24,667 --> 00:00:28,617
+It became a motor, turning at exactly one speed.
+
+11
+00:00:28,747 --> 00:00:31,767
+The big machine and the little clock are the same kind
+
+12
+00:00:31,787 --> 00:00:32,497
+of motor.
+
+13
+00:00:32,827 --> 00:00:36,097
+Put a small load on it, and it runs at that speed.
+
+14
+00:00:36,347 --> 00:00:39,977
+Put a bigger load on it, and it still runs at that speed.
+
+15
+00:00:40,107 --> 00:00:42,097
+But it has a secret.
+
+16
+00:00:42,187 --> 00:00:45,207
+Connect it to the supply when it is standing still,
+
+17
+00:00:45,227 --> 00:00:47,217
+and it will not start at all.
+
+18
+00:00:51,367 --> 00:00:53,197
+Remember the last two films.
+
+19
+00:00:53,607 --> 00:00:56,867
+Three still coils, fed with three phases,
+
+20
+00:00:56,887 --> 00:00:59,197
+make a magnetic field that turns.
+
+21
+00:00:59,687 --> 00:01:02,397
+Nothing moves, but the field goes round.
+
+22
+00:01:02,887 --> 00:01:06,117
+In the induction motor, we put a cage inside.
+
+23
+00:01:06,247 --> 00:01:09,437
+The cage chases the field, and never catches it.
+
+24
+00:01:09,767 --> 00:01:11,677
+It must always slip a little.
+
+25
+00:01:12,167 --> 00:01:15,197
+Now take out the cage, and put in a magnet.
+
+26
+00:01:15,367 --> 00:01:18,307
+The north pole of the magnet holds the south pole of the
+
+27
+00:01:18,327 --> 00:01:20,477
+field, and they go round together.
+
+28
+00:01:20,887 --> 00:01:22,317
+There is no slip.
+
+29
+00:01:22,407 --> 00:01:23,917
+Not a little slip.
+
+30
+00:01:23,967 --> 00:01:24,637
+None.
+
+31
+00:01:24,807 --> 00:01:27,587
+So the speed is the speed of the field.
+
+32
+00:01:27,607 --> 00:01:30,387
+One hundred and twenty, times the frequency,
+
+33
+00:01:30,407 --> 00:01:32,517
+divided by the number of poles.
+
+34
+00:01:32,647 --> 00:01:35,027
+With four poles, at fifty hertz,
+
+35
+00:01:35,047 --> 00:01:37,627
+that is fifteen hundred turns a minute.
+
+36
+00:01:37,647 --> 00:01:39,757
+Not fourteen hundred and ninety-nine.
+
+37
+00:01:41,100 --> 00:01:43,210
+Then why will it not start?
+
+38
+00:01:43,340 --> 00:01:46,050
+Think of a fast roundabout in a playground.
+
+39
+00:01:46,140 --> 00:01:49,010
+You stand beside it, and try to catch a handle.
+
+40
+00:01:49,340 --> 00:01:52,000
+It is gone before your hand can close.
+
+41
+00:01:52,020 --> 00:01:54,760
+But run beside it, at the same speed,
+
+42
+00:01:54,780 --> 00:01:57,080
+and you can take the handle easily.
+
+43
+00:01:57,100 --> 00:01:59,200
+The magnet has the same trouble.
+
+44
+00:01:59,220 --> 00:02:02,000
+It is heavy, and it is standing still.
+
+45
+00:02:02,020 --> 00:02:04,040
+The field rushes past it.
+
+46
+00:02:04,060 --> 00:02:06,600
+For a moment it pulls the magnet forward,
+
+47
+00:02:06,620 --> 00:02:09,170
+and a moment later it pulls it back.
+
+48
+00:02:09,340 --> 00:02:12,600
+Forward and back, a hundred times in a second.
+
+49
+00:02:12,620 --> 00:02:16,480
+The two pulls cancel, and the magnet only trembles.
+
+50
+00:02:16,500 --> 00:02:18,840
+So the motor must be helped.
+
+51
+00:02:18,860 --> 00:02:21,880
+We must first bring it almost to full speed.
+
+52
+00:02:21,900 --> 00:02:23,970
+Then the field can take its hand.
+
+53
+00:02:25,333 --> 00:02:26,523
+How do we help it?
+
+54
+00:02:26,853 --> 00:02:28,403
+With an old friend.
+
+55
+00:02:28,533 --> 00:02:31,433
+We put copper bars into the faces of the poles,
+
+56
+00:02:31,453 --> 00:02:33,163
+and join them at the ends.
+
+57
+00:02:33,493 --> 00:02:34,923
+It is a small cage.
+
+58
+00:02:35,413 --> 00:02:39,153
+Now, when we switch on, the motor starts as an induction
+
+59
+00:02:39,173 --> 00:02:39,923
+motor.
+
+60
+00:02:40,053 --> 00:02:43,633
+It climbs, and it comes close to the speed of the field,
+
+61
+00:02:43,653 --> 00:02:45,483
+but it cannot reach it.
+
+62
+00:02:45,653 --> 00:02:49,593
+At that moment, we send direct current into the magnet.
+
+63
+00:02:49,613 --> 00:02:53,393
+The magnet wakes up, finds the field passing slowly beside
+
+64
+00:02:53,413 --> 00:02:55,273
+it, and takes hold.
+
+65
+00:02:55,293 --> 00:02:57,153
+It pulls into step.
+
+66
+00:02:57,173 --> 00:02:59,633
+Now the cage moves with the field.
+
+67
+00:02:59,653 --> 00:03:03,073
+Nothing cuts it, and it carries almost no current.
+
+68
+00:03:03,093 --> 00:03:04,683
+It is resting.
+
+69
+00:03:04,733 --> 00:03:08,043
+But if the load jumps, and the magnet begins to swing
+
+70
+00:03:08,093 --> 00:03:10,353
+forward and back, the cage wakes,
+
+71
+00:03:10,373 --> 00:03:11,753
+and calms it.
+
+72
+00:03:11,773 --> 00:03:14,073
+That swinging is called hunting,
+
+73
+00:03:14,093 --> 00:03:17,003
+and these bars are called damper bars.
+
+74
+00:03:17,333 --> 00:03:18,923
+There are two other ways.
+
+75
+00:03:19,013 --> 00:03:22,953
+A small motor on the same shaft can bring it up to speed.
+
+76
+00:03:22,973 --> 00:03:26,513
+Or an electronic drive can start the field slowly,
+
+77
+00:03:26,533 --> 00:03:29,803
+and let the magnet follow it from the very first turn.
+
+78
+00:03:31,167 --> 00:03:34,837
+What happens when we load it, if the speed cannot fall?
+
+79
+00:03:35,007 --> 00:03:38,107
+Think of the field and the magnet as two hands,
+
+80
+00:03:38,127 --> 00:03:39,557
+joined by a rubber band.
+
+81
+00:03:39,887 --> 00:03:42,477
+With no load, the hands are together.
+
+82
+00:03:42,607 --> 00:03:45,797
+Add a load, and the magnet falls back a little.
+
+83
+00:03:45,887 --> 00:03:49,597
+The band stretches, and a stretched band pulls harder.
+
+84
+00:03:49,727 --> 00:03:52,827
+So the magnet stays there, a few degrees behind,
+
+85
+00:03:52,847 --> 00:03:55,557
+and turns at the same speed as before.
+
+86
+00:03:55,727 --> 00:03:58,837
+In the induction motor, the gap kept growing.
+
+87
+00:03:59,087 --> 00:04:00,117
+That was slip.
+
+88
+00:04:00,447 --> 00:04:02,357
+Here the gap stays fixed.
+
+89
+00:04:02,527 --> 00:04:04,357
+It is called the load angle.
+
+90
+00:04:04,767 --> 00:04:08,117
+More load, a bigger angle, and a stronger pull.
+
+91
+00:04:08,207 --> 00:04:09,997
+But only up to a limit.
+
+92
+00:04:10,127 --> 00:04:13,877
+For a round rotor, the pull is strongest at ninety degrees.
+
+93
+00:04:14,127 --> 00:04:16,717
+Ask for more, and the band breaks.
+
+94
+00:04:16,767 --> 00:04:19,627
+The motor falls out of step, and must be switched off
+
+95
+00:04:19,647 --> 00:04:20,477
+quickly.
+
+96
+00:04:20,607 --> 00:04:23,307
+The biggest load it can carry has a name:
+
+97
+00:04:23,327 --> 00:04:24,597
+the pull-out torque.
+
+98
+00:04:24,847 --> 00:04:26,587
+And if you want a stronger band,
+
+99
+00:04:26,607 --> 00:04:28,117
+you already know the handle.
+
+100
+00:04:28,367 --> 00:04:30,757
+Give the magnet more direct current.
+
+101
+00:04:32,133 --> 00:04:35,083
+Now comes the part that no other motor can do.
+
+102
+00:04:35,573 --> 00:04:39,003
+Keep the load the same, and turn only the excitation.
+
+103
+00:04:39,493 --> 00:04:42,283
+What should happen to the current that the motor takes?
+
+104
+00:04:42,453 --> 00:04:45,233
+The work is the same, so you may think the current is
+
+105
+00:04:45,253 --> 00:04:45,803
+the same.
+
+106
+00:04:46,133 --> 00:04:47,323
+It is not.
+
+107
+00:04:47,493 --> 00:04:51,283
+The supply needs a certain total magnetism in the machine.
+
+108
+00:04:51,413 --> 00:04:54,673
+If our magnet is weak, the motor must borrow the rest
+
+109
+00:04:54,693 --> 00:04:55,803
+from the line.
+
+110
+00:04:55,973 --> 00:04:58,353
+That borrowed current does no work,
+
+111
+00:04:58,373 --> 00:04:59,563
+and it lags.
+
+112
+00:04:59,653 --> 00:05:01,963
+We call the motor under-excited.
+
+113
+00:05:02,453 --> 00:05:05,403
+Make the magnet stronger, and it borrows less.
+
+114
+00:05:05,653 --> 00:05:07,083
+The current falls.
+
+115
+00:05:07,173 --> 00:05:09,563
+At one point it borrows nothing.
+
+116
+00:05:09,653 --> 00:05:12,993
+The current is at its lowest, and the power factor is
+
+117
+00:05:13,013 --> 00:05:13,763
+one.
+
+118
+00:05:13,973 --> 00:05:15,883
+Make the magnet stronger still.
+
+119
+00:05:16,213 --> 00:05:19,793
+Now it has more than it needs, so it gives some back to
+
+120
+00:05:19,813 --> 00:05:20,443
+the line.
+
+121
+00:05:20,773 --> 00:05:24,083
+The current rises again, but now it leads.
+
+122
+00:05:24,133 --> 00:05:26,283
+We call it over-excited.
+
+123
+00:05:26,453 --> 00:05:28,833
+Draw the current against the excitation,
+
+124
+00:05:28,853 --> 00:05:30,523
+and you get the letter V.
+
+125
+00:05:30,853 --> 00:05:34,113
+The left side is lagging, the right side is leading,
+
+126
+00:05:34,133 --> 00:05:36,123
+and the bottom is unity.
+
+127
+00:05:36,293 --> 00:05:38,683
+Every examiner loves this curve.
+
+128
+00:05:40,033 --> 00:05:41,373
+And this is useful.
+
+129
+00:05:41,393 --> 00:05:44,693
+A factory is full of induction motors,
+
+130
+00:05:44,713 --> 00:05:46,903
+and all of them take a lagging current.
+
+131
+00:05:47,393 --> 00:05:50,933
+In the film about power, we put capacitors beside them,
+
+132
+00:05:50,953 --> 00:05:53,303
+and the current in the wires came down.
+
+133
+00:05:53,473 --> 00:05:57,053
+An over-excited synchronous motor does the same thing.
+
+134
+00:05:57,073 --> 00:06:00,413
+It takes a leading current, just like a capacitor.
+
+135
+00:06:00,433 --> 00:06:03,573
+It can turn a pump, and help the whole factory at the
+
+136
+00:06:03,593 --> 00:06:04,653
+same time.
+
+137
+00:06:04,673 --> 00:06:06,893
+Some of them have no load at all.
+
+138
+00:06:06,913 --> 00:06:08,813
+The shaft turns nothing.
+
+139
+00:06:08,833 --> 00:06:10,853
+They only stand there, spinning,
+
+140
+00:06:10,873 --> 00:06:13,133
+and hold up the voltage of the line.
+
+141
+00:06:13,153 --> 00:06:16,533
+Such a machine is called a synchronous condenser.
+
+142
+00:06:16,553 --> 00:06:19,933
+And it is better than a box of capacitors in one way:
+
+143
+00:06:19,953 --> 00:06:23,613
+you can turn one wheel, and change it smoothly from leading
+
+144
+00:06:23,633 --> 00:06:24,693
+to lagging.
+
+145
+00:06:24,713 --> 00:06:26,693
+They are becoming popular again.
+
+146
+00:06:26,713 --> 00:06:29,693
+A heavy, spinning machine helps to keep the frequency
+
+147
+00:06:29,713 --> 00:06:33,223
+steady, in a grid with more and more solar power.
+
+148
+00:06:34,600 --> 00:06:38,150
+Who found out that the generator is also a motor?
+
+149
+00:06:38,360 --> 00:06:41,220
+In eighteen eighty-four, John Hopkinson,
+
+150
+00:06:41,240 --> 00:06:44,580
+in England, published the theory of two such machines
+
+151
+00:06:44,600 --> 00:06:48,260
+on the same wires, and how each one holds the other in
+
+152
+00:06:48,280 --> 00:06:49,420
+step.
+
+153
+00:06:49,440 --> 00:06:52,220
+Seven years later, it went to work.
+
+154
+00:06:52,240 --> 00:06:54,260
+High in the mountains of Colorado,
+
+155
+00:06:54,280 --> 00:06:57,740
+near a town called Telluride, there was a gold mine,
+
+156
+00:06:57,760 --> 00:07:00,820
+and carrying fuel up to it cost too much.
+
+157
+00:07:00,840 --> 00:07:04,020
+So they put a generator beside a river in the valley,
+
+158
+00:07:04,040 --> 00:07:06,340
+and ran two wires up the mountain,
+
+159
+00:07:06,360 --> 00:07:08,260
+for about four kilometres.
+
+160
+00:07:08,280 --> 00:07:10,420
+And at the top, to drive the mill,
+
+161
+00:07:10,440 --> 00:07:12,820
+they put an identical machine.
+
+162
+00:07:12,840 --> 00:07:15,940
+One was turned by water, and made electricity.
+
+163
+00:07:15,960 --> 00:07:17,860
+The other took the electricity,
+
+164
+00:07:17,880 --> 00:07:19,300
+and turned the mill.
+
+165
+00:07:19,320 --> 00:07:20,350
+They were twins.
+
+166
+00:07:20,840 --> 00:07:23,260
+It started work in eighteen ninety-one,
+
+167
+00:07:23,280 --> 00:07:26,190
+and a small induction motor brought it up to speed.
+
+168
+00:07:27,000 --> 00:07:30,660
+Then, in nineteen sixteen, Henry Warren had a smaller
+
+169
+00:07:30,680 --> 00:07:31,230
+idea.
+
+170
+00:07:31,720 --> 00:07:34,660
+If a motor follows the frequency exactly,
+
+171
+00:07:34,680 --> 00:07:36,510
+it can drive the hands of a clock.
+
+172
+00:07:37,000 --> 00:07:40,180
+But the power stations did not hold the frequency well,
+
+173
+00:07:40,200 --> 00:07:43,740
+and his clocks could be wrong by many minutes in a day.
+
+174
+00:07:43,760 --> 00:07:47,620
+So he built a master clock for the power house in Boston,
+
+175
+00:07:47,640 --> 00:07:49,780
+so that the operators could see their error,
+
+176
+00:07:49,800 --> 00:07:51,140
+and correct it.
+
+177
+00:07:51,160 --> 00:07:54,590
+He wanted to sell clocks, and he helped to make the frequency
+
+178
+00:07:54,640 --> 00:07:55,230
+steady.
+
+179
+00:07:56,567 --> 00:07:57,917
+So let's put it together.
+
+180
+00:07:58,247 --> 00:08:01,037
+Three still coils make a turning field.
+
+181
+00:08:01,127 --> 00:08:04,237
+A magnet locks to it, and there is no slip.
+
+182
+00:08:04,647 --> 00:08:07,987
+The speed is one hundred and twenty times the frequency,
+
+183
+00:08:08,007 --> 00:08:09,437
+divided by the poles.
+
+184
+00:08:09,767 --> 00:08:11,757
+It cannot start by itself.
+
+185
+00:08:12,167 --> 00:08:15,947
+Copper bars in the poles start it like an induction motor,
+
+186
+00:08:15,967 --> 00:08:19,117
+and then the direct current pulls it into step.
+
+187
+00:08:19,207 --> 00:08:21,557
+A load does not change the speed.
+
+188
+00:08:21,607 --> 00:08:23,197
+It changes the angle.
+
+189
+00:08:23,527 --> 00:08:25,997
+Too much load, and it falls out of step.
+
+190
+00:08:26,327 --> 00:08:28,797
+And the excitation changes the current.
+
+191
+00:08:29,127 --> 00:08:30,837
+Weak, and it lags.
+
+192
+00:08:30,887 --> 00:08:32,637
+Strong, and it leads.
+
+193
+00:08:32,967 --> 00:08:35,307
+In between, the current is lowest,
+
+194
+00:08:35,327 --> 00:08:37,197
+and the power factor is one.
+
+195
+00:08:37,527 --> 00:08:39,037
+That is the V curve.
+
+196
+00:08:39,287 --> 00:08:41,077
+Now look around your own house.
+
+197
+00:08:41,127 --> 00:08:44,557
+The fan, the mixer and the drill have motors too.
+
+198
+00:08:44,967 --> 00:08:47,507
+But your house has only one phase,
+
+199
+00:08:47,527 --> 00:08:50,797
+and one phase cannot make a turning field by itself.
+
+200
+00:08:51,127 --> 00:08:53,517
+Then how does the fan know which way to turn?
+
+201
+00:08:53,927 --> 00:08:57,197
+Next time: the small motors around the house.
+
+202
+00:08:57,287 --> 00:09:00,867
+If this helped you see it, and not just calculate it,
+
+203
+00:09:00,887 --> 00:09:03,837
+please like, share, and subscribe to this channel.

@@ -1,0 +1,992 @@
+{
+ "chapter": 2,
+ "title": "The push on a wire",
+ "characters": 901,
+ "duration": 61.727347,
+ "words": [
+  {
+   "text": "Begin",
+   "start": 0,
+   "end": 0.288,
+   "paragraph": 0
+  },
+  {
+   "text": "with",
+   "start": 0.32,
+   "end": 0.58,
+   "paragraph": 0
+  },
+  {
+   "text": "one",
+   "start": 0.64,
+   "end": 0.88,
+   "paragraph": 0
+  },
+  {
+   "text": "wire",
+   "start": 0.96,
+   "end": 1.28,
+   "paragraph": 0
+  },
+  {
+   "text": "between",
+   "start": 1.36,
+   "end": 1.714,
+   "paragraph": 0
+  },
+  {
+   "text": "two",
+   "start": 1.76,
+   "end": 1.947,
+   "paragraph": 0
+  },
+  {
+   "text": "magnets.",
+   "start": 2,
+   "end": 2.92,
+   "paragraph": 0
+  },
+  {
+   "text": "Send",
+   "start": 3.2,
+   "end": 3.36,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 3.44,
+   "end": 3.52,
+   "paragraph": 1
+  },
+  {
+   "text": "current",
+   "start": 3.68,
+   "end": 3.84,
+   "paragraph": 1
+  },
+  {
+   "text": "through",
+   "start": 3.92,
+   "end": 4.08,
+   "paragraph": 1
+  },
+  {
+   "text": "it,",
+   "start": 4.16,
+   "end": 4.56,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 4.64,
+   "end": 4.72,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 4.8,
+   "end": 4.84,
+   "paragraph": 1
+  },
+  {
+   "text": "wire",
+   "start": 4.88,
+   "end": 5.2,
+   "paragraph": 1
+  },
+  {
+   "text": "jumps",
+   "start": 5.36,
+   "end": 5.6,
+   "paragraph": 1
+  },
+  {
+   "text": "sideways.",
+   "start": 5.68,
+   "end": 6.6,
+   "paragraph": 1
+  },
+  {
+   "text": "Reverse",
+   "start": 6.88,
+   "end": 7.28,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 7.32,
+   "end": 7.36,
+   "paragraph": 1
+  },
+  {
+   "text": "current,",
+   "start": 7.44,
+   "end": 8.08,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 8.16,
+   "end": 8.24,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 8.28,
+   "end": 8.32,
+   "paragraph": 1
+  },
+  {
+   "text": "jumps",
+   "start": 8.48,
+   "end": 8.72,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 8.76,
+   "end": 8.8,
+   "paragraph": 1
+  },
+  {
+   "text": "other",
+   "start": 8.88,
+   "end": 9.04,
+   "paragraph": 1
+  },
+  {
+   "text": "way.",
+   "start": 9.12,
+   "end": 9.64,
+   "paragraph": 1
+  },
+  {
+   "text": "Why?",
+   "start": 9.92,
+   "end": 10.56,
+   "paragraph": 2
+  },
+  {
+   "text": "Because",
+   "start": 10.88,
+   "end": 11.12,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 11.2,
+   "end": 11.28,
+   "paragraph": 2
+  },
+  {
+   "text": "current",
+   "start": 11.36,
+   "end": 11.68,
+   "paragraph": 2
+  },
+  {
+   "text": "makes",
+   "start": 11.76,
+   "end": 12,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 12.08,
+   "end": 12.16,
+   "paragraph": 2
+  },
+  {
+   "text": "magnetic",
+   "start": 12.24,
+   "end": 12.72,
+   "paragraph": 2
+  },
+  {
+   "text": "field",
+   "start": 12.8,
+   "end": 13.04,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 13.08,
+   "end": 13.12,
+   "paragraph": 2
+  },
+  {
+   "text": "its",
+   "start": 13.24,
+   "end": 13.36,
+   "paragraph": 2
+  },
+  {
+   "text": "own,",
+   "start": 13.44,
+   "end": 13.92,
+   "paragraph": 2
+  },
+  {
+   "text": "round",
+   "start": 14,
+   "end": 14.24,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 14.32,
+   "end": 14.4,
+   "paragraph": 2
+  },
+  {
+   "text": "wire.",
+   "start": 14.6,
+   "end": 14.88,
+   "paragraph": 2
+  },
+  {
+   "text": "On",
+   "start": 15.44,
+   "end": 15.6,
+   "paragraph": 2
+  },
+  {
+   "text": "one",
+   "start": 15.68,
+   "end": 15.84,
+   "paragraph": 2
+  },
+  {
+   "text": "side,",
+   "start": 15.92,
+   "end": 16.4,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 16.48,
+   "end": 16.56,
+   "paragraph": 2
+  },
+  {
+   "text": "two",
+   "start": 16.64,
+   "end": 16.72,
+   "paragraph": 2
+  },
+  {
+   "text": "fields",
+   "start": 16.88,
+   "end": 17.2,
+   "paragraph": 2
+  },
+  {
+   "text": "help",
+   "start": 17.28,
+   "end": 17.52,
+   "paragraph": 2
+  },
+  {
+   "text": "each",
+   "start": 17.6,
+   "end": 17.68,
+   "paragraph": 2
+  },
+  {
+   "text": "other.",
+   "start": 17.76,
+   "end": 18.24,
+   "paragraph": 2
+  },
+  {
+   "text": "On",
+   "start": 18.48,
+   "end": 18.56,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 18.64,
+   "end": 18.72,
+   "paragraph": 2
+  },
+  {
+   "text": "other",
+   "start": 18.8,
+   "end": 18.96,
+   "paragraph": 2
+  },
+  {
+   "text": "side,",
+   "start": 19.04,
+   "end": 19.52,
+   "paragraph": 2
+  },
+  {
+   "text": "they",
+   "start": 19.6,
+   "end": 19.68,
+   "paragraph": 2
+  },
+  {
+   "text": "cancel.",
+   "start": 19.92,
+   "end": 20.24,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 20.8,
+   "end": 20.88,
+   "paragraph": 2
+  },
+  {
+   "text": "wire",
+   "start": 20.96,
+   "end": 21.28,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 21.36,
+   "end": 21.52,
+   "paragraph": 2
+  },
+  {
+   "text": "pushed",
+   "start": 21.6,
+   "end": 21.84,
+   "paragraph": 2
+  },
+  {
+   "text": "from",
+   "start": 21.92,
+   "end": 22.08,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 22.12,
+   "end": 22.16,
+   "paragraph": 2
+  },
+  {
+   "text": "crowded",
+   "start": 22.24,
+   "end": 22.64,
+   "paragraph": 2
+  },
+  {
+   "text": "side",
+   "start": 22.72,
+   "end": 23.04,
+   "paragraph": 2
+  },
+  {
+   "text": "to",
+   "start": 23.2,
+   "end": 23.28,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 23.32,
+   "end": 23.36,
+   "paragraph": 2
+  },
+  {
+   "text": "empty",
+   "start": 23.44,
+   "end": 23.76,
+   "paragraph": 2
+  },
+  {
+   "text": "side.",
+   "start": 23.84,
+   "end": 24.48,
+   "paragraph": 2
+  },
+  {
+   "text": "Michael",
+   "start": 24.8,
+   "end": 25.12,
+   "paragraph": 3
+  },
+  {
+   "text": "Faraday",
+   "start": 25.2,
+   "end": 25.68,
+   "paragraph": 3
+  },
+  {
+   "text": "used",
+   "start": 25.76,
+   "end": 26,
+   "paragraph": 3
+  },
+  {
+   "text": "this",
+   "start": 26.08,
+   "end": 26.24,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 26.32,
+   "end": 26.48,
+   "paragraph": 3
+  },
+  {
+   "text": "eighteen",
+   "start": 26.56,
+   "end": 26.8,
+   "paragraph": 3
+  },
+  {
+   "text": "twenty-one,",
+   "start": 26.96,
+   "end": 27.84,
+   "paragraph": 3
+  },
+  {
+   "text": "to",
+   "start": 27.88,
+   "end": 27.92,
+   "paragraph": 3
+  },
+  {
+   "text": "make",
+   "start": 28,
+   "end": 28.16,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 28.2,
+   "end": 28.24,
+   "paragraph": 3
+  },
+  {
+   "text": "wire",
+   "start": 28.32,
+   "end": 28.64,
+   "paragraph": 3
+  },
+  {
+   "text": "swing",
+   "start": 28.8,
+   "end": 29.04,
+   "paragraph": 3
+  },
+  {
+   "text": "round",
+   "start": 29.2,
+   "end": 29.52,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 29.6,
+   "end": 29.68,
+   "paragraph": 3
+  },
+  {
+   "text": "round",
+   "start": 29.76,
+   "end": 30,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 30.08,
+   "end": 30.12,
+   "paragraph": 3
+  },
+  {
+   "text": "magnet.",
+   "start": 30.16,
+   "end": 30.72,
+   "paragraph": 3
+  },
+  {
+   "text": "It",
+   "start": 31.2,
+   "end": 31.36,
+   "paragraph": 3
+  },
+  {
+   "text": "did",
+   "start": 31.48,
+   "end": 31.6,
+   "paragraph": 3
+  },
+  {
+   "text": "no",
+   "start": 31.68,
+   "end": 31.84,
+   "paragraph": 3
+  },
+  {
+   "text": "useful",
+   "start": 31.92,
+   "end": 32.24,
+   "paragraph": 3
+  },
+  {
+   "text": "work.",
+   "start": 32.32,
+   "end": 32.88,
+   "paragraph": 3
+  },
+  {
+   "text": "But",
+   "start": 33.12,
+   "end": 33.36,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 33.52,
+   "end": 33.6,
+   "paragraph": 3
+  },
+  {
+   "text": "was",
+   "start": 33.68,
+   "end": 33.76,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 33.84,
+   "end": 34,
+   "paragraph": 3
+  },
+  {
+   "text": "first",
+   "start": 34.08,
+   "end": 34.32,
+   "paragraph": 3
+  },
+  {
+   "text": "time",
+   "start": 34.4,
+   "end": 34.72,
+   "paragraph": 3
+  },
+  {
+   "text": "electricity",
+   "start": 34.8,
+   "end": 35.52,
+   "paragraph": 3
+  },
+  {
+   "text": "had",
+   "start": 35.6,
+   "end": 35.84,
+   "paragraph": 3
+  },
+  {
+   "text": "ever",
+   "start": 35.92,
+   "end": 36.16,
+   "paragraph": 3
+  },
+  {
+   "text": "produced",
+   "start": 36.24,
+   "end": 36.72,
+   "paragraph": 3
+  },
+  {
+   "text": "steady",
+   "start": 36.88,
+   "end": 37.2,
+   "paragraph": 3
+  },
+  {
+   "text": "motion.",
+   "start": 37.28,
+   "end": 37.76,
+   "paragraph": 3
+  },
+  {
+   "text": "How",
+   "start": 38.4,
+   "end": 38.56,
+   "paragraph": 4
+  },
+  {
+   "text": "strong",
+   "start": 38.64,
+   "end": 39.04,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 39.12,
+   "end": 39.2,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 39.24,
+   "end": 39.28,
+   "paragraph": 4
+  },
+  {
+   "text": "push?",
+   "start": 39.36,
+   "end": 39.76,
+   "paragraph": 4
+  },
+  {
+   "text": "It",
+   "start": 40.24,
+   "end": 40.32,
+   "paragraph": 4
+  },
+  {
+   "text": "is",
+   "start": 40.4,
+   "end": 40.48,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 40.56,
+   "end": 40.64,
+   "paragraph": 4
+  },
+  {
+   "text": "field,",
+   "start": 40.72,
+   "end": 41.36,
+   "paragraph": 4
+  },
+  {
+   "text": "times",
+   "start": 41.48,
+   "end": 41.6,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 41.68,
+   "end": 41.76,
+   "paragraph": 4
+  },
+  {
+   "text": "current,",
+   "start": 41.84,
+   "end": 42.4,
+   "paragraph": 4
+  },
+  {
+   "text": "times",
+   "start": 42.52,
+   "end": 42.64,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 42.72,
+   "end": 42.8,
+   "paragraph": 4
+  },
+  {
+   "text": "length",
+   "start": 42.88,
+   "end": 43.12,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 43.2,
+   "end": 43.28,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 43.32,
+   "end": 43.36,
+   "paragraph": 4
+  },
+  {
+   "text": "wire.",
+   "start": 43.44,
+   "end": 43.84,
+   "paragraph": 4
+  },
+  {
+   "text": "A",
+   "start": 44.32,
+   "end": 44.4,
+   "paragraph": 4
+  },
+  {
+   "text": "stronger",
+   "start": 44.48,
+   "end": 44.88,
+   "paragraph": 4
+  },
+  {
+   "text": "magnet,",
+   "start": 44.96,
+   "end": 45.68,
+   "paragraph": 4
+  },
+  {
+   "text": "more",
+   "start": 45.76,
+   "end": 45.92,
+   "paragraph": 4
+  },
+  {
+   "text": "current,",
+   "start": 46,
+   "end": 46.56,
+   "paragraph": 4
+  },
+  {
+   "text": "or",
+   "start": 46.64,
+   "end": 46.72,
+   "paragraph": 4
+  },
+  {
+   "text": "more",
+   "start": 46.8,
+   "end": 46.96,
+   "paragraph": 4
+  },
+  {
+   "text": "wire:",
+   "start": 47.04,
+   "end": 47.84,
+   "paragraph": 4
+  },
+  {
+   "text": "each",
+   "start": 47.92,
+   "end": 48.16,
+   "paragraph": 4
+  },
+  {
+   "text": "gives",
+   "start": 48.24,
+   "end": 48.48,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 48.56,
+   "end": 48.64,
+   "paragraph": 4
+  },
+  {
+   "text": "stronger",
+   "start": 48.72,
+   "end": 49.12,
+   "paragraph": 4
+  },
+  {
+   "text": "push.",
+   "start": 49.2,
+   "end": 49.6,
+   "paragraph": 4
+  },
+  {
+   "text": "And",
+   "start": 50.16,
+   "end": 50.32,
+   "paragraph": 5
+  },
+  {
+   "text": "if",
+   "start": 50.36,
+   "end": 50.4,
+   "paragraph": 5
+  },
+  {
+   "text": "you",
+   "start": 50.48,
+   "end": 50.56,
+   "paragraph": 5
+  },
+  {
+   "text": "forget",
+   "start": 50.72,
+   "end": 50.88,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 50.92,
+   "end": 50.96,
+   "paragraph": 5
+  },
+  {
+   "text": "direction,",
+   "start": 51.04,
+   "end": 51.92,
+   "paragraph": 5
+  },
+  {
+   "text": "hold",
+   "start": 52.04,
+   "end": 52.16,
+   "paragraph": 5
+  },
+  {
+   "text": "up",
+   "start": 52.24,
+   "end": 52.32,
+   "paragraph": 5
+  },
+  {
+   "text": "your",
+   "start": 52.4,
+   "end": 52.48,
+   "paragraph": 5
+  },
+  {
+   "text": "left",
+   "start": 52.56,
+   "end": 52.8,
+   "paragraph": 5
+  },
+  {
+   "text": "hand.",
+   "start": 52.96,
+   "end": 53.2,
+   "paragraph": 5
+  },
+  {
+   "text": "First",
+   "start": 53.68,
+   "end": 53.92,
+   "paragraph": 5
+  },
+  {
+   "text": "finger",
+   "start": 54,
+   "end": 54.24,
+   "paragraph": 5
+  },
+  {
+   "text": "for",
+   "start": 54.32,
+   "end": 54.4,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 54.48,
+   "end": 54.56,
+   "paragraph": 5
+  },
+  {
+   "text": "field,",
+   "start": 54.64,
+   "end": 55.36,
+   "paragraph": 5
+  },
+  {
+   "text": "second",
+   "start": 55.44,
+   "end": 55.68,
+   "paragraph": 5
+  },
+  {
+   "text": "finger",
+   "start": 55.76,
+   "end": 56.08,
+   "paragraph": 5
+  },
+  {
+   "text": "for",
+   "start": 56.16,
+   "end": 56.24,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 56.28,
+   "end": 56.32,
+   "paragraph": 5
+  },
+  {
+   "text": "current,",
+   "start": 56.4,
+   "end": 57.12,
+   "paragraph": 5
+  },
+  {
+   "text": "and",
+   "start": 57.2,
+   "end": 57.28,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 57.32,
+   "end": 57.36,
+   "paragraph": 5
+  },
+  {
+   "text": "thumb",
+   "start": 57.52,
+   "end": 57.84,
+   "paragraph": 5
+  },
+  {
+   "text": "shows",
+   "start": 58,
+   "end": 58.24,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 58.28,
+   "end": 58.32,
+   "paragraph": 5
+  },
+  {
+   "text": "motion.",
+   "start": 58.4,
+   "end": 58.88,
+   "paragraph": 5
+  },
+  {
+   "text": "This",
+   "start": 59.36,
+   "end": 59.6,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "start": 59.76,
+   "end": 59.84,
+   "paragraph": 5
+  },
+  {
+   "text": "Fleming's",
+   "start": 60,
+   "end": 60.48,
+   "paragraph": 5
+  },
+  {
+   "text": "left-hand",
+   "start": 60.64,
+   "end": 61.12,
+   "paragraph": 5
+  },
+  {
+   "text": "rule.",
+   "start": 61.2,
+   "end": 61.76,
+   "paragraph": 5
+  }
+ ]
+}
