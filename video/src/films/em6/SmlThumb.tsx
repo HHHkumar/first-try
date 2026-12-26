@@ -18,5 +18,6 @@ export const SmlThumb = () => (
         Why it only <span style={{ color: INK.p }}>hums.</span>
       </div>
     </AbsoluteFill>
+    <div style={{ position: 'absolute', left: 1615, top: 668, transform: 'translate(-50%,-50%) rotate(3deg)', fontFamily: sora, fontWeight: 700, fontSize: 78, letterSpacing: -3, color: '#2a1c70' }}>2.5 µF</div>
   </AbsoluteFill>
 );

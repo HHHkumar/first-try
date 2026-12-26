@@ -34,7 +34,7 @@ export const Sml3 = () => {
         {mode === 3 ? <Branches x={-4.2} i1={Math.cos(3 * t)} i2={Math.cos(3 * t)} cap={0} /> : null}
       </Studio>
     }>
-      {mode === 1 ? <Mark pose={pose} p={[-3.1, 3.9, 0]} align="right" size={40} color={PUSH} opacity={at(frame, 13.6) * (1 - at(frame, 15.2)) * op}>stuck</Mark> : null}
+      {mode === 1 ? <Mark pose={pose} p={[-3.4, 3.9, 0]} align="right" size={40} color={PUSH} opacity={at(frame, 13.6) * (1 - at(frame, 15.2)) * op}>stuck</Mark> : null}
       {mode === 2 ? <><Mark pose={pose} p={[-4.2, 4.0, 0]} dy={-14} size={36} color={C1} opacity={at(frame, 24.0) * op}>first coil</Mark><Mark pose={pose} p={[-1.35, 1.0, 0]} dy={0} align="left" size={36} color={C2} opacity={at(frame, 26.0) * (1 - at(frame, 28.4)) * op}>second coil</Mark><Mark pose={pose} p={[1.4, 3.2, 0]} align="left" size={36} color={C1} opacity={at(frame, 24.4) * op}>first current</Mark><Mark pose={pose} p={[5.4, 3.2, 0]} align="left" size={36} color={C2} opacity={at(frame, 28.8) * op}>second current</Mark><Mark pose={pose} p={[1.4, -0.1, 0]} align="left" size={36} opacity={at(frame, 30.6) * op}>a quarter of a cycle earlier</Mark></> : null}
       {mode === 3 ? <><Mark pose={pose} p={[-5.6, 1.1, 0]} align="right" size={36} opacity={at(frame, 40.6) * op}>one supply</Mark><Mark pose={pose} p={[4.3, 1.4, 0]} align="left" size={38} color={C2} opacity={at(frame, 42.6) * op}>early? how?</Mark></> : null}
       <Talk frame={frame} cuts={cuts} lines={[

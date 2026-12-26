@@ -20,7 +20,7 @@ Last updated: 25 December 2026.
 
 **Waiting on the owner:**
 
-1. **Script approval:** Electrical Machines 6, small motors around the house (`script/machines-6-small-motors.md`). Not voiced.
+1. **What comes next:** Electrical Machines 6 is the last film of the series. Shorts for the six machine films need approval first.
 2. **Lab experiment 10** (`#phasor`): built and tested in `web/lab/`, **not deployed**. The owner said yes on 25 December, but Netlify rejects the saved token (401), so it needs a new one (section 9).
 3. The YouTube Studio numbers listed in section 12.
 
@@ -40,9 +40,11 @@ Last updated: 25 December 2026.
 
 **Film 4, The synchronous generator** (`em4`, compositions `Sgn1`–`Sgn9`, scenes in `src/films/em4/`): script approved, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (9:26). Rebuild with `scripts/render-film.sh Sgn em4 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em4`. Upload text is entry 17. `Field`, `Salient`, `SteamSet`, `Sync` and `Tied` in its `scenes.tsx` are meant for reuse in film 5.
 
-**Film 5, The synchronous motor** (`em5`, compositions `Syn1`–`Syn9`, scenes in `src/films/em5/`): script approved 26 December 2026, narration recorded (**never regenerate it**), chapters built, picture audit and render in progress. Rebuild with `scripts/render-film.sh Syn em5 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em5`.
+**Film 5, The synchronous motor** (`em5`, compositions `Syn1`–`Syn9`, scenes in `src/films/em5/`): script approved 26 December 2026, narration recorded (**never regenerate it**), built, audited, fixed and rendered on 26 December 2026 (9:10). Upload text is entry 18. Rebuild with `scripts/render-film.sh Syn em5 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em5`.
 
-**Next:** Electrical Machines 5 once its script is approved; Lab experiments for AC videos 4–6.
+**Film 6, Small motors around the house** (`em6`, compositions `Sml1`–`Sml9`, scenes in `src/films/em6/`): script approved 26 December 2026, narration recorded (**never regenerate it**), built, audited and fixed; final render in progress. Rebuild with `scripts/render-film.sh Sml em6 1 2 3 4 5 6 7 8 9`, then `node scripts/assemble.mjs em6`. Upload text is entry 19.
+
+**Next:** Shorts for the machine films, once approved; Lab experiments for AC videos 4–6.
 
 **Separate project:** the Tipu Sultan film for "Hemanth Explains" has its own handoff, `HANDOFF-tipu-sultan.md`.
 

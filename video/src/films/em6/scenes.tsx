@@ -46,7 +46,7 @@ export const WallSwitch = ({ p, on }: { p: V3; on: number }) => <object3D positi
 /** Which way? A bent arrow round a vertical axis; dir = 1 or -1. */
 export const Around = ({ p, R = 3, dir, g = 1, color, r = 0.09 }: { p: V3; R?: number; dir: number; g?: number; color: string; r?: number }) => {
   if (g < 0.04) return null;
-  const at = (u: number): V3 => { const b = PI / 2 - dir * 0.25 - dir * 1.15 * g * u; return [p[0] + R * Math.cos(b), p[1], p[2] + R * Math.sin(b)]; };
+  const at = (u: number): V3 => { const b = PI / 2 - dir * 0.25 - dir * 1.8 * g * u; return [p[0] + R * Math.cos(b), p[1], p[2] + R * Math.sin(b)]; };
   const e = at(1); const q = at(0.97);
   return <><Pipe f={at} m={gloss({ color, glow: 0.5 })} r={r} n={40} dep={`${g}${dir}`} /><Tip p={e} d={[e[0] - q[0], 0, e[2] - q[2]]} r={r * 2.8} m={gloss({ color, glow: 0.5 })} /></>;
 };
@@ -69,20 +69,20 @@ export const Plates = ({ v, p = [0, 0, 0], s = 1 }: { v: number; p?: V3; s?: num
 
 // --- the ring with one or two coils -------------------------------------------------------------------
 const YOKE = (() => { const s = new THREE.Shape(); s.absarc(0, 0, 3.7, 0, TAU, false); const o = new THREE.Path(); o.absarc(0, 0, 3.1, 0, TAU, true); s.holes.push(o); const g = new THREE.ExtrudeGeometry(s, { depth: 2.3, bevelEnabled: true, bevelSize: 0.04, bevelThickness: 0.04, bevelSegments: 2, curveSegments: 72 }); g.translate(0, 0, -1.15); return g; })();
-const CoilOn = ({ q, color, v, wire = 0.085, n = 5, out = 0 }: { q: number; color: string; v: number; wire?: number; n?: number; out?: number }) => (
-  <object3D rotation={[0, 0, q]}><object3D position={[0, out, 0]}>
+const CoilOn = ({ q, color, v, wire = 0.085, n = 5, out = 0, flip = 0 }: { flip?: number; q: number; color: string; v: number; wire?: number; n?: number; out?: number }) => (
+  <object3D rotation={[0, 0, q]}><object3D position={[0, out, 0]} rotation={[0, PI * flip, 0]}>
     <Box p={[0, 2.75, 0]} s={[1.0, 0.8, 1.7]} color="#97a2e2" metal={0.75} /><Box p={[0, 2.3, 0]} s={[1.5, 0.18, 1.9]} color="#97a2e2" metal={0.75} />
     <Pipe f={(u) => { const a = u * n * TAU; return [0.76 * sg(Math.cos(a)), 2.5 + 0.55 * u, 1.12 * sg(Math.sin(a))]; }} m={gloss({ color, metal: 0.5, soft: 0.08, glow: 0.05 + 0.6 * step(Math.abs(v)) })} r={wire} n={52 * n} sides={8} dep={`${n}${wire}`} />
   </object3D></object3D>
 );
 /** First coil at the top, second coil at the right, a quarter of a turn away. */
-export const Two = ({ i1, i2, two = 1, wire2, n2 }: { i1: number; i2: number; two?: number; wire2?: number; n2?: number }) => (
-  <><mesh geometry={YOKE} material={gloss({ color: '#6a55e6', metal: 0.45, soft: 0.1 })} /><CoilOn q={0} color={C1} v={i1} />{two > 0.02 ? <CoilOn q={-PI / 2} color={C2} v={i2} out={5 * (1 - two)} wire={wire2} n={n2} /> : null}</>
+export const Two = ({ i1, i2, two = 1, wire2, n2, flip1 = 0, flip2 = 0, c2 = C2 }: { flip1?: number; flip2?: number; c2?: string; i1: number; i2: number; two?: number; wire2?: number; n2?: number }) => (
+  <><mesh geometry={YOKE} material={gloss({ color: '#6a55e6', metal: 0.45, soft: 0.1 })} /><CoilOn q={0} color={C1} v={i1} flip={flip1} />{two > 0.02 ? <CoilOn q={-PI / 2} color={c2} v={i2} flip={flip2} out={5 * (1 - two)} wire={wire2} n={n2} /> : null}</>
 );
 /** A field arrow through the centre with the given parts. */
 export const Vec = ({ x, y, color = '#ffffff', z = 2.7, r = 0.17, L = 2.3, from = [0, 0] }: { x: number; y: number; color?: string; z?: number; r?: number; L?: number; from?: [number, number] }) => Math.hypot(x, y) < 0.05 ? null : <Arrow3D a={[from[0] * L, from[1] * L, z]} b={[(from[0] + x) * L, (from[1] + y) * L, z]} color={color} r={r * Math.min(1, 0.45 + Math.hypot(x, y))} />;
 /** One field that only goes up and down, and the two half-size fields that make it. */
-export const Halves = ({ w, g, add = 0, z = 2.7, L = 2.75 }: { w: number; g: number; add?: number; z?: number; L?: number }) => {
+export const Halves = ({ w, g, add = 0, z = 2.7, L = 2.35 }: { w: number; g: number; add?: number; z?: number; L?: number }) => {
   const s = Math.sin(w) / 2; const c = Math.cos(w) / 2;
   return <><Vec x={0} y={2 * c} z={z} r={0.13} L={L} />{g > 0.03 ? <><Vec x={-s * g} y={c * g} color={CCW} z={z + 0.25} L={L} r={0.24} /><Hoop p={[0, 0, z + 0.1]} r={L / 2} m={gloss({ color: "#8f7bff", glow: 0.35, opacity: step(g) * 0.6 })} fat={0.3} /><Vec x={s * g} y={c * g} color={CW} z={z + 0.25} L={L} r={0.24} /></> : null}{add > 0.03 ? [-1, 1].map((k) => <Rod key={k} a={[k * s * L, c * L, z + 0.2]} b={[k * s * L * (1 - add), (c + c * add) * L, z + 0.2]} r={0.035} m={gloss({ color: k < 0 ? CW : CCW, glow: 0.5 })} />) : null}</>;
 };
@@ -118,18 +118,18 @@ export const Branches = ({ i1, i2, cap, x = -5 }: { i1: number; i2: number; cap:
 export const TwoWires = ({ i1, i2 }: { i1: number; i2: number }) => <><Cyl p={[-5.6, 0.7, 0]} r={0.36} h={3.6} m={gloss({ color: '#97a2e2', metal: 0.75 })} /><object3D position={[-5.6, 0, 0]}><Spring x={0} color={C1} v={i1} wire={0.17} n={8} h={3.0} y={0.7} /></object3D><Cyl p={[-2.4, 0.7, 0]} r={0.36} h={3.6} m={gloss({ color: '#97a2e2', metal: 0.75 })} /><object3D position={[-2.4, 0, 0]}><Spring x={0} color={C2} v={i2} wire={0.05} n={14} h={3.0} y={0.7} /></object3D></>;
 
 // --- pedals ------------------------------------------------------------------------------------------------
-const Shoe = ({ p, color }: { p: V3; color: string }) => <object3D position={p}><Box p={[0.15, 0.28, 0]} s={[1.3, 0.42, 0.6]} color={color} soft={0.25} /><Rod a={[-0.3, 0.4, 0]} b={[-0.35, 1.7, 0]} r={0.26} m={gloss({ color: '#3a2a9a', soft: 0.3 })} /></object3D>;
+const Shoe = ({ p, color }: { p: V3; color: string }) => <object3D position={p}><Box p={[-0.15, 0.28, 0]} s={[1.3, 0.42, 0.6]} color={color} soft={0.25} /><Rod a={[0.3, 0.4, 0]} b={[0.35, 1.7, 0]} r={0.26} m={gloss({ color: '#3a2a9a', soft: 0.3 })} /></object3D>;
 export const Pedals = ({ a, two, press }: { a: number; two: number; press: number }) => {
   const arm = (q: number, z: number, c: string, g: number) => { const e: V3 = [2.0 * Math.sin(q) * g, 2.0 * Math.cos(q) * g, z]; return <><Rod a={[0, 0, z]} b={e} r={0.15} m={steel()} /><Box p={[e[0], e[1], z + 0.35]} s={[0.95, 0.2, 0.7]} color="#20124e" /><Shoe p={[e[0], e[1], z + 0.35]} color={c} /></>; };
   const O: V3 = [5.6, 0, -0.2]; const tooth = (n: number, R: number, c: string) => <>{Array.from({ length: n }, (_, k) => <object3D key={k} rotation={[0, 0, (k * TAU) / n]}><Box p={[0, R, 0]} s={[0.16, 0.24, 0.16]} color={c} metal={0.8} /></object3D>)}</>;
   return (
     <>
-      <object3D rotation={[0, 0, -a]}><Hoop p={[0, 0, 0]} r={1.35} m={gold()} fat={0.5} />{tooth(24, 1.45, '#ffc94d')}{[0, 1, 2, 3, 4].map((k) => <object3D key={k} rotation={[0, 0, (k * TAU) / 5]}><Box p={[0, 0.7, 0]} s={[0.2, 1.3, 0.1]} color="#ffc94d" metal={1} /></object3D>)}</object3D>
+      <object3D rotation={[0, 0, a]}><Hoop p={[0, 0, 0]} r={1.35} m={gold()} fat={0.5} />{tooth(24, 1.45, '#ffc94d')}{[0, 1, 2, 3, 4].map((k) => <object3D key={k} rotation={[0, 0, (k * TAU) / 5]}><Box p={[0, 0.7, 0]} s={[0.2, 1.3, 0.1]} color="#ffc94d" metal={1} /></object3D>)}</object3D>
       <Cyl p={[0, 0, 0.1]} r={0.32} h={0.9} rot={[PI / 2, 0, 0]} m={steel()} />
-      {arm(a, 0.5, C1, 1)}{two > 0.03 ? arm(a + PI / 2, 0.9, C2, two) : null}
-      <object3D position={O} rotation={[0, 0, -a * 2.2]}><Hoop p={[0, 0, 0]} r={2.9} m={gloss({ color: '#7d5bff', soft: 0.1 })} fat={1.4} />{Array.from({ length: 14 }, (_, k) => <Rod key={k} a={[0, 0, 0]} b={[2.8 * Math.cos((k * TAU) / 14), 2.8 * Math.sin((k * TAU) / 14), 0]} r={0.03} m={k ? steel() : gloss({ color: C1, glow: 0.4 })} />)}<Cyl p={[0, 0, 0]} r={0.6} h={0.3} rot={[PI / 2, 0, 0]} m={gold()} /></object3D>
+      {arm(-a, 0.5, C1, 1)}{two > 0.03 ? arm(-a - PI / 2, 0.9, C2, two) : null}
+      <object3D position={O} rotation={[0, 0, a * 2.2]}><Hoop p={[0, 0, 0]} r={2.9} m={gloss({ color: '#7d5bff', soft: 0.1 })} fat={1.4} />{Array.from({ length: 14 }, (_, k) => <Rod key={k} a={[0, 0, 0]} b={[2.8 * Math.cos((k * TAU) / 14), 2.8 * Math.sin((k * TAU) / 14), 0]} r={0.03} m={k ? steel() : gloss({ color: C1, glow: 0.4 })} />)}<Cyl p={[0, 0, 0]} r={0.6} h={0.3} rot={[PI / 2, 0, 0]} m={gold()} /></object3D>
       {[1, -1].map((k) => <Rod key={k} a={[0, k * 1.45, 0]} b={[O[0], k * 0.65, 0]} r={0.06} m={steel()} />)}
-      {press > 0.03 ? <Arrow3D a={[2.0 * Math.sin(a) - 1.5, 2.0 * Math.cos(a) + 2.0, 0.9]} b={[2.0 * Math.sin(a) - 1.5, 2.0 * Math.cos(a) + 2.0 - 1.6 * press, 0.9]} color="#ffd646" r={0.15} /> : null}
+      {press > 0.03 ? <Arrow3D a={[-2.0 * Math.sin(a) - 1.7, 2.0 * Math.cos(a) + 2.0, 0.9]} b={[-2.0 * Math.sin(a) - 1.7, 2.0 * Math.cos(a) + 2.0 - 1.6 * press, 0.9]} color="#ffd646" r={0.15} /> : null}
     </>
   );
 };
@@ -162,7 +162,7 @@ export const Centrifugal = ({ a, out, sw }: { a: number; out: number; sw: number
     <Cyl p={[0, 0, -0.2]} r={2.5} h={0.18} rot={[PI / 2, 0, 0]} m={gloss({ color: '#3a2a9a', soft: 0.15 })} /><Hoop p={[0, 0, -0.1]} r={2.5} m={gold()} fat={0.5} />
     <object3D rotation={[0, 0, a]}>
       <Cyl p={[0, 0, 0.3]} r={0.42} h={1.2} rot={[PI / 2, 0, 0]} m={steel()} />
-      {[1, -1].map((k) => { const y = 0.95 + 0.95 * out; return <object3D key={k}><Box p={[0, k * y, 0.25]} s={[1.5, 0.75, 0.6]} color="#ff4fa3" soft={0.1} glow={0.15} /><Pipe f={(u) => [0.9 + 0.13 * Math.cos(u * 6 * TAU), k * (0.1 + (y - 0.1) * u), 0.3 + 0.13 * Math.sin(u * 6 * TAU)]} m={steel()} r={0.045} n={120} dep={`${out}`} /><Pipe f={(u) => [-0.9 + 0.13 * Math.cos(u * 6 * TAU), k * (0.1 + (y - 0.1) * u), 0.3 + 0.13 * Math.sin(u * 6 * TAU)]} m={steel()} r={0.045} n={120} dep={`${out}b`} /></object3D>; })}
+      {[1, -1].map((k) => { const y = 0.95 + 0.95 * out; return <object3D key={k}><Box p={[0, k * y, 0.25]} s={[1.5, 0.75, 0.6]} color="#ffd646" soft={0.1} glow={0.15} /><Pipe f={(u) => [0.9 + 0.13 * Math.cos(u * 6 * TAU), k * (0.1 + (y - 0.1) * u), 0.3 + 0.13 * Math.sin(u * 6 * TAU)]} m={steel()} r={0.045} n={120} dep={`${out}`} /><Pipe f={(u) => [-0.9 + 0.13 * Math.cos(u * 6 * TAU), k * (0.1 + (y - 0.1) * u), 0.3 + 0.13 * Math.sin(u * 6 * TAU)]} m={steel()} r={0.045} n={120} dep={`${out}b`} /></object3D>; })}
     </object3D>
     <object3D position={[4.3, 0, 0.2]}>
       <Rod a={[0, 2.6, 0]} b={[0, 0.95, 0]} r={0.08} m={gloss({ color: C2, glow: 0.3 })} /><Rod a={[0, -0.95, 0]} b={[0, -2.6, 0]} r={0.08} m={gloss({ color: C2, glow: 0.05 + 0.25 * (1 - sw) })} />
@@ -235,7 +235,7 @@ export const Inside = ({ w, a, magnets = 0, board = 0, cap = 1, wings = 1, n = 8
     {Array.from({ length: n }, (_, k) => { const c = magnets > 0.5 ? ['#ff4d5e', '#ffd646', '#3d8bff'][k % 3] : k % 2 ? C2 : C1; const v = live * Math.cos(w - k * (magnets > 0.5 ? TAU / 3 : PI / 2)); return <object3D key={k} rotation={[0, 0, (k * TAU) / n]}><Box p={[0, 1.4, 0]} s={[0.36, 1.1, 0.7]} color="#97a2e2" metal={0.75} /><Box p={[0, 1.95, 0]} s={[0.95, 0.16, 0.8]} color="#97a2e2" metal={0.75} /><Pipe f={(u) => { const q = u * 6 * TAU; return [0.3 * sg(Math.cos(q)), 1.1 + 0.68 * u, 0.48 * sg(Math.sin(q))]; }} m={gloss({ color: c, metal: 0.5, soft: 0.08, glow: 0.05 + 0.6 * step(Math.abs(v)) })} r={0.06} n={170} sides={6} dep={0} /></object3D>; })}
     <object3D rotation={[0, 0, a]}>
       <mesh geometry={SHELL} material={gloss({ color: magnets > 0.5 ? '#c3cbf0' : '#7d5bff', soft: 0.1, metal: 0.3 })} />
-      {magnets > 0.03 ? Array.from({ length: 10 }, (_, k) => { const u = on01(magnets * 10 - k); return u < 0.05 ? null : <Pipe key={k} f={(v) => { const q = (k * TAU) / 10 + (v - 0.5) * 0.5; return [2.3 * Math.cos(q), 2.3 * Math.sin(q), 0.55 + 2 * (1 - u)]; }} m={gloss({ color: k % 2 ? '#3558e8' : '#ff3d8f', soft: 0.08, glow: 0.25 })} r={0.19} n={16} dep={u} />; }) : null}
+      {magnets > 0.03 ? Array.from({ length: 6 }, (_, k) => { const u = on01(magnets * 6 - k); return u < 0.05 ? null : <Pipe key={k} f={(v) => { const q = (k * TAU) / 6 + (v - 0.5) * 0.9; return [2.3 * Math.cos(q), 2.3 * Math.sin(q), 0.55 + 2 * (1 - u)]; }} m={gloss({ color: k % 2 ? '#3558e8' : '#ff3d8f', soft: 0.08, glow: 0.25 })} r={0.19} n={16} dep={u} />; }) : null}
       {wings > 0.03 ? [0, 1, 2].map((k) => <object3D key={k} rotation={[0, 0, (k * TAU) / 3]}><Box p={[0, 2.55 + 1.9 * wings, 0]} s={[1.05, 3.8 * wings, 0.1]} color={['#ff4fa3', '#7d5bff', '#35c9ff'][k]} soft={0.1} /></object3D>) : null}
     </object3D>
     {cap > 0.03 ? <CapBox p={[far[0], far[1], 0.6]} s={0.95 * cap} /> : null}

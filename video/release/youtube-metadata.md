@@ -942,6 +942,54 @@ CHAPTERS
 
 ---
 
+## 19. Small Motors Around the House (Electrical Machines 6)
+
+**Files:** `release/em6/thumbnail.png` · `release/em6/small-motors.srt` · length 8:43
+
+**Title:** Single Phase Motors Explained in 3D: Why a Fan Needs a Capacitor | KPTCL AE/JE
+
+**Title to test against it:** Your Fan Only Hums? This Small Part Is the Reason
+
+**Description:**
+```
+Why does a ceiling fan sometimes only hum, and why does it need a capacitor? Single phase motors explained in 3D, from the fan above your bed to the mixer in the kitchen.
+
+You will learn:
+• Why a single phase induction motor is not self-starting
+• Double revolving field theory, with simple arrows
+• How a second coil and a capacitor make the field turn
+• Permanent capacitor motor: the ceiling fan
+• Capacitor start motor and the centrifugal switch
+• Split phase motor and shaded pole motor
+• Universal motor: why a mixer runs on AC and DC, at about 18,000 rpm
+• The new BLDC fan, and why it takes about 30 W instead of about 75 W
+• Ferraris 1888, Philip Diehl 1889, Elihu Thomson 1890
+
+⚠️ Safety: if your fan only hums, switch it off. Do not put your hand near the blades. A capacitor can hold its charge after the power is off, so let an electrician change it.
+
+📝 Practise MCQs: https://electricalmcqs.in/
+🧪 Try the experiments yourself: https://electricalmcqs.in/lab/
+
+Useful groundwork for KPTCL, KPCL and ESCOM AE/JE electrical papers. This is the last film of the Electrical Machines series.
+
+CHAPTERS
+0:00 The fan that only hums
+0:39 One phase can only push and pull
+1:50 Two pedals
+2:36 The part the size of a matchbox
+3:31 A strong start
+4:37 The smallest trick
+5:25 The motor that screams
+6:29 The people behind the fan
+7:36 Recap, and the whole family
+
+#singlephasemotor #ceilingfan #electricalmachines
+```
+
+**Tags:** single phase induction motor, why single phase motor is not self starting, double revolving field theory, ceiling fan capacitor, why fan needs capacitor, fan humming not starting, capacitor start motor, permanent capacitor motor, split phase motor, shaded pole motor, universal motor, centrifugal switch, bldc fan, mixer motor, single phase motor 3d animation, electrical machines, KPTCL AE, KPTCL JE, KPCL, ESCOM, electrical mcqs
+
+---
+
 ## Notes on search optimisation
 
 - **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
@@ -951,5 +999,5 @@ CHAPTERS
 - **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
 - **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
 - **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
-- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–18 into a new playlist, "Electrical Machines", so "Up next" follows the series.
+- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–19 into a new playlist, "Electrical Machines", so "Up next" follows the series.
 - Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
