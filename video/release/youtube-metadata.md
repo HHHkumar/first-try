@@ -795,20 +795,6 @@ CHAPTERS
 
 ---
 
-## Notes on search optimisation
-
-- **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
-- **Do not retitle everything on one day.** Leave any video that is still gaining views alone. Change the two or three weakest first, note the date and their click-through rate, and compare after 14 days. If a title does worse, put the previous one back.
-- **Test, do not guess:** where YouTube Studio offers a title or thumbnail test for a video, run the main title against the "title to test against it".
-- **First two lines of each description** are what viewers see before "Show more"; they state the question the video answers and contain the main keyword naturally.
-- **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
-- **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
-- **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
-- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–15 into a new playlist, "Electrical Machines", so "Up next" follows the series.
-- Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
-
----
-
 ## 16. The Induction Motor (Electrical Machines 3)
 
 **Files:** `release/em3/thumbnail.png` · `release/em3/the-induction-motor.srt` · length LENGTH3
@@ -848,3 +834,17 @@ CHAPTERTIMES3
 ```
 
 **Tags:** induction motor, induction motor working principle, three phase induction motor, squirrel cage induction motor, slip in induction motor, synchronous speed, rotating magnetic field, star delta starter, rotor frequency, torque slip characteristics, induction motor animation, induction motor 3d, electrical machines, electrical engineering, KPTCL AE, KPTCL JE, KPCL, ESCOM, electrical mcqs
+
+---
+
+## Notes on search optimisation
+
+- **Titles** put the searched phrase first and the exam names last, because phones cut titles off at roughly 50–60 characters. The film's own name stays on the thumbnail.
+- **Do not retitle everything on one day.** Leave any video that is still gaining views alone. Change the two or three weakest first, note the date and their click-through rate, and compare after 14 days. If a title does worse, put the previous one back.
+- **Test, do not guess:** where YouTube Studio offers a title or thumbnail test for a video, run the main title against the "title to test against it".
+- **First two lines of each description** are what viewers see before "Show more"; they state the question the video answers and contain the main keyword naturally.
+- **Hashtags:** three per video. YouTube shows the first three above the title; more than that dilutes them.
+- **Tags** matter far less than title, thumbnail and description. They are included mainly to catch alternative phrasings and misspellings.
+- **Pinned comment suggestion** for each video: "Which part finally made sense, and which part is still unclear? Tell me and I'll cover it in a later video." Comments in the first hours help reach.
+- **Upload order:** videos 1–7 in the order above into playlist 1, then 8–13 into playlist 2, and 14–16 into a new playlist, "Electrical Machines", so "Up next" follows the series.
+- Video 1 ("The Invisible Push", number 2 above) was made before the subscribe ending was added, so use an end screen with a Subscribe element on that one in particular.
