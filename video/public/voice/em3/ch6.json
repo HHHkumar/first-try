@@ -1,0 +1,956 @@
+{
+ "chapter": 6,
+ "title": "The numbers on the plate",
+ "characters": 844,
+ "duration": 59.559184,
+ "words": [
+  {
+   "text": "Every",
+   "start": 0,
+   "end": 0.32,
+   "paragraph": 0
+  },
+  {
+   "text": "motor",
+   "start": 0.4,
+   "end": 0.8,
+   "paragraph": 0
+  },
+  {
+   "text": "has",
+   "start": 0.96,
+   "end": 1.04,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 1.12,
+   "end": 1.2,
+   "paragraph": 0
+  },
+  {
+   "text": "small",
+   "start": 1.28,
+   "end": 1.6,
+   "paragraph": 0
+  },
+  {
+   "text": "plate.",
+   "start": 1.68,
+   "end": 2.32,
+   "paragraph": 0
+  },
+  {
+   "text": "Let",
+   "start": 2.56,
+   "end": 2.72,
+   "paragraph": 0
+  },
+  {
+   "text": "us",
+   "start": 2.8,
+   "end": 2.88,
+   "paragraph": 0
+  },
+  {
+   "text": "read",
+   "start": 2.96,
+   "end": 3.12,
+   "paragraph": 0
+  },
+  {
+   "text": "one.",
+   "start": 3.2,
+   "end": 3.52,
+   "paragraph": 0
+  },
+  {
+   "text": "Fifty",
+   "start": 4,
+   "end": 4.32,
+   "paragraph": 0
+  },
+  {
+   "text": "hertz.",
+   "start": 4.4,
+   "end": 4.96,
+   "paragraph": 0
+  },
+  {
+   "text": "Four",
+   "start": 5.44,
+   "end": 5.6,
+   "paragraph": 0
+  },
+  {
+   "text": "poles.",
+   "start": 5.76,
+   "end": 6.32,
+   "paragraph": 0
+  },
+  {
+   "text": "One",
+   "start": 6.8,
+   "end": 6.88,
+   "paragraph": 0
+  },
+  {
+   "text": "thousand",
+   "start": 7.04,
+   "end": 7.44,
+   "paragraph": 0
+  },
+  {
+   "text": "four",
+   "start": 7.6,
+   "end": 7.68,
+   "paragraph": 0
+  },
+  {
+   "text": "hundred",
+   "start": 7.76,
+   "end": 8,
+   "paragraph": 0
+  },
+  {
+   "text": "and",
+   "start": 8.12,
+   "end": 8.24,
+   "paragraph": 0
+  },
+  {
+   "text": "forty",
+   "start": 8.36,
+   "end": 8.56,
+   "paragraph": 0
+  },
+  {
+   "text": "turns",
+   "start": 8.8,
+   "end": 9.08,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "start": 9.12,
+   "end": 9.16,
+   "paragraph": 0
+  },
+  {
+   "text": "minute.",
+   "start": 9.2,
+   "end": 9.92,
+   "paragraph": 0
+  },
+  {
+   "text": "How",
+   "start": 10.24,
+   "end": 10.4,
+   "paragraph": 1
+  },
+  {
+   "text": "fast",
+   "start": 10.56,
+   "end": 10.88,
+   "paragraph": 1
+  },
+  {
+   "text": "does",
+   "start": 10.96,
+   "end": 11.04,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 11.12,
+   "end": 11.2,
+   "paragraph": 1
+  },
+  {
+   "text": "field",
+   "start": 11.28,
+   "end": 11.44,
+   "paragraph": 1
+  },
+  {
+   "text": "turn?",
+   "start": 11.52,
+   "end": 11.92,
+   "paragraph": 1
+  },
+  {
+   "text": "It",
+   "start": 12.4,
+   "end": 12.48,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 12.56,
+   "end": 12.8,
+   "paragraph": 1
+  },
+  {
+   "text": "one",
+   "start": 13.04,
+   "end": 13.12,
+   "paragraph": 1
+  },
+  {
+   "text": "hundred",
+   "start": 13.2,
+   "end": 13.44,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 13.52,
+   "end": 13.68,
+   "paragraph": 1
+  },
+  {
+   "text": "twenty,",
+   "start": 13.88,
+   "end": 14.16,
+   "paragraph": 1
+  },
+  {
+   "text": "times",
+   "start": 14.4,
+   "end": 14.64,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 14.72,
+   "end": 14.8,
+   "paragraph": 1
+  },
+  {
+   "text": "frequency,",
+   "start": 14.88,
+   "end": 15.84,
+   "paragraph": 1
+  },
+  {
+   "text": "divided",
+   "start": 15.92,
+   "end": 16.4,
+   "paragraph": 1
+  },
+  {
+   "text": "by",
+   "start": 16.48,
+   "end": 16.56,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 16.64,
+   "end": 16.72,
+   "paragraph": 1
+  },
+  {
+   "text": "number",
+   "start": 16.8,
+   "end": 17.04,
+   "paragraph": 1
+  },
+  {
+   "text": "of",
+   "start": 17.12,
+   "end": 17.2,
+   "paragraph": 1
+  },
+  {
+   "text": "poles.",
+   "start": 17.28,
+   "end": 17.76,
+   "paragraph": 1
+  },
+  {
+   "text": "One",
+   "start": 18.32,
+   "end": 18.4,
+   "paragraph": 1
+  },
+  {
+   "text": "hundred",
+   "start": 18.48,
+   "end": 18.72,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 18.8,
+   "end": 18.88,
+   "paragraph": 1
+  },
+  {
+   "text": "twenty",
+   "start": 18.96,
+   "end": 19.28,
+   "paragraph": 1
+  },
+  {
+   "text": "times",
+   "start": 19.44,
+   "end": 19.76,
+   "paragraph": 1
+  },
+  {
+   "text": "fifty",
+   "start": 19.84,
+   "end": 20.24,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 20.4,
+   "end": 20.56,
+   "paragraph": 1
+  },
+  {
+   "text": "six",
+   "start": 20.64,
+   "end": 20.8,
+   "paragraph": 1
+  },
+  {
+   "text": "thousand.",
+   "start": 20.88,
+   "end": 21.84,
+   "paragraph": 1
+  },
+  {
+   "text": "Divided",
+   "start": 21.92,
+   "end": 22.24,
+   "paragraph": 1
+  },
+  {
+   "text": "by",
+   "start": 22.32,
+   "end": 22.4,
+   "paragraph": 1
+  },
+  {
+   "text": "four,",
+   "start": 22.56,
+   "end": 23.12,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 23.2,
+   "end": 23.28,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 23.36,
+   "end": 23.44,
+   "paragraph": 1
+  },
+  {
+   "text": "fifteen",
+   "start": 23.6,
+   "end": 24,
+   "paragraph": 1
+  },
+  {
+   "text": "hundred",
+   "start": 24.16,
+   "end": 24.4,
+   "paragraph": 1
+  },
+  {
+   "text": "turns",
+   "start": 24.56,
+   "end": 24.8,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "start": 24.84,
+   "end": 24.88,
+   "paragraph": 1
+  },
+  {
+   "text": "minute.",
+   "start": 24.96,
+   "end": 25.36,
+   "paragraph": 1
+  },
+  {
+   "text": "This",
+   "start": 25.84,
+   "end": 26.08,
+   "paragraph": 1
+  },
+  {
+   "text": "is",
+   "start": 26.16,
+   "end": 26.32,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 26.4,
+   "end": 26.48,
+   "paragraph": 1
+  },
+  {
+   "text": "synchronous",
+   "start": 26.56,
+   "end": 27.04,
+   "paragraph": 1
+  },
+  {
+   "text": "speed.",
+   "start": 27.12,
+   "end": 27.52,
+   "paragraph": 1
+  },
+  {
+   "text": "But",
+   "start": 28.08,
+   "end": 28.16,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 28.24,
+   "end": 28.32,
+   "paragraph": 2
+  },
+  {
+   "text": "plate",
+   "start": 28.4,
+   "end": 28.72,
+   "paragraph": 2
+  },
+  {
+   "text": "says",
+   "start": 28.8,
+   "end": 29.12,
+   "paragraph": 2
+  },
+  {
+   "text": "fourteen",
+   "start": 29.28,
+   "end": 29.52,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 29.6,
+   "end": 29.84,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 29.92,
+   "end": 30,
+   "paragraph": 2
+  },
+  {
+   "text": "forty.",
+   "start": 30.12,
+   "end": 30.96,
+   "paragraph": 2
+  },
+  {
+   "text": "The",
+   "start": 31,
+   "end": 31.04,
+   "paragraph": 2
+  },
+  {
+   "text": "motor",
+   "start": 31.12,
+   "end": 31.52,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 31.6,
+   "end": 31.76,
+   "paragraph": 2
+  },
+  {
+   "text": "sixty",
+   "start": 31.84,
+   "end": 32.16,
+   "paragraph": 2
+  },
+  {
+   "text": "turns",
+   "start": 32.24,
+   "end": 32.56,
+   "paragraph": 2
+  },
+  {
+   "text": "behind.",
+   "start": 32.64,
+   "end": 33.6,
+   "paragraph": 2
+  },
+  {
+   "text": "Sixty",
+   "start": 33.68,
+   "end": 34,
+   "paragraph": 2
+  },
+  {
+   "text": "out",
+   "start": 34.16,
+   "end": 34.32,
+   "paragraph": 2
+  },
+  {
+   "text": "of",
+   "start": 34.36,
+   "end": 34.4,
+   "paragraph": 2
+  },
+  {
+   "text": "fifteen",
+   "start": 34.48,
+   "end": 34.8,
+   "paragraph": 2
+  },
+  {
+   "text": "hundred",
+   "start": 34.88,
+   "end": 35.28,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 35.44,
+   "end": 35.6,
+   "paragraph": 2
+  },
+  {
+   "text": "four",
+   "start": 35.76,
+   "end": 35.84,
+   "paragraph": 2
+  },
+  {
+   "text": "per",
+   "start": 35.92,
+   "end": 36.08,
+   "paragraph": 2
+  },
+  {
+   "text": "cent.",
+   "start": 36.16,
+   "end": 36.8,
+   "paragraph": 2
+  },
+  {
+   "text": "That",
+   "start": 36.88,
+   "end": 37.12,
+   "paragraph": 2
+  },
+  {
+   "text": "is",
+   "start": 37.2,
+   "end": 37.36,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "start": 37.44,
+   "end": 37.52,
+   "paragraph": 2
+  },
+  {
+   "text": "slip.",
+   "start": 37.6,
+   "end": 38,
+   "paragraph": 2
+  },
+  {
+   "text": "One",
+   "start": 38.56,
+   "end": 38.72,
+   "paragraph": 3
+  },
+  {
+   "text": "more",
+   "start": 38.8,
+   "end": 38.88,
+   "paragraph": 3
+  },
+  {
+   "text": "step,",
+   "start": 38.96,
+   "end": 39.52,
+   "paragraph": 3
+  },
+  {
+   "text": "and",
+   "start": 39.64,
+   "end": 39.76,
+   "paragraph": 3
+  },
+  {
+   "text": "it",
+   "start": 39.84,
+   "end": 39.92,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 39.96,
+   "end": 40,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 40.08,
+   "end": 40.24,
+   "paragraph": 3
+  },
+  {
+   "text": "favourite",
+   "start": 40.28,
+   "end": 40.64,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 40.72,
+   "end": 40.8,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 40.84,
+   "end": 40.88,
+   "paragraph": 3
+  },
+  {
+   "text": "examiners.",
+   "start": 40.96,
+   "end": 41.84,
+   "paragraph": 3
+  },
+  {
+   "text": "What",
+   "start": 42.08,
+   "end": 42.24,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 42.32,
+   "end": 42.4,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 42.44,
+   "end": 42.48,
+   "paragraph": 3
+  },
+  {
+   "text": "frequency",
+   "start": 42.64,
+   "end": 43.2,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 43.24,
+   "end": 43.28,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 43.36,
+   "end": 43.44,
+   "paragraph": 3
+  },
+  {
+   "text": "current",
+   "start": 43.52,
+   "end": 43.84,
+   "paragraph": 3
+  },
+  {
+   "text": "in",
+   "start": 43.88,
+   "end": 43.92,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 44,
+   "end": 44.04,
+   "paragraph": 3
+  },
+  {
+   "text": "cage?",
+   "start": 44.08,
+   "end": 44.72,
+   "paragraph": 3
+  },
+  {
+   "text": "It",
+   "start": 44.96,
+   "end": 45.04,
+   "paragraph": 3
+  },
+  {
+   "text": "is",
+   "start": 45.12,
+   "end": 45.2,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 45.28,
+   "end": 45.36,
+   "paragraph": 3
+  },
+  {
+   "text": "slip,",
+   "start": 45.52,
+   "end": 46.08,
+   "paragraph": 3
+  },
+  {
+   "text": "times",
+   "start": 46.24,
+   "end": 46.4,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "start": 46.48,
+   "end": 46.52,
+   "paragraph": 3
+  },
+  {
+   "text": "supply",
+   "start": 46.56,
+   "end": 46.88,
+   "paragraph": 3
+  },
+  {
+   "text": "frequency.",
+   "start": 46.96,
+   "end": 47.6,
+   "paragraph": 3
+  },
+  {
+   "text": "Four",
+   "start": 48.08,
+   "end": 48.24,
+   "paragraph": 3
+  },
+  {
+   "text": "per",
+   "start": 48.32,
+   "end": 48.48,
+   "paragraph": 3
+  },
+  {
+   "text": "cent",
+   "start": 48.56,
+   "end": 48.8,
+   "paragraph": 3
+  },
+  {
+   "text": "of",
+   "start": 48.88,
+   "end": 48.96,
+   "paragraph": 3
+  },
+  {
+   "text": "fifty",
+   "start": 49.04,
+   "end": 49.36,
+   "paragraph": 3
+  },
+  {
+   "text": "hertz:",
+   "start": 49.4,
+   "end": 50.16,
+   "paragraph": 3
+  },
+  {
+   "text": "only",
+   "start": 50.24,
+   "end": 50.56,
+   "paragraph": 3
+  },
+  {
+   "text": "two",
+   "start": 50.64,
+   "end": 50.72,
+   "paragraph": 3
+  },
+  {
+   "text": "hertz.",
+   "start": 50.8,
+   "end": 51.68,
+   "paragraph": 3
+  },
+  {
+   "text": "So",
+   "start": 51.8,
+   "end": 51.92,
+   "paragraph": 4
+  },
+  {
+   "text": "when",
+   "start": 52.08,
+   "end": 52.24,
+   "paragraph": 4
+  },
+  {
+   "text": "you",
+   "start": 52.32,
+   "end": 52.4,
+   "paragraph": 4
+  },
+  {
+   "text": "see",
+   "start": 52.48,
+   "end": 52.56,
+   "paragraph": 4
+  },
+  {
+   "text": "fourteen",
+   "start": 52.72,
+   "end": 53.04,
+   "paragraph": 4
+  },
+  {
+   "text": "hundred",
+   "start": 53.12,
+   "end": 53.36,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 53.48,
+   "end": 53.6,
+   "paragraph": 4
+  },
+  {
+   "text": "forty",
+   "start": 53.72,
+   "end": 53.92,
+   "paragraph": 4
+  },
+  {
+   "text": "on",
+   "start": 54,
+   "end": 54.08,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 54.12,
+   "end": 54.16,
+   "paragraph": 4
+  },
+  {
+   "text": "plate,",
+   "start": 54.24,
+   "end": 54.96,
+   "paragraph": 4
+  },
+  {
+   "text": "you",
+   "start": 55.04,
+   "end": 55.12,
+   "paragraph": 4
+  },
+  {
+   "text": "know",
+   "start": 55.2,
+   "end": 55.36,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 55.44,
+   "end": 55.52,
+   "paragraph": 4
+  },
+  {
+   "text": "secret",
+   "start": 55.72,
+   "end": 55.92,
+   "paragraph": 4
+  },
+  {
+   "text": "already.",
+   "start": 56.16,
+   "end": 56.64,
+   "paragraph": 4
+  },
+  {
+   "text": "Four",
+   "start": 56.88,
+   "end": 57.04,
+   "paragraph": 4
+  },
+  {
+   "text": "poles,",
+   "start": 57.12,
+   "end": 57.68,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 57.76,
+   "end": 57.84,
+   "paragraph": 4
+  },
+  {
+   "text": "a",
+   "start": 57.88,
+   "end": 57.92,
+   "paragraph": 4
+  },
+  {
+   "text": "slip",
+   "start": 58,
+   "end": 58.4,
+   "paragraph": 4
+  },
+  {
+   "text": "of",
+   "start": 58.48,
+   "end": 58.56,
+   "paragraph": 4
+  },
+  {
+   "text": "four",
+   "start": 58.64,
+   "end": 58.72,
+   "paragraph": 4
+  },
+  {
+   "text": "per",
+   "start": 58.88,
+   "end": 59.04,
+   "paragraph": 4
+  },
+  {
+   "text": "cent.",
+   "start": 59.2,
+   "end": 59.6,
+   "paragraph": 4
+  }
+ ]
+}

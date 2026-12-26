@@ -28,6 +28,7 @@ const FILMS = {
   ac6: { script: 'ac-6-three-phase.md', out: ['ac6'] },
   em1: { script: 'machines-1-transformer.md', out: ['em1'] },
   em2: { script: 'machines-2-dc.md', out: ['em2'] },
+  em3: { script: 'machines-3-induction.md', out: ['em3'] },
   shorts: { script: 'shorts.md', out: ['shorts'] },
 };
 const film = FILMS[process.argv[2]];
